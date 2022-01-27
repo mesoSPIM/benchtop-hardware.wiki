@@ -6,16 +6,22 @@ The animation above shows you 4 major modules: left excitation arm, detection ar
 ## Optical design
 
 ## Mechanical design
+CAD
 
 
 # Detection arm
 ## Optical design
 ## Mechanical design
+CAD
 
 # Right excitation arm
 ## Optical design
+Optical design of right excitation arm is identical to the left, with the only difference that the collimated laser beam is directed to the right by flip mirror (REF) and passes through folding mirrors (REF) before entering the ETL.
 ## Mechanical design
+CAD
 
-#Switching illumination between arms
+# Switching illumination between arms
+CAD
 
-#Sample stages
+# Sample stages
+CAD
