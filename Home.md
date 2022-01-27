@@ -14,4 +14,4 @@ TBD from BOM
 
 ## Is BT-mesoSPIM for me?
 
-![Assembly animation](/images/assembly-overview/overview-animation.gif)
+![Assembly animation](images/assembly-overview/overview-animation.gif)
