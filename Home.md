@@ -10,7 +10,7 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 - compact system dimensions: 450x450x600 mm.
 
 ## How much does it cost?
-TBD from BOM, but estimate around 100k EUR.
+The budget estimate is about 100k EUR for basic configuration. You can trim it down by e.g. using less laser lines (or upcycling some old lasers that you have), and upgrade it later to include more lines.
 
 ## Is BT-mesoSPIM for me?
 Open-source research microscope has its advantages and tradeoffs, depending on your values. If you are willing to spend more money but obtain the imaging data as quickly as possible, without bothering about technical aspects and customization, you should consider commercial solutions. If you want to truly own your microscope, take responsibility for its success and troubleshooting, be able to customize it to your needs, and are technically savvy, mesoSPIM is for you. It is an investment not only in hardware, but in your lab's imaging and technical expertise. This is a decision about values and mindset, not just microscope. And if you decide to go mesoSPIM, you are not alone - there is a growing community of enthusiastic owners and developers who can help you.
