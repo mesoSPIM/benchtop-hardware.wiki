@@ -10,8 +10,21 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 - compact system dimensions: 450x450x600 mm.
 
 ## How much does it cost?
-TBD from BOM
+TBD from BOM, but estimate around 100k EUR.
 
 ## Is BT-mesoSPIM for me?
+Open-source research microscope has its advantages and tradeoffs, depending on your values. If you are willing to spend more money but obtain the imaging data as quickly as possible, without bothering about technical aspects and customization, you should consider commercial solutions. If you want to truly own your microscope, take responsibility for its success and troubleshooting, be able to customize it to your needs, and are technically savvy, mesoSPIM is for you. It is an investment not only in hardware, but in your lab's imaging and technical expertise. This is a decision about values and mindset, not just microscope. But if you decide to go mesoSPIM, you are not alone - there is a growing community of enthusiastic owners and developers who can help you.
 
-![Assembly animation](images/assembly-overview/overview-animation.gif)
+## Do I need to be an engineer?
+Definitely not. You need to be good with your hands (hex keys, screwdrivers, pliers, file, drill), know how to solder a few cables (or have a friend who does), and have access to a 3D printer (there are online services available). An access to a basic machine shop can be helpful but not strictly required.
+
+## Will mesoSPIM project stay active?
+Many open-source projects become abandoned when the founding author moves to a new academic position. We secured long-term development of mesoSPIM project thanks to the multi-year grant URPP Adaptive Brain Circuits in Development and Learning [URPP AdaBD](https://www.adabd.uzh.ch/en.html), which started in 2021. Learn more about our [team](http://mesospim.org/about/). So, don't worry, we will stay around.
+
+
+## Where do I start?
+Check our assembly [overview](Assembly-overview.md) and [bill of materials](BOM.md). Once you made your mind and have the budget, start ordering parts - depending on vendor, lead times up to 8 weeks can be expected.
+
+The detailed assembly instructions are available through menu on the right.
+
+Enjoy!

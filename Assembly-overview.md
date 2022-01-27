@@ -1,0 +1,1 @@
+![Assembly animation](images/assembly-overview/overview-animation.gif)
