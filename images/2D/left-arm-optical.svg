@@ -197,8 +197,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.1008582"
-     inkscape:cx="538.06366"
-     inkscape:cy="234.46666"
+     inkscape:cx="487.73855"
+     inkscape:cy="202.2104"
      inkscape:document-units="mm"
      inkscape:current-layer="layer4"
      inkscape:document-rotation="0"
@@ -207,7 +207,8 @@
      inkscape:window-height="1001"
      inkscape:window-x="-9"
      inkscape:window-y="-9"
-     inkscape:window-maximized="1">
+     inkscape:window-maximized="1"
+     showguides="false">
     <inkscape:grid
        type="xygrid"
        id="grid1131"
@@ -222,7 +223,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -256,12 +257,12 @@
      style="display:inline"
      transform="translate(-3.7925547,-13.46147)">
     <rect
-       style="opacity:0.5;fill:#cccccc;fill-opacity:1;fill-rule:nonzero;stroke:#cccccc;stroke-width:0.234643;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="opacity:0.5;fill:#cccccc;fill-opacity:1;fill-rule:nonzero;stroke:#cccccc;stroke-width:0.220941;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect1207"
-       width="18.514513"
-       height="29.686056"
-       x="199.28857"
-       y="45.304955" />
+       width="18.528215"
+       height="26.300798"
+       x="199.28172"
+       y="45.298103" />
     <g
        id="g978"
        transform="matrix(-0.56641555,0,0,0.56641555,70.976074,-0.92586181)">
@@ -366,7 +367,7 @@
     <g
        id="g1048"
        style="fill:#666666"
-       transform="translate(-1.2279987,1.9340125)">
+       transform="translate(-1.7571654,1.4048458)">
       <rect
          style="fill:#666666;fill-opacity:1;stroke:none;stroke-width:2.48584;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect1023"
@@ -563,12 +564,13 @@
        rx="5.7682266"
        ry="9.7338829" />
     <path
-       style="fill:none;stroke:#808080;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 199.28857,39.271799 v 35.719213 h 18.51451 V 39.271799"
+       style="fill:none;stroke:#808080;stroke-width:0.50497;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 199.28009,39.28012 v 32.497426 h 18.53147 V 39.28012"
        id="path1209"
        sodipodi:nodetypes="cccc" />
     <g
-       id="g1287">
+       id="g1287"
+       transform="translate(-1.0583333,1.5875)">
       <g
          id="g1138"
          transform="matrix(1,0,0,-1,90.997347,145.3956)"
@@ -615,52 +617,57 @@
          id="tspan1165">fiber</tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:5.64444px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="97.09848"
-       y="76.188667"
+       style="font-size:5.64444px;line-height:0;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
+       x="97.338821"
+       y="78.351753"
        id="text1175"><tspan
          sodipodi:role="line"
-         x="97.09848"
-         y="76.188667"
-         style="font-size:5.64444px;stroke-width:0.264583"
-         id="tspan1173">1:1 Relay</tspan></text>
+         x="97.338821"
+         y="78.351753"
+         style="font-size:5.64444px;line-height:1.25;stroke-width:0.264583"
+         id="tspan952">1:1 Relay</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.93889px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="143.00395"
-       y="43.742393"
+       x="141.94563"
+       y="45.329895"
        id="text1181"><tspan
          sodipodi:role="line"
-         x="143.00395"
-         y="43.742393"
+         x="141.94563"
+         y="45.329895"
          style="font-size:4.93889px;stroke-width:0.264583"
          id="tspan1183">Galvo </tspan><tspan
          sodipodi:role="line"
-         x="143.00395"
-         y="49.916004"
+         x="141.94563"
+         y="51.503506"
          style="font-size:4.93889px;stroke-width:0.264583"
          id="tspan1234">mirror</tspan><tspan
          sodipodi:role="line"
-         x="143.00395"
-         y="56.089619"
+         x="141.94563"
+         y="57.67712"
          style="font-size:4.93889px;stroke-width:0.264583"
          id="tspan1236">M4</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.93889px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="165.83652"
-       y="34.369026"
+       x="180.03009"
+       y="32.20594"
        id="text1189"><tspan
          sodipodi:role="line"
-         x="165.83652"
-         y="34.369026"
-         style="font-size:4.93889px;stroke-width:0.264583"
-         id="tspan1187">excitation</tspan><tspan
+         x="180.03009"
+         y="32.20594"
+         style="font-size:4.93889px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+         id="tspan1187">Excitation</tspan><tspan
          sodipodi:role="line"
-         x="165.83652"
-         y="40.542637"
-         style="font-size:4.93889px;stroke-width:0.264583"
-         id="tspan1238">objective L5</tspan></text>
+         x="180.03009"
+         y="38.379551"
+         style="font-size:4.93889px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+         id="tspan1238">objective</tspan><tspan
+         sodipodi:role="line"
+         x="180.03009"
+         y="44.553165"
+         style="font-size:4.93889px;text-align:center;text-anchor:middle;stroke-width:0.264583"
+         id="tspan950">L5</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:5.64444px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
