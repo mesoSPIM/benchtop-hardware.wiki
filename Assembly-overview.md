@@ -4,7 +4,7 @@ The animation above shows you 4 major modules: left excitation arm, detection ar
 
 # Left excitation arm
 ## Optical design
-2D animation (Inkscape)
+![Assembly animation](images/2D/left-arm-optical.svg)
 
 ## Mechanical design
 CAD
