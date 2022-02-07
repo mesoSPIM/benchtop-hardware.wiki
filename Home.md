@@ -16,7 +16,7 @@ The budget estimate is about 100k EUR for basic configuration. You can trim it d
 ## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
 | 					| **Benchtop mesoSPIM** | **Optical Table mesoSPIM (v5)** |
 |----------|----------|--------------------|
-| **Detection optics** 	| Fixed magnification lens (exchangeable): 0.5x to 4x | Variable magnification (zoom): 0.63-6.3x |
+| **Detection optics** 	| Fixed magnification lenses: 0.5x to 4x | Variable magnification (zoom): 0.63-6.3x |
 | **Sample types** | Similar in size (one magnification fits all) | Vary in size (quick magnification adjustment) |
 | **Space requirements** | Minimal (lab bench) | Dedicated room | 
 | **Best suited for** | Lab(s) with similar samples | Core facility with many types of samples |
