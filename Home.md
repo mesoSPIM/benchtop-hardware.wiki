@@ -14,13 +14,13 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 The budget estimate is about 100k EUR for basic configuration. You can trim it down by e.g. using fewer laser lines (or upcycling some old lasers that you have), and upgrade it later to include more lines.
 
 ## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
-| 					| BT | OT (v5) |
+| 					| **Benchtop mesoSPIM** |"**Optical Table (v5) mesoSPIM** |
 |----------|----------|--------------------|
-| Detection optics 	| Fixed magnification lens (exchangeable) 0.5x to 4x | Variable magnification (zoom) 0.63-6.3x |
-| Sample types | Similar in size (one magnification fits all) | Vary in size (quick magnification adjustment) |
-| Space requirements | Minimal (lab bench) | Dedicated room | 
-| Best suited for | Lab(s) with similar samples | Core facility with many types of samples |
-| Approximate cost, EUR | 100k | 170k |
+| **Detection optics** 	| Fixed magnification lens (exchangeable) 0.5x to 4x | Variable magnification (zoom) 0.63-6.3x |
+| **Sample types** | Similar in size (one magnification fits all) | Vary in size (quick magnification adjustment) |
+| **Space requirements** | Minimal (lab bench) | Dedicated room | 
+| **Best suited for** | Lab(s) with similar samples | Core facility with many types of samples |
+| **Approximate cost, EUR** | 100k | 170k |
 
 Exchanging lenses on BT is as simple as on DSLR Nikon camera (F-mount in both cases), but it may become cumbersome if many people use the system (e.g. in core facility) and frequently swap/drop the lenses.
 
