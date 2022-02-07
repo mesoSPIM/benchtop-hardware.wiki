@@ -13,6 +13,19 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 ## How much does it cost?
 The budget estimate is about 100k EUR for basic configuration. You can trim it down by e.g. using fewer laser lines (or upcycling some old lasers that you have), and upgrade it later to include more lines.
 
+## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
+| 					| BT | OT (v5) |
+|----------|----------|--------------------|
+| Detection optics 	| Fixed magnification lens (exchangeable) 0.5x to 4x | Variable magnification (zoom) 0.63-6.3x |
+| Sample types | Similar in size (one magnification fits all) | Vary in size (quick magnification adjustment) |
+| Space requirements | Minimal (lab bench) | Dedicated room | 
+| Best suited for | Lab(s) with similar samples | Core facility with many types of samples |
+| Approximate cost, EUR | 100k | 170k |
+
+Exchanging lenses on BT is as simple as on DSLR Nikon camera (F-mount in both cases), but it may become cumbersome if many people use the system (e.g. in core facility) and frequently swap/drop the lenses.
+
+
+
 ## Is BT-mesoSPIM for me?
 Open-source research microscope has its advantages and tradeoffs, depending on your values. If you are willing to spend more money but obtain the imaging data as quickly as possible, without bothering about technical aspects and customization, you should consider commercial solutions. If you want to truly own your microscope, take responsibility for its success and troubleshooting, be able to customize it to your needs, and are technically savvy, mesoSPIM is for you. It is an investment not only in hardware, but in your lab's imaging and technical expertise. This is a decision about values and mindset, not just microscope. And if you decide to go mesoSPIM, you are not alone - there is a growing community of enthusiastic owners and developers who can help you.
 
