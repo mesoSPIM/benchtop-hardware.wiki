@@ -10,6 +10,8 @@ Laser light from the fiber output is collimated by L1 and then redirected into t
 
 ## Mechanical design
 ![Left excitation arm 3D](images/3D/left-arm-CAD.svg)
+![Left excitation arm 3D front view](images/3D/left-arm-CAD-front.png)
+3D rendering of the excitation arm assembly. The parts that need customization in machine shop are marked red.
 
 # Right excitation arm
 ## Optical design
