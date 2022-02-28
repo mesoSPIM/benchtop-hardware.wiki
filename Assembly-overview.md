@@ -26,9 +26,14 @@ CAD
 
 # Detection arm
 ## Optical design
-2D sketch with some telecentric lens and camera sensor.
+This is simply a camera with telecentric lens attached.
+
 ## Mechanical design
-CAD
+![Detection overview](images/3D/detection-overview.png)
+The lens mount (red) consists of two 3D printed parts bolted together and attached to the rail carrieage with M6 bolts.
 
 # Sample stages
-CAD
+![Sample stages overview 1](images/3D/stages-overview1.png)
+![Sample stages overview 2](images/3D/stages-overview2.png)
+
+The sample stages assembly consists of two vertical linear stages (Y axis, ASI *Dual-LS100-FTP*, travel range 100 mm) connected together with a custom bridge (red, ASI *mesoSPIM-Bridge*). The X- and Z-axis stages are mounted on the bridge, and the rotation stage is mounted on top Z-stage. The sample (green) in its holder is attached to the rotating stage shaft via kinematic base (Thorlabs KB25/M).
