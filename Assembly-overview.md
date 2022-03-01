@@ -26,14 +26,16 @@ CAD
 
 # Detection arm
 ## Optical design
-This is simply a camera with telecentric lens attached.
+Detection arms consists of a camera with telecentric lens attached, and a emission filter (2 inch diameter) in front of the lens.
 
 ## Mechanical design
-![Detection overview](images/3D/detection-overview.png)
-The lens mount (red) consists of two 3D printed parts bolted together and attached to the rail carrieage with M6 bolts.
+![Detection overview](images/3D/detection-overview-1.png)
+The lens mount (red) consists of two 3D printed parts bolted together and attached to the rail carrieage with M6 bolts. 
+The motorized flipper mount (Thorlabs MFF102/M) can switch between quad-band emission filter or no filter (alignment) position. 
+Optionally, a modified 5-position filter wheel (Thorlabs LCFW5) attached to a servo can be used.
 
 # Sample stages
-![Sample stages overview 1](images/3D/stages-overview1.png)
-![Sample stages overview 2](images/3D/stages-overview2.png)
+![Sample stages overview 1](images/3D/stages-overview2.png)
+![Sample stages overview 2](images/3D/stages-overview3.png)
 
-The sample stages assembly consists of two vertical linear stages (Y axis, ASI *Dual-LS100-FTP*, travel range 100 mm) connected together with a custom bridge (red, ASI *mesoSPIM-Bridge*). The X- and Z-axis stages are mounted on the bridge, and the rotation stage is mounted on top Z-stage. The sample (green) in its holder is attached to the rotating stage shaft via kinematic base (Thorlabs KB25/M).
+The sample stages assembly consists of two vertical linear stages (Y axis, ASI *Dual-LS100-FTP*, travel range 100 mm) connected together with a custom bridge (red, ASI *mesoSPIM-Bridge*). The X- and Z-axis stages are mounted on the bridge, and the rotation stage is mounted on top Z-stage. The sample (green) in a sample cuvette (or holder) is attached to the rotating stage shaft via kinematic base (Thorlabs KB25/M). The immersion cuvette with index-matched oil is placed on adjustable prism table (Radiant Dyes RD-PDT-S).
