@@ -9,13 +9,13 @@ The National Instruments (NI) devices are used for generation of analog and digi
 - NI BNC-2110 connector block
 - SH68-68-EPM Shielded Cable, 68 D-Type to 68 D-Type
 
-### Connectin the components
+### Connecting the components
 1. Insert **PXI-6733** module into slot of **PXIe-1073**. 
 
 :Warning: Use one of the slots that have **H** on them (Hybrid, #4, 5, 6), otherwise the module will not be recognized. 
 The PXI**e** is a newer version of PXI platform, but it is not always backward compatible, so **PXI-6733** module must be inserted into *hybrid* slot.
 
-![PXIe slots](images/snapshots/pxie-1073 with card pxi-6733.jpg)
+![PXIe slots](images/snapshots/pxie-1073_pxi-6733.jpg)
 
 2. Insert the **PCIe-8361** card into a free slot of your workstation motheboard. 
 
