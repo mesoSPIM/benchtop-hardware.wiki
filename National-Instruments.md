@@ -17,6 +17,8 @@ The PXI**e** is a newer version of PXI platform, but it is not always backward c
 
 ![PXIe slots](images/snapshots/pxie-1073_pxi-6733.jpg)
 
+TODO: Photo of all things connected
+
 2. Insert the **PCIe-8361** card into a free slot of your workstation motheboard. 
 
 :warning: Power off the computer before card installation.
