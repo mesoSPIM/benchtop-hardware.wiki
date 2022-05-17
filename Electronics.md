@@ -1,3 +1,2 @@
 # Block diagram
-
-# Waveforms
+![Electronics block diagram](images/2D/electronics-block-diagram.svg)
