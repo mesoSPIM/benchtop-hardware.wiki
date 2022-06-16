@@ -1,0 +1,14 @@
+# Selecting laser combiner
+The benchtop mesoSPIM is compatible with varios laser combiners. The recommended power is 100 mW for each line before the fiber (150 mW for red laser, because some red-shifted dyes are dim), single-mode fiber coupling (so 50% power loss after the fiber), two-fiber output. The lasers must be analog and digitally modulated. The most commonly used laser combination is 405, 488, 561, 638 (or 647) nm.
+
+We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fibers.
+
+## Preparing the Oxxius L4Cc combiner
+### Software settings
+The combiner is controlled via software by default, which needs to be changed.
+
+### Modification of IO port 
+The factory-shipped IO port (25-pin D-Sub) has shutter and interlock pins (1, 2, 11, 12) connected to +5V pin, so that combiner is ready for operation. 
+In order to control the port-switching module MDL-FSTM with mesoSPIM software, solder a suitable connector (e.g. SMA) to pins #24 (MDL-FSTM input) and #16 (digital ground), see photo below. Plug the IO connector into its port and connect the SMA terminal to the arm-switching digital output from mesoSPIM connector block.
+![Oxxius IO port](images/photos/oxxius-IO-port.png)
+
