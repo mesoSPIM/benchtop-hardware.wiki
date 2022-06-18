@@ -1,62 +1,62 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:xlink="http://www.w3.org/1999/xlink"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="215.14093mm"
-   height="93.491081mm"
-   viewBox="0 0 215.14093 93.491081"
+   width="177.1823mm"
+   height="102.80981mm"
+   viewBox="0 0 177.1823 102.80981"
    version="1.1"
    id="svg8"
-   inkscape:version="1.0.2-2 (e86c870879, 2021-01-15)"
-   sodipodi:docname="left-arm-optical.svg">
+   inkscape:version="1.1.2 (b8e25be833, 2022-02-05)"
+   sodipodi:docname="left-arm-optical.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
   <defs
      id="defs2">
     <marker
-       style="overflow:visible;"
+       style="overflow:visible"
        id="marker1325"
-       refX="0.0"
-       refY="0.0"
+       refX="0"
+       refY="0"
        orient="auto"
        inkscape:stockid="Arrow1Mend"
        inkscape:isstock="true">
       <path
-         transform="scale(0.4) rotate(180) translate(10,0)"
-         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
-         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
          id="path1323" />
     </marker>
     <marker
        style="overflow:visible"
        id="marker1315"
-       refX="0.0"
-       refY="0.0"
+       refX="0"
+       refY="0"
        orient="auto"
        inkscape:stockid="Arrow2Mstart"
        inkscape:isstock="true">
       <path
-         transform="scale(0.6) translate(0,0)"
-         d="M 8.7185878,4.0337352 L -2.2072895,0.016013256 L 8.7185884,-4.0017078 C 6.9730900,-1.6296469 6.9831476,1.6157441 8.7185878,4.0337352 z "
-         style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round;stroke:#000000;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.6)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
          id="path1313" />
     </marker>
     <marker
        style="overflow:visible"
        id="Arrow1Lstart"
-       refX="0.0"
-       refY="0.0"
+       refX="0"
+       refY="0"
        orient="auto"
        inkscape:stockid="Arrow1Lstart"
        inkscape:isstock="true">
       <path
-         transform="scale(0.8) translate(12.5,0)"
-         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
-         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
          id="path953" />
     </marker>
     <linearGradient
@@ -238,9 +238,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.5568486"
-     inkscape:cx="607.60487"
-     inkscape:cy="222.34634"
+     inkscape:zoom="1.1849519"
+     inkscape:cx="142.62182"
+     inkscape:cy="231.65497"
      inkscape:document-units="mm"
      inkscape:current-layer="layer4"
      inkscape:document-rotation="0"
@@ -250,12 +250,13 @@
      inkscape:window-x="-9"
      inkscape:window-y="-9"
      inkscape:window-maximized="1"
-     showguides="false">
+     showguides="false"
+     inkscape:pagecheckerboard="0">
     <inkscape:grid
        type="xygrid"
        id="grid1131"
-       originx="-3.7925546"
-       originy="-13.461471" />
+       originx="-41.751203"
+       originy="-4.2175034" />
   </sodipodi:namedview>
   <metadata
      id="metadata5">
@@ -274,7 +275,7 @@
      id="layer2"
      inkscape:label="Axes"
      style="display:none"
-     transform="translate(-3.7925547,-13.46147)">
+     transform="translate(-41.751199,-4.2175026)">
     <path
        style="fill:none;stroke:#000000;stroke-width:0.265;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.265, 0.795;stroke-dashoffset:0;stroke-opacity:1"
        d="m 23.8125,30.427083 h 41.010417 v 59.53125 h 91.281253 v -31.75 H 190.5"
@@ -286,18 +287,18 @@
      id="layer3"
      inkscape:label="Light"
      style="display:inline"
-     transform="translate(-3.7925547,-13.46147)">
+     transform="translate(-41.751199,-4.2175026)">
     <path
        id="path1157"
        style="display:inline;opacity:0.5;fill:#ff6600;stroke:#ff6600;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 149.48958,64.822916 13.22917,-13.229167 v 13.229167 z m 0,18.520833 v 13.229166 l 13.22917,-13.229166 z m -91.281247,0 H 71.437499 V 96.572915 Z M 71.437499,37.041666 58.208333,23.8125 58.22304,37.042831 Z M 23.994288,30.196937 C 28.052036,28.135232 31.977971,25.555842 36.11678,23.8125 h 22.091553 l 10e-7,59.346103 c 12.514042,0.104236 25.112891,-0.208142 37.574109,0.155599 10.549257,4.36685 21.013477,9.151492 31.615587,13.258715 h 22.09155 v -31.75 c 13.34635,-0.08945 26.75465,0.178773 40.06234,-0.133872 6.04867,-2.160237 12.09733,-4.320475 18.146,-6.480712 -6.31428,-2.158746 -12.56585,-4.679488 -18.91887,-6.614583 h -26.0603 v 31.75 c -12.01847,0.102309 -24.11874,-0.204455 -36.08616,0.153089 -10.60388,4.307012 -21.12567,9.024439 -31.78062,13.076078 H 71.4375 v -59.53125 c -12.523475,0.03121 -23.8125,0 -35.71875,0 z" />
+       d="m 149.48958,64.822916 13.22917,-13.229167 v 13.229167 z m 0,18.520833 v 13.229166 l 13.22917,-13.229166 z m -91.281247,0 h 13.229166 v 13.229166 z m 2.2e-5,-46.445467 v 46.260226 c 4.402458,0.03667 8.815401,0.02096 13.229167,0.0021 V 36.929722 L 64.822939,20.71698 Z m 13.229167,46.262293 v 13.412099 h 23.41459 C 100.35227,94.481193 105.8166,92.212439 111.2754,89.914167 106.11401,87.699777 100.95829,85.456653 95.782287,83.314054 87.704946,83.078276 79.569938,83.125795 71.437522,83.160575 Z m 39.837878,6.753592 c 5.35809,2.29878 10.72236,4.566497 16.12253,6.658507 h 22.09168 V 83.343508 c -7.636,-0.03381 -15.27309,-0.0731 -22.85701,0.153479 -5.13009,2.083705 -10.24117,4.263218 -15.3572,6.41718 z m 38.21421,-6.570659 c 4.4136,0.01955 8.82696,0.03748 13.22916,0 V 64.818542 c -4.41247,-0.01466 -8.82435,-0.0254 -13.22916,0.0041 z m 13.22916,-18.524966 c 8.95707,0.02975 17.91736,0.07975 26.83299,-0.12971 6.04867,-2.160235 12.09751,-4.320503 18.14618,-6.480741 -6.31428,-2.158746 -12.56572,-4.679487 -18.91874,-6.614583 h -26.06043 z" />
   </g>
   <g
      inkscape:label="OpticalElements"
      inkscape:groupmode="layer"
      id="layer1"
      style="display:inline"
-     transform="translate(-3.7925547,-13.46147)">
+     transform="translate(-41.751199,-4.2175026)">
     <rect
        style="opacity:0.5;fill:#cccccc;fill-opacity:1;fill-rule:nonzero;stroke:#cccccc;stroke-width:0.220941;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect1207"
@@ -307,7 +308,7 @@
        y="45.298103" />
     <g
        id="g978"
-       transform="matrix(-0.56641555,0,0,0.56641555,70.976074,-0.92586181)">
+       transform="matrix(0,-0.56641555,-0.56641555,0,96.257537,71.422974)">
       <rect
          style="opacity:0.8;fill:url(#linearGradient969);fill-opacity:1;stroke:none;stroke-width:1.27415;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect867"
@@ -398,14 +399,6 @@
          x="51.235405"
          y="37.383739" />
     </g>
-    <rect
-       style="fill:#666666;fill-opacity:1;stroke:none;stroke-width:2.48584;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       id="rect1021"
-       width="28.007044"
-       height="2.3727508"
-       x="53.521564"
-       y="-26.697029"
-       transform="rotate(45)" />
     <g
        id="g1048"
        style="fill:#666666"
@@ -595,7 +588,7 @@
     </g>
     <path
        style="fill:none;stroke:#808080;stroke-width:1.05833;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M 8.4124264,45.276565 C 6.1440904,33.003525 13.916246,30.588422 23.994288,30.43728"
+       d="M 49.983653,5.1351176 C 62.256693,2.8667816 64.671796,10.638938 64.822938,20.71698"
        id="path1134"
        sodipodi:nodetypes="cc" />
     <ellipse
@@ -640,21 +633,21 @@
      id="layer4"
      inkscape:label="Labels"
      style="display:inline"
-     transform="translate(-3.7925547,-13.46147)">
+     transform="translate(-41.751199,-4.2175026)">
     <text
        xml:space="preserve"
        style="font-size:5.64444px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="3.6051416"
-       y="51.914043"
+       x="41.563786"
+       y="13.508827"
        id="text1163"><tspan
          sodipodi:role="line"
          id="tspan1161"
-         x="3.6051416"
-         y="51.914043"
+         x="41.563786"
+         y="13.508827"
          style="font-size:5.64444px;stroke-width:0.264583">Laser </tspan><tspan
          sodipodi:role="line"
-         x="3.6051416"
-         y="58.969593"
+         x="41.563786"
+         y="20.564377"
          style="font-size:5.64444px;stroke-width:0.264583"
          id="tspan1165">fiber</tspan></text>
     <text
@@ -688,7 +681,7 @@
          x="141.94563"
          y="57.67712"
          style="font-size:4.93889px;stroke-width:0.264583"
-         id="tspan1236">M4</tspan></text>
+         id="tspan1236">M3</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.93889px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
@@ -709,7 +702,7 @@
          x="180.03009"
          y="44.553165"
          style="font-size:4.93889px;text-align:center;text-anchor:middle;stroke-width:0.264583"
-         id="tspan950">L5</tspan></text>
+         id="tspan950">L4</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:5.64444px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
@@ -734,22 +727,6 @@
          style="font-size:5.64444px;stroke-width:0.264583">Sample</tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:4.93889px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';display:inline;stroke-width:0.264583"
-       x="66.677933"
-       y="22.384825"
-       id="text1213"><tspan
-         sodipodi:role="line"
-         id="tspan1211"
-         x="66.677933"
-         y="22.384825"
-         style="font-size:4.93889px;stroke-width:0.264583">Mirror</tspan><tspan
-         sodipodi:role="line"
-         x="66.677933"
-         y="28.558437"
-         style="font-size:4.93889px;stroke-width:0.264583"
-         id="tspan1258">M1</tspan></text>
-    <text
-       xml:space="preserve"
        style="font-size:5.64444px;line-height:0;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
        x="157.66487"
        y="97.098488"
@@ -758,7 +735,7 @@
          x="157.66487"
          y="97.098488"
          style="font-size:4.93889px;line-height:1.25;stroke-width:0.264583"
-         id="tspan1246">Mirror M3</tspan><tspan
+         id="tspan1246">Mirror M2</tspan><tspan
          sodipodi:role="line"
          x="157.66487"
          y="102.53127"
@@ -779,7 +756,7 @@
          x="47.931194"
          y="101.62264"
          style="font-size:4.93889px;stroke-width:0.264583"
-         id="tspan1262">M2</tspan></text>
+         id="tspan1262">M1</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.93889px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
@@ -790,17 +767,17 @@
          id="tspan1266"
          x="126.66064"
          y="106.95255"
-         style="font-size:4.93889px;stroke-width:0.264583">L4</tspan></text>
+         style="font-size:4.93889px;stroke-width:0.264583">L3</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.93889px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke-width:0.264583"
-       x="36.629055"
-       y="17.593519"
+       x="44.444069"
+       y="39.922134"
        id="text1272"><tspan
          sodipodi:role="line"
          id="tspan1270"
-         x="36.629055"
-         y="17.593519"
+         x="44.444069"
+         y="39.922134"
          style="font-size:4.93889px;stroke-width:0.264583">L1</tspan></text>
     <text
        xml:space="preserve"
@@ -812,6 +789,6 @@
          id="tspan1274"
          x="91.089912"
          y="106.47185"
-         style="font-size:4.93889px;stroke-width:0.264583">L3</tspan></text>
+         style="font-size:4.93889px;stroke-width:0.264583">L2</tspan></text>
   </g>
 </svg>
