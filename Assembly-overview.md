@@ -9,12 +9,11 @@ The animation above shows you 4 major modules: left excitation arm, detection ar
 Laser light from the fiber output is collimated by L1 and then redirected into the electrically tunable lens (ETL). A 1:1 relay (lenses L2, L3) reimages the ETL onto a galvo mirror (M3), which is placed at the back pupil plane of the excitation objective L4 (modified f=50 mm Nikon objective). Scanning the Gaussian beam along one axis generates the light-sheet illumination. Modulation of the ETL optical power displaces the light-sheet axially (left to right), and it is synchronized with the sCMOS camera rolling shutter (ASLM mode). The fold mirrors M1, M2 make the system more compact and allow angular alignment of the laser beam.
 
 ## Mechanical design
-[Todo: update]
 ![Left excitation arm 3D](images/3D/left-arm-CAD.svg)
 ![Left excitation arm 3D front view](images/3D/left-arm-CAD-front.png)
 3D rendering of the left excitation arm. The parts that need customization in a machine shop are marked red.
 
-Note: Excitation and detection objectives' optical axes are about 135 mm above the optical table.
+Note: Excitation and detection objectives' optical axes are about **135 mm** above the optical table.
 
 ## Right excitation arm
 The right excitation arm is **identical** to the left arm.
@@ -24,14 +23,14 @@ The laser is directed into one of the arm using internal switching mechanism  - 
 
 # Detection arm
 ## Optical design
-Detection arms consists of a camera with telecentric lens attached, and a emission filter (2 inch diameter) in front of the lens.
+Detection arms consists of a camera with telecentric lens attached, and filter wheel with emission filters in front of the lens.
 
 ## Mechanical design
 [UPDATE with 3D printed filter wheel]
-![Detection overview](images/3D/detection-overview-1.png)
+![Detection overview](images/3D/detection-overview.png)
 The lens mount (red) consists of two 3D printed parts bolted together and attached to the rail carrieage with M6 bolts. 
-The motorized flipper mount (Thorlabs MFF102/M) can switch between quad-band emission filter or no filter (alignment) position. 
-Optionally, a modified 5-position filter wheel (Thorlabs LCFW5) attached to a servo can be used.
+The filter wheel (red) is 3D printed and motorized with Robotis Dynamixel servo, with 5 filter positions.
+
 
 # Sample stages
 ![Sample stages overview 1](images/3D/stages-overview2.png)
