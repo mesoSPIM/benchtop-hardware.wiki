@@ -28,7 +28,7 @@ Detection arms consists of a camera with telecentric lens attached, and filter w
 ## Mechanical design
 [UPDATE with 3D printed filter wheel]
 ![Detection overview](images/3D/detection-overview.png)
-The lens mount (red) consists of two 3D printed parts bolted together and attached to the rail carrieage with M6 bolts. 
+The lens mount (red) consists of two 3D printed parts bolted together and attached to the rail carriage with M6 bolts. 
 The filter wheel (red) is 3D printed and motorized with Robotis Dynamixel servo, with 5 filter positions.
 
 
