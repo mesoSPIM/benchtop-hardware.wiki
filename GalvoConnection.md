@@ -6,8 +6,6 @@ The default current supply for QS15X is a bulky and unsafe linear PSU with bare 
 
 However, the PSU for older galvo models () gives enough voltage and power (+/-15V, 3A) and is nicely packed in a 2-output enclosure. Its power cable needs a home-built adapter: 3 thick wires soldered to the power cables of QS15X servo, inserted into Molex connector and isolated with electric tape (Fig. ). Note that wire color code does not match between PSU and servo cable (black -> white)! Double-check the polarity with multimeter before plugging the power into the servo board.
 
-[image]
-
 ### AO command cable
 The QS15X command cable has 3 terminals (+CMD, GNA, -CMD).
 
@@ -17,7 +15,7 @@ In our case, the AO command is single-ended (+/-CMD, GND), so -CMD (Pin3) must b
 
 :warning: The R77 jumper is very small, be careful when applying soldering bridge so you don't damage nearby components.
 
-[image]
+![Galvo wiring](images/2D/galvos-wiring.svg)
 
 :warning: Each galvo comes with its matched servo board (with identical serial number). Mixing galvos/servo boards with different SN will affect galvo accuracy and peformance. If in doubt, double-check SN written on the galvo vs the servo board.
 
