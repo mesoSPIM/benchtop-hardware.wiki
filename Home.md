@@ -3,9 +3,9 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 ## Key features
 - compatibility with all clearing techniques including CLARITY, CUBIC, and iDISCO
 - dual-sided axially scanned lightsheet excitation for uniform optical sectioning across entire field of view
-- large field of view, from 10 up to 43 mm using commercially available telecentric lenses and new-generation sCMOS cameras
-- air objectives with magnification 0.5x to 4x
-- motorized stages with long travel range (50x50x100 mm) and sub-micron precision, suitable for large samples
+- large field of view (diagonal from 0.25 up to 25 mm) using new-generation sCMOS cameras
+- air objectives 2x to 10x with tested field flatness and resolution
+- motorized stages with long travel range (50x50x100 mm) and sub-micron precision
 - resolution up to 2 µm in XY and 6 µm in Z
 - open-source hardware and software, open for modifications and upgrades
 - compact system dimensions: 450x450x600 mm (excluding cables and electronics).
@@ -16,14 +16,13 @@ The budget estimate is about 100k EUR for basic configuration. You can trim it d
 ## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
 | 					| **Benchtop mesoSPIM** | **Optical Table mesoSPIM (v5)** |
 |----------|----------|--------------------|
-| **Detection optics** 	| Fixed magnification lenses: 0.5x to 4x | Variable magnification (zoom): 0.63-6.3x |
-| **Sample types** | Similar in size (one magnification fits all) | Vary in size (quick magnification adjustment) |
+| **Detection optics** 	| Fixed high-quality lenses: 2x-10x | Variable magnification (zoom): 0.63x-6.3x |
+| **Sample types** | Similar in size (manual lens swap for different magnification) | High variability in size (motorized magnification adjustment) |
 | **Space requirements** | Minimal (lab bench) | Dedicated room | 
-| **Best suited for** | Lab(s) with similar samples | Core facility with many types of samples |
+| **Best suited for** | Labs with similar samples | Core facility with many types of samples |
 | **Approximate cost, EUR** | 100k | 170k |
 
-Exchanging lenses on BT is as simple as on DSLR Nikon camera (F-mount in both cases), but it may become cumbersome if many people use the system (e.g. in core facility) and frequently swap/drop the lenses.
-
+Exchanging lenses on BT is straightforward but it may become cumbersome if many people with little training use the system (e.g. in core facility) and frequently swap/drop the lenses.
 
 
 ## Is BT-mesoSPIM for me?
