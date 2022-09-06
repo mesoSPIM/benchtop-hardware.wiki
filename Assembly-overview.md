@@ -10,8 +10,8 @@ Laser light from the fiber output is collimated by L1 and then redirected into t
 
 ## Mechanical design
 ![Left excitation arm 3D](images/3D/left-arm-CAD.svg)
-![Left excitation arm 3D front view](images/3D/left-arm-CAD-front.png)
-3D rendering of the left excitation arm. The parts that need customization in a machine shop are marked red.
+![Excitation arms](images/3D/both-arms-identical.png)
+3D rendering of the excitation arms. Parts that need customization in a machine shop are marked red.
 
 Note: Excitation and detection objectives' optical axes are about **135 mm** above the optical table.
 
