@@ -10,7 +10,7 @@ Laser light from the fiber output is collimated by L1 and then redirected into t
 
 ## Mechanical design
 ![Left excitation arm 3D](images/3D/left-arm-CAD.svg)
-![Excitation arms](images/3D/both-arms-identical.png)
+![Excitation arms](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor2021/mesoSPIM/renderings/excitation/excitation-latest.png)
 3D rendering of the excitation arms. Parts that need customization in a machine shop are marked red.
 
 Note: Excitation and detection objectives' optical axes are about **135 mm** above the optical table.
@@ -27,7 +27,7 @@ Detection arms consists of a camera with telecentric lens attached, and filter w
 
 ## Mechanical design
 [UPDATE with 3D printed filter wheel]
-![Detection overview](images/3D/detection-overview.png)
+![Detection overview](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor2021/mesoSPIM/renderings/detection/detection-latest.png)
 The lens mount (red) consists of two 3D printed parts bolted together and attached to the rail carriage with M6 bolts. 
 The filter wheel (red) is 3D printed and motorized with Robotis Dynamixel servo, with 5 filter positions.
 
