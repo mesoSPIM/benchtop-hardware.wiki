@@ -3,10 +3,12 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 ## Key features
 - compatibility with all clearing techniques including CLARITY, CUBIC, and iDISCO
 - dual-sided axially scanned lightsheet excitation for uniform optical sectioning across entire field of view
-- large field of view (diagonal from 0.25 up to 25 mm) using new-generation sCMOS cameras
-- air objectives 2x to 10x with tested field flatness and resolution
+- large field of view (diagonal from 0.125 up to 25 mm) using new-generation sCMOS cameras
+- air objectives from 0.9x up to 20x with tested field flatness and resolution:
+  * Telecentric lenses: 0.9x and 1.2x 
+  * Mitutoyo Plan Apo objectives: 2x, 5x, 7.5x, 10x, 20x
 - motorized stages with long travel range (50x50x100 mm) and sub-micron precision
-- resolution up to 2 µm in XY and 6 µm in Z
+- resolution up to 1.8 µm in XY and 3.5 µm in Z
 - open-source hardware and software, open for modifications and upgrades
 - compact system dimensions: 450x450x600 mm (excluding cables and electronics).
 
@@ -16,7 +18,7 @@ The budget estimate is about 100k EUR for basic configuration. You can trim it d
 ## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
 | 					| **Benchtop mesoSPIM** | **Optical Table mesoSPIM (v5)** |
 |----------|----------|--------------------|
-| **Detection optics** 	| Fixed high-quality lenses: 2x-10x | Variable magnification (zoom): 0.63x-6.3x |
+| **Detection optics** 	| Fixed high-quality lenses: 0.9x-20x | Variable magnification (zoom): 0.63x-6.3x |
 | **Sample types** | Similar in size (manual lens swap for different magnification) | High variability in size (motorized magnification adjustment) |
 | **Space requirements** | Minimal (lab bench) | Dedicated room | 
 | **Best suited for** | Labs with similar samples | Core facility with many types of samples |
