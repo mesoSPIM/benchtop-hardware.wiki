@@ -3,7 +3,7 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 ## Key features
 - compatibility with all clearing techniques including CLARITY, CUBIC, and iDISCO
 - dual-sided axially scanned lightsheet excitation for uniform optical sectioning across entire field of view
-- large field of view (diagonal from 0.125 up to 25 mm) using new-generation sCMOS cameras
+- large field of view using new-generation sCMOS cameras (FOV diagonal = 25 mm / objective magnification)
 - air objectives from 0.9x up to 20x with tested field flatness and resolution:
   * Telecentric lenses: 0.9x and 1.2x 
   * Mitutoyo Plan Apo objectives: 2x, 5x, 7.5x, 10x, 20x
@@ -18,8 +18,8 @@ The budget estimate is about 95k EUR for basic configuration. You can trim it do
 ## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
 | 					| **Benchtop mesoSPIM** | **Optical Table mesoSPIM (v5)** |
 |----------|----------|--------------------|
-|**Isotropic optical resolution**| 3 $\mu m$ (at 5x) | 6 $\mu m$ (at 4x) |
-|**Magnification range**| 0.9x-20x |0.63x-6.3x|
+|**Isotropic optical resolution (approx.)**| 3 $\mu m$ (at 5x) | 6 $\mu m$ (at 4x) |
+|**Magnification range**| 0.9x - 20x |0.63x - 6.3x|
 | **Detection objectives** 	| Fixed-magnification (manual exchange) | Variable magnification (via motorized zoom)  |
 | **Camera sensor FOV (diagonal)** | 25 mm | 19 mm |
 | **Pixel size** | 4.25 $\mu m$  | 6.5 $\mu m$  |
