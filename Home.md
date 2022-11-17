@@ -16,17 +16,22 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 The budget estimate is about 95k EUR for basic configuration. You can trim it down by e.g. using fewer laser lines (or upcycling some old lasers that you have), smaller range of detection objectives (buy what you really need), and upgrade it later.
 
 ## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
-| 					| **Benchtop mesoSPIM** | **Optical Table mesoSPIM (v5)** |
+
+The *excitation* optics are identical to V5, but with more compact folding and optimized scanning parameters.
+
+The *detection* path uses new exchangeable long-WD air objectives (e.g. Mitutoyo Plan Apo), as opposed to an objective with variable zoom (Olympus PLAPO 1x). The new objectives offer better imaging quality (field flatness and resolution) than zoom lenses. We tested various detection objectives with various magnification from 0.9X up to 20X suitable for mesoSPIM.
+
+| 					| **Optical Table mesoSPIM (v5)** | **Benchtop mesoSPIM** |
 |----------|----------|--------------------|
-|**Isotropic optical resolution (approx.)**| 3 $\mu m$ (at 5x) | 6 $\mu m$ (at 4x) |
-|**Magnification range**| 0.9x - 20x |0.63x - 6.3x|
-| **Detection objectives** 	| Fixed-magnification (manual exchange) | Variable magnification (via motorized zoom)  |
-| **Camera sensor FOV (diagonal)** | 25 mm | 19 mm |
-| **Pixel size** | 4.25 $\mu m$  | 6.5 $\mu m$  |
-| **Pixels/image** | 15 MP| 4 MP |
-| **Footprint** | 0.25 $m^2$ | 1 $m^2$ | 
-| **Mobile** | yes | no |
-| **Approximate cost, EUR** | 95k | 170k |
+|**Isotropic optical resolution (approx.)**| 6 $\mu m$ (at 4x) | 3 $\mu m$ (at 5x) | 
+|**Magnification range**| 0.63x - 6.3x | 0.9x - 20x | 
+| **Detection objectives** 	|  Variable magnification (via motorized zoom)  | Fixed-magnification (manual exchange) |
+| **Camera sensor FOV (diagonal)** | 19 mm |  25 mm |
+| **Pixel size** | 6.5 $\mu m$  | 4.25 $\mu m$  | 
+| **Pixels/image** | 4 MP | 15 MP |
+| **Footprint** | 1 $m^2$ |  0.25 $m^2$ |
+| **Mobile** |  no | yes |
+| **Approximate cost, EUR** | 170k | 95k | 
 
 
 ## Is BT-mesoSPIM for me?
