@@ -13,18 +13,20 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 - compact system dimensions: 450x450x600 mm (excluding cables and electronics).
 
 ## How much does it cost?
-The budget estimate is about 100k EUR for basic configuration. You can trim it down by e.g. using fewer laser lines (or upcycling some old lasers that you have), and upgrade it later to include more lines.
+The budget estimate is about 95k EUR for basic configuration. You can trim it down by e.g. using fewer laser lines (or upcycling some old lasers that you have), smaller range of detection objectives (buy what you really need), and upgrade it later.
 
 ## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
 | 					| **Benchtop mesoSPIM** | **Optical Table mesoSPIM (v5)** |
 |----------|----------|--------------------|
-| **Detection optics** 	| Fixed high-quality lenses: 0.9x-20x | Variable magnification (zoom): 0.63x-6.3x |
-| **Sample types** | Similar in size (manual lens swap for different magnification) | High variability in size (motorized magnification adjustment) |
-| **Space requirements** | Minimal (lab bench) | Dedicated room | 
-| **Best suited for** | Labs with similar samples | Core facility with many types of samples |
-| **Approximate cost, EUR** | 100k | 170k |
-
-Exchanging lenses on BT is straightforward but it may become cumbersome if many people with little training use the system (e.g. in core facility) and frequently swap/drop the lenses.
+|**Isotropic optical resolution**| 3 $\mu m$ (at 5x) | 6 $\mu m$ (at 4x) |
+|**Magnification range**| 0.9x-20x |0.63x-6.3x|
+| **Detection objectives** 	| Fixed-magnification (manual exchange) | Variable magnification (via motorized zoom)  |
+| **Camera sensor FOV (diagonal)** | 25 mm | 19 mm |
+| **Pixel size** | 4.25 $\mu m$  | 6.5 $\mu m$  |
+| **Pixels/image** | 15 MP| 4 MP |
+| **Footprint** | 0.25 $m^2$ | 1 $m^2$ | 
+| **Mobile** | yes | no |
+| **Approximate cost, EUR** | 95k | 170k |
 
 
 ## Is BT-mesoSPIM for me?
