@@ -45,7 +45,7 @@ Many open-source projects become abandoned when the founding author moves to a n
 
 
 ## Where do I start?
-Check our assembly [overview](Assembly-overview) and [bill of materials](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-v2/parts-list/Benchtop-partslist-latest.xlsx). Once you made your mind and have the budget, start ordering parts - depending on vendor, lead times up to 8 weeks can be expected.
+Check our assembly [overview](Assembly-overview) and [bill of materials](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx). Once you made your mind and have the budget, start ordering parts - depending on vendor, lead times up to 8 weeks can be expected.
 
 The detailed assembly instructions are available through menu on the right.
 
