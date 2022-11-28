@@ -3,26 +3,35 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 ## Key features
 - compatibility with all clearing techniques including CLARITY, CUBIC, and iDISCO
 - dual-sided axially scanned lightsheet excitation for uniform optical sectioning across entire field of view
-- large field of view (diagonal from 0.25 up to 25 mm) using new-generation sCMOS cameras
-- air objectives 2x to 10x with tested field flatness and resolution
+- large field of view using new-generation sCMOS cameras (FOV diagonal = 25 mm / objective magnification)
+- air objectives from 0.9x up to 20x with tested field flatness and resolution:
+  * Telecentric lenses: 0.9x and 1.2x 
+  * Mitutoyo Plan Apo objectives: 2x, 5x, 7.5x, 10x, 20x
 - motorized stages with long travel range (50x50x100 mm) and sub-micron precision
-- resolution up to 2 µm in XY and 6 µm in Z
+- resolution up to 1.8 µm in XY and 3.5 µm in Z
 - open-source hardware and software, open for modifications and upgrades
 - compact system dimensions: 450x450x600 mm (excluding cables and electronics).
 
 ## How much does it cost?
-The budget estimate is about 100k EUR for basic configuration. You can trim it down by e.g. using fewer laser lines (or upcycling some old lasers that you have), and upgrade it later to include more lines.
+The budget estimate is about 95k EUR for basic configuration. You can trim it down by e.g. using fewer laser lines (or upcycling some old lasers that you have), smaller range of detection objectives (buy what you really need), and upgrade it later.
 
 ## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
-| 					| **Benchtop mesoSPIM** | **Optical Table mesoSPIM (v5)** |
-|----------|----------|--------------------|
-| **Detection optics** 	| Fixed high-quality lenses: 2x-10x | Variable magnification (zoom): 0.63x-6.3x |
-| **Sample types** | Similar in size (manual lens swap for different magnification) | High variability in size (motorized magnification adjustment) |
-| **Space requirements** | Minimal (lab bench) | Dedicated room | 
-| **Best suited for** | Labs with similar samples | Core facility with many types of samples |
-| **Approximate cost, EUR** | 100k | 170k |
 
-Exchanging lenses on BT is straightforward but it may become cumbersome if many people with little training use the system (e.g. in core facility) and frequently swap/drop the lenses.
+The *excitation* optics are identical to V5, but with more compact folding and optimized scanning parameters.
+
+The *detection* path uses new exchangeable long-WD air objectives (e.g. Mitutoyo Plan Apo), as opposed to an objective with variable zoom (Olympus PLAPO 1x). The new objectives offer better imaging quality (field flatness and resolution) than zoom lenses. We tested various detection objectives with various magnification from 0.9X up to 20X suitable for mesoSPIM.
+
+| 					| **Optical Table mesoSPIM (v5)** | **Benchtop mesoSPIM** |
+|----------|----------|--------------------|
+|**Isotropic optical resolution (approx.)**| 6 $\mu m$ (at 4x) | 3 $\mu m$ (at 5x) | 
+|**Magnification range**| 0.63x - 6.3x | 0.9x - 20x | 
+| **Detection objectives** 	|  Variable magnification (via motorized zoom)  | Fixed-magnification (manual exchange) |
+| **Camera sensor FOV (diagonal)** | 19 mm |  25 mm |
+| **Pixel size** | 6.5 $\mu m$  | 4.25 $\mu m$  | 
+| **Pixels/image** | 4 MP | 15 MP |
+| **Footprint** | 1 $m^2$ |  0.25 $m^2$ |
+| **Mobile** |  no | yes |
+| **Approximate cost, EUR** | 170k | 95k | 
 
 
 ## Is BT-mesoSPIM for me?
@@ -36,7 +45,7 @@ Many open-source projects become abandoned when the founding author moves to a n
 
 
 ## Where do I start?
-Check our assembly [overview](Assembly-overview) and [bill of materials](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-v2/parts-list/Benchtop-partslist-latest.xlsx). Once you made your mind and have the budget, start ordering parts - depending on vendor, lead times up to 8 weeks can be expected.
+Check our assembly [overview](Assembly-overview) and [bill of materials](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx). Once you made your mind and have the budget, start ordering parts - depending on vendor, lead times up to 8 weeks can be expected.
 
 The detailed assembly instructions are available through menu on the right.
 
