@@ -23,12 +23,11 @@ The laser is directed into one of the arm using internal switching mechanism  - 
 
 # Detection arm
 ## Optical design
-Detection arms consists of a camera with telecentric lens attached, and filter wheel with emission filters in front of the lens.
+Detection arm consists of a camera with tube lens, objective, and motorized filter wheel (blue) with emission filters.
 
 ## Mechanical design
 ![Detection overview](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor2021/mesoSPIM/renderings/detection/detection-latest.png)
-The lens mount (red) consists of two 3D printed parts bolted together and attached to the rail carriage with M6 bolts. 
-The filter wheel (red) is 3D printed and motorized with Robotis Dynamixel servo, with 5 filter positions.
+The camera (Photometrix Iris 15) is attached to the lens tube with F-mount adapter. The tube lens mount (red) consists of 3D printed holder on a rail carriage. The motorized filter wheel (blue, Zwo EFW-Mini) has 5 filter slots and accepts standard 25-mm fluorescence filters.
 
 
 # Sample stages
