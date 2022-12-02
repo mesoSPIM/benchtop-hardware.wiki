@@ -21,7 +21,7 @@ The *excitation* optics are identical to V5, but with more compact folding and o
 
 The *detection* path uses new exchangeable long-WD air objectives (e.g. Mitutoyo Plan Apo), as opposed to an objective with variable zoom (Olympus PLAPO 1x). The new objectives offer better imaging quality (field flatness and resolution) than zoom lenses. We tested various detection objectives with various magnification from 0.9X up to 20X suitable for mesoSPIM.
 
-| 					| **Optical Table mesoSPIM (v5)** | **Benchtop mesoSPIM** |
+| 					| **Optical Table mesoSPIM (v5)** | **Benchtop mesoSPIM-2.0** |
 |----------|----------|--------------------|
 |**Isotropic optical resolution (approx.)**| 6 $\mu m$ (at 4x) | 3 $\mu m$ (at 5x) | 
 |**Magnification range**| 0.63x - 6.3x | 0.9x - 20x | 
@@ -33,6 +33,9 @@ The *detection* path uses new exchangeable long-WD air objectives (e.g. Mitutoyo
 | **Mobile** |  no | yes |
 | **Approximate cost, EUR** | 170k | 95k | 
 
+To see the difference in biological context, see below the comparison of mouse CNS imaged at 5X using mesoSPIM-v5 vs Benchtop mesoSPIM-2.0. This figure shows single field of view on Thy1-M-GPF mouse cerebellum and medulla, cleared with vDISCO (sample by Ruiyao Marika Cai, Ertürk Lab).
+
+![mesoSPIM v5 vs 2.0 comparison](images/samples/Fig1-FOVandImageQuality.png)
 
 ## Is BT-mesoSPIM for me?
 Open-source research microscope has its advantages and tradeoffs, depending on your values. If you are willing to spend more money but obtain the imaging data as quickly as possible, without bothering about technical aspects and customization, you should consider commercial solutions. If you want to truly own your microscope, take responsibility for its success and troubleshooting, be able to customize it to your needs, and are technically savvy, mesoSPIM is for you. It is an investment not only in hardware, but in your lab's imaging and technical expertise. This is a decision about values and mindset, not just microscope. And if you decide to go mesoSPIM, you are not alone - there is a growing community of enthusiastic owners and developers who can help you.
