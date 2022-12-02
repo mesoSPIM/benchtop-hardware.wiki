@@ -15,13 +15,13 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
 ## How much does it cost?
 The budget estimate is about 95k EUR for basic configuration. You can trim it down by e.g. using fewer laser lines (or upcycling some old lasers that you have), smaller range of detection objectives (buy what you really need), and upgrade it later.
 
-## What's the difference between Benchtop and Optical Table (v5) mesoSPIMs?
+## What's the difference between Benchtop and first-generation (v5) mesoSPIMs?
 
-The *excitation* optics are identical to V5, but with more compact folding and optimized scanning parameters.
+The *excitation* optics are identical to v5, but with more compact folding and optimized scanning parameters.
 
-The *detection* path uses new exchangeable long-WD air objectives (e.g. Mitutoyo Plan Apo), as opposed to an objective with variable zoom (Olympus PLAPO 1x). The new objectives offer better imaging quality (field flatness and resolution) than zoom lenses. We tested various detection objectives with various magnification from 0.9X up to 20X suitable for mesoSPIM.
+The *detection* path uses new exchangeable long-WD air objectives (e.g. Mitutoyo Plan Apo), as opposed to an objective with variable zoom (Olympus PLAPO 1x). The new objectives offer better imaging quality (field flatness and resolution) than zoom lenses. We thoroughly tested suitable detection objectives with magnification from 0.9X up to 20X and selected those that deliver the best performance for cleared sample imaging.
 
-| 					| **Optical Table mesoSPIM (v5)** | **Benchtop mesoSPIM-2.0** |
+| 					| **Gen.1 mesoSPIM (v5)** | **Benchtop mesoSPIM-2.0** |
 |----------|----------|--------------------|
 |**Isotropic optical resolution (approx.)**| 6 $\mu m$ (at 4x) | 3 $\mu m$ (at 5x) | 
 |**Magnification range**| 0.63x - 6.3x | 0.9x - 20x | 
