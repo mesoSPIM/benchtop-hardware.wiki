@@ -4,8 +4,8 @@
 
 ## Cameras
 
-| **Model** | **FOV: W x H, diagonal, mm** | **Pixel array** | **Pixel size, $\mu m$** | MP/image | **Notes** |
-|----------|----------|--------------------|
+| **Model** | **FOV: W x H, diagonal, mm** | **Pixel array** | **Pixel size, $\mu m$** | **Megapixels** | **Notes** |
+|----------|----------|--------------------| -- | -- | -- |
 |**Hamamatsu Orca 4.0v3**| 13.312 x 13.312, diag. 18.8 | 2048 x 2048 | 6.5 | 4.2 MP | Use the version with PCIe frame grabber, not the USB3 (the latter is too slow) |
 |**Hamamatsu Orca Fusion** | 14.976 x 14.976, diag. 21.2  | 2304 x 2304 | 6.5 | 5.3 MP | Use CoaXPress frame grabber version, NOT the USB3. |
 |**Teledyne Photometrix Kinetix** | 20.8 x 20.8, diag. 29.4 | 3200 x 3200 | 6.5 | 10.2 MP | Currently being tested. |
