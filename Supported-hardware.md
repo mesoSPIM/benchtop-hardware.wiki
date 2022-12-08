@@ -1,4 +1,4 @@
-## Supported hardware
+## Modularity
  
  The mesoSPIM software is compatible with various hardware, and your particular system can be defined using the config file. In other words, the hardware can be added, replaced or upgraded in a modular way. See [config file examples](https://github.com/mesoSPIM/mesoSPIM-control/tree/master/mesoSPIM/config/examples).
 
