@@ -11,7 +11,7 @@ Laser light from the fiber output is collimated by L1 and then redirected into t
 ## Mechanical design
 ![Left excitation arm 3D](images/3D/left-arm-CAD.svg)
 ![Excitation arms](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor2021/mesoSPIM/renderings/excitation/excitation-latest.png)
-3D rendering of the excitation arms. Parts that need customization/making in a machine shop are marked red and blue.
+3D rendering of the excitation arms. Parts that need customization/making in a machine shop are marked red.
 
 Note: Excitation and detection objectives' optical axes are about **135 mm** above the optical table.
 
