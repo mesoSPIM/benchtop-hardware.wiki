@@ -20,3 +20,5 @@ Industrial telecentric lenses with high field flatness.
 ![Detection path CAD](images/3D/detection-path-CAD.png)
 
 In both configurations the camera and objective are mounted on a focusing linear stage which adjusts the objective position to match the light-sheet illumination plane.
+
+Red part are 3D printed holders for the objective and the camera. The objective holder rail carrier should be clamped tight, while the camera holder carrier should be left loose on the rail to avoid over-constraining. 
