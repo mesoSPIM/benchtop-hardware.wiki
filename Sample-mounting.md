@@ -1,6 +1,6 @@
 Depending on clearing method and sample type, mounting can be done with:
 * clamps
-* immersion cuvettes
+* immersion (dipping) cuvettes
 * non-immersion cuvettes
 
 ![Sample holders CAD](images/3D/sample-holders-labeled-CAD.png)
@@ -16,8 +16,9 @@ The cuvette also separates the outer, stationary chamber (filled with 50-100 ml 
 
 ## Non-dipped cuvettes
 For very large samples, such as whole mouse, dipping into a stationary chamber becomes impractical. 
-The sample can be inserted into a large cuvette that is held from the top. 
-:warning: This mountig method presents some challenges for imaging because moving the cuvette along X (left-right) shifts the optical ETL sesstings, while moving in Z shifts the focus plane, due to changing optical path for both illumination and detection. These changes must be compensated in the acquisition software with ETL adjustments for different tiles, and focus adjustment in the start vs the end of Z-stack.
+The sample can be inserted into a large cuvette that is held from the top and imaged difectly, without dipping.
+
+:warning: This mountig method presents some challenges for imaging because moving the cuvette along X (left-right) shifts the optical ETL settings, while moving in Z shifts the focus plane, due to changing optical path for both illumination and detection. These changes must be compensated in the acquisition software with ETL adjustments for different tiles, and focus adjustment in the start vs the end of Z-stack.
 
 
 Review [Sample Handling Guides for mesoSPIM](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_sample_handling)
