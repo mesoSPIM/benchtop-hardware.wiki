@@ -12,7 +12,7 @@ This method also accomodates samples that are embedded in agarose block (suitabl
 
 ## Dipping cuvettes
 Samples that are prepared with water-based or hydrogel protocol (CLARITY, CUBIC) are typically softer and require a dipping cuvette. 
-The cuvette also separates the outer, stationary chamber (filled with 50-100 ml of matching oil) from the sample immersion medium which is often subject to evaporation, or has higher cost.
+The cuvette also separates the outer, stationary chamber (filled with 50-100 ml of matching oil) from the sample mounting medium which is often expensive and subject to evaporation.
 
 ## Non-dipped cuvettes
 For very large samples, such as whole mouse, dipping into a stationary chamber becomes impractical. 
