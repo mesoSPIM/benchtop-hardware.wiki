@@ -24,3 +24,7 @@ In both configurations the camera and objective are mounted on a focusing linear
 Red parts are 3D printed holders for the objective and the camera. 
 
 :warning: The objective holder rail carrier should be clamped tight, while the camera holder carrier should be left loose on the rail to avoid over-constraining. 
+
+Detection objectives [summary table](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Detection-obj-overview.xlsx).
+
+Recommended [parts list](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx)
