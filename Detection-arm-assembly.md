@@ -21,4 +21,6 @@ Industrial telecentric lenses with high field flatness.
 
 In both configurations the camera and objective are mounted on a focusing linear stage which adjusts the objective position to match the light-sheet illumination plane.
 
-Red part are 3D printed holders for the objective and the camera. The objective holder rail carrier should be clamped tight, while the camera holder carrier should be left loose on the rail to avoid over-constraining. 
+Red parts are 3D printed holders for the objective and the camera. 
+
+:warning: The objective holder rail carrier should be clamped tight, while the camera holder carrier should be left loose on the rail to avoid over-constraining. 
