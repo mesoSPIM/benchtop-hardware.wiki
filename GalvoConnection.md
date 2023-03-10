@@ -27,7 +27,3 @@ In our case, the AO command is single-ended (+/-CMD, GND), so -CMD (Pin3) must b
 Servo boards MUST be mounted on adequate heat sinks for proper heat dissipation. Their location should be away from optical path, ideally at the backplane of the system, so they do not heat up the optical components (which can lead to misalignment). 
 
 ![Servo heatsinks](images/photos/galvos/servo-heatsink1.jpg)
-
-Galvos must also have heat sinks on them, and adequate ventilation should be provided to let hot air out of the system.
-
-![Galvo heatsinks](images/photos/galvos/galvo-heatsink1.jpg)
