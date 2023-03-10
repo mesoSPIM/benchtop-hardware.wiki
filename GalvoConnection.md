@@ -6,7 +6,7 @@ The default current supply for QS15X is a bulky and unsafe linear PSU with bare 
 
 The PSU for older galvo models [GPS011](https://www.thorlabs.com/thorproduct.cfm?partnumber=GPS011) (unfortunately now deprecated) gives enough voltage and power (+/-15V, 3A) and is nicely packed in a 2-output enclosure. Its power cable needs a home-built adapter: 3 thick wires soldered to the power cables of QS15X servo, inserted into Molex connector and isolated with electric tape (Fig below). Note that wire color code does not match between PSU and servo cable (black -> white)! Double-check the polarity with multimeter before plugging the power into the servo board.
 
-:wrench: Other power supplies can be used, if they provide voltage between $\pm$ 15V to $\pm$ 24V DC and current 3-4 A.
+:wrench: Other power supplies can be used, if they provide voltage between $\pm$ 15V to $\pm$ 24V DC and current 3-4 A. Linear power supplies are preferred over switching ones, because they provide more stable voltage (less noise).
 
 ### AO command cable
 The QS15X command cable has 3 terminals (+CMD, GNA, -CMD).
