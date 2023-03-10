@@ -1,10 +1,12 @@
 ## Connecting 15-mm Thorlabs galvos (QS15X)
 ### Power supply
-The default current supply for QS15X is a bulky and unsafe linear PSU with bare terminals sticking out.
+The default Thorlabs power supply for QS15X is a bulky and heavy linear PSU.
+
+:warning: This PSU has bare terminals sticking out, including live wires (110/220V). Make sure to follow safety rules and preferably talk to electrical engineer if you use it. Improper wiring and terminals isolation can lead to short-circuit and fire.
 
 ![image](https://user-images.githubusercontent.com/10835134/224296149-dac4224c-a5ed-465e-a0f0-18fcc5e4c36a.png)
 
-The PSU for older galvo models [GPS011](https://www.thorlabs.com/thorproduct.cfm?partnumber=GPS011) (unfortunately now deprecated) gives enough voltage and power (+/-15V, 3A) and is nicely packed in a 2-output enclosure. Its power cable needs a home-built adapter: 3 thick wires soldered to the power cables of QS15X servo, inserted into Molex connector and isolated with electric tape (Fig below). Note that wire color code does not match between PSU and servo cable (black -> white)! Double-check the polarity with multimeter before plugging the power into the servo board.
+:bulb: The PSU for older galvo models [GPS011](https://www.thorlabs.com/thorproduct.cfm?partnumber=GPS011) (unfortunately now deprecated) gives enough voltage and power (+/-15V, 3A) and is nicely packed in a 2-output enclosure. Its power cable needs a home-built adapter: 3 thick wires soldered to the power cables of QS15X servo, inserted into Molex connector and isolated with electric tape (Fig below). Note that wire color code does not match between PSU and servo cable (black -> white)! Double-check the polarity with multimeter before plugging the power into the servo board.
 
 :wrench: Other power supplies can be used, if they provide voltage between $\pm$ 15V to $\pm$ 24V DC and current 3-4 A. Linear power supplies are preferred over switching ones, because they provide more stable voltage (less noise).
 
