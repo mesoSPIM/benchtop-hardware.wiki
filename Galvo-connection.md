@@ -8,7 +8,7 @@ The default Thorlabs power supply for QS15X is a bulky and heavy linear PSU.
 
 :bulb: The PSU for older galvo models [GPS011-EC/US](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=7616&pn=GPS011-EC) gives enough voltage and power (+/-15V, 3A) and is nicely packed in a 2-output enclosure. 
 
-![GPS011-EC/US PSU](https://user-images.githubusercontent.com/10835134/224445118-451045ae-793f-42ae-aa68-4a6935f5d988.png)
+![GPS011-EC/US PSU](https://user-images.githubusercontent.com/10835134/224445330-d5d3bfb9-1e47-413f-a430-fa599576ed6d.png)
 
 Its power cable needs a home-built adapter: 3 thick wires soldered to the power cables of QS15X servo, inserted into Molex connector and isolated with electric tape (Fig below). Note that wire color code does not match between PSU and servo cable (black -> white)! Double-check the polarity with multimeter before plugging the power into the servo board.
 
