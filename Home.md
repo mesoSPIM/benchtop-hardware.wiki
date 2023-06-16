@@ -8,7 +8,7 @@ Just like its predecessor, [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-ha
   * Telecentric lenses: 0.9x and 1.2x 
   * Mitutoyo Plan Apo objectives: 2x, 5x, 7.5x, 10x, 20x
 - motorized stages with long travel range (50x50x100 mm) and sub-micron precision
-- resolution up to 1.8 µm in XY and 3.5 µm in Z
+- resolution up to 1.5 µm in XY and 3.3 µm in Z
 - open-source hardware and software, open for modifications and upgrades
 - compact system dimensions: 450x450x600 mm (excluding cables and electronics).
 
@@ -21,9 +21,9 @@ The *excitation* optics are identical to v5, but with more compact folding and o
 
 The *detection* path uses new exchangeable long-WD air objectives (e.g. Mitutoyo Plan Apo), as opposed to an objective with variable zoom (Olympus PLAPO 1x). The new objectives offer better imaging quality (field flatness and resolution) than zoom lenses. We thoroughly tested suitable detection objectives with magnification from 0.9X up to 20X and selected those that deliver the best performance for cleared sample imaging.
 
-| 					| **Gen.1 mesoSPIM (v5)** | **Benchtop mesoSPIM-2.0** |
+| 					| **mesoSPIM v.5** | **Benchtop mesoSPIM** |
 |----------|----------|--------------------|
-|**Isotropic optical resolution (approx.)**| 6 $\mu m$ (at 4x) | 3 $\mu m$ (at 5x) | 
+|**Near-isotropic optical resolution (approx.)**| 6 $\mu m$ (at 4x) | 3 $\mu m$ (at 5x) | 
 |**Magnification range**| 0.63x - 6.3x | 0.9x - 20x | 
 | **Detection objectives** 	|  Variable magnification (via motorized zoom)  | Fixed-magnification (manual exchange) |
 | **Camera sensor FOV (diagonal)** | 19 mm |  25 mm |
@@ -33,7 +33,7 @@ The *detection* path uses new exchangeable long-WD air objectives (e.g. Mitutoyo
 | **Mobile** |  no | yes |
 | **Approximate cost, EUR** | 170k | 95k | 
 
-To see the difference in biological context, see below the comparison of mouse CNS imaged at 5X using mesoSPIM-v5 vs Benchtop mesoSPIM-2.0. This figure shows single field of view on Thy1-M-GPF mouse cerebellum and medulla, cleared with vDISCO (sample by Ruiyao Marika Cai, Ertürk Lab).
+To see the difference in biological context, see below the comparison of mouse CNS imaged at 5X using mesoSPIM-v5 vs Benchtop. This figure shows single field of view on Thy1-M-GPF mouse cerebellum and medulla, cleared with vDISCO (sample by Ruiyao Marika Cai, Ertürk Lab).
 
 ![mesoSPIM v5 vs 2.0 comparison](images/samples/Fig1-FOVandImageQuality.png)
 
