@@ -3,7 +3,8 @@ Depending on clearing method and sample type, mounting can be done with:
 * immersion (dipping) cuvettes
 * non-immersion cuvettes
 
-![Sample holders CAD](images/3D/sample-holders-labeled-CAD.png)
+
+![Fig1f](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/68417dfc-b000-4e40-94b8-edd4fcc8fe98)
 
 ## Clamps
 DBE, BABB and ECi tend to dissolve several types of plastic. 3D-printed parts made from polyamide (nylon, PA12) are resistant to these solvents. The sample is clamped using the (top) moving jaw and dipped directly into imaging medium (DBE, BABB, or ECi). Samples from 3 mm to 40 mm tall can be imaged this way.
