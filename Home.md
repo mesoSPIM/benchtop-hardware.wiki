@@ -25,6 +25,7 @@ To see the difference in biological context, see below the comparison of mouse C
 ***
 ![Fig2cd](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/887bc529-fd55-4bda-8e22-298142875905)
 
+***
 ## Is Benchtop mesoSPIM for me?
 Open-source research microscope has its advantages and tradeoffs, depending on your values and budget. If you are willing to spend more money but obtain the imaging data as quickly as possible, without bothering about technical aspects and customization, you should consider commercial solutions. If you want to truly own your microscope, take responsibility for its troubleshooting, pride for its excellence, be able to customize it to your needs, and are technically savvy, mesoSPIM is for you. It is an investment not only in hardware, but in your lab's imaging and technical expertise, which takes some time but pays off later. This is a decision about values and mindset, not just microscope. And if you decide to go mesoSPIM, you are not alone - there is a growing community of enthusiastic owners and developers who can help you.
 
