@@ -17,6 +17,10 @@ This configuration supports direct software control of up to 4 laser lines and u
 
 Shutter is not required because lasers can be completely turned off with the ENABLE digital signals.
 
+![Wiring diagram](images/2D/BNC-2110-connections.svg)
+
+***
+
 # Connecting the National Instruments devices
 The National Instruments (NI) devices are used for generation of analog and digital signals that control the system.
 ## Components required
