@@ -13,9 +13,7 @@ This configuration supports direct software control of up to 4 laser lines and u
 | do1 ('/PXI1Slot4/ctr0') | camera trigger | BNC cable from PFI12 / P2.4 ('/PXI1Slot4/ctr0') connects to camera's *Trig_IN* terminal. |
 | do2 ('/PXI1Slot4/ctr1') | stage trigger | BNC cable from PFI13 / P2.5 ('/PXI1Slot4/ctr1') connects to ASI Tiger *Trig_IN* terminal. |
 | do3 ('/PXI1Slot4/port0/line1') | left/right arm illumination | Switching between two fibers is performed by the laser combiner (dual-output model). The digital output '/PXI1Slot4/port0/line1' is connected to the laser combiner input terminal. |
-| do4:7 ('PXI1Slot4/port0/line2:5) | laser ENABLE | Digital ON/OFF switching of the lasers |
-
-Shutter is not required because lasers can be completely turned off with the ENABLE digital signals.
+| do4:7 ('PXI1Slot4/port0/line2:5) | laser ENABLE | Digital ON/OFF switching of the lasers. Shutter is not required because lasers can be completely turned off with the ENABLE digital signals. |
 
 ![Wiring diagram](images/2D/BNC-2110-connections.svg)
 
