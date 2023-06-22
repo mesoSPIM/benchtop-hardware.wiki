@@ -2,6 +2,7 @@ Depending on clearing method and sample type, mounting can be done with:
 * clamps
 * immersion (dipping) cuvettes
 * non-immersion cuvettes
+* SPIM-Tower
 
 
 ![Fig1f](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/68417dfc-b000-4e40-94b8-edd4fcc8fe98)
@@ -23,3 +24,10 @@ The sample can be inserted into a large cuvette that is held from the top and im
 
 
 Review [Sample Handling Guides for mesoSPIM](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_sample_handling)
+
+## High-throughput SPIM-Tower
+![SPIM-Tower-Wiki](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/fbecbdb9-642f-4fed-807d-bc7907189393)
+
+This is a stackable sample holder that contains multiple "levels" with up to 4 samples each. Samples are mounted in stereotyped agarose blocks using the Mold. Moving from one sample to another is achieved by translation and rotation of the Tower. All parts can be 3D printed from polyamide.
+
+[SPIM-tower CAD files](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/sample_handling/SPIM-Tower)
