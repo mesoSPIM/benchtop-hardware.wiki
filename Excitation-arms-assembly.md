@@ -1,9 +1,9 @@
 # Excitation arm components
 Left and right arms are symmetrically identical, so only the components of left arm are shown below. Red color indicates custom-made or modified components. Unless specified, other part numbers are from Thorlabs catalogue.
 
-![Excitation arm assembled](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-assembled-view.svg)
+![Excitation arm assembled](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-assembled-view.svg)
 
-[![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
+[![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
 
 
 ## Technical note: fiber and collimation lens selection
