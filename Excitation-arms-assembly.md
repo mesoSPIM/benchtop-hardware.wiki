@@ -1,4 +1,12 @@
-## Fiber and collimation lens selection
+# Excitation arm components
+Left and right arms are symmetrically identical, so only the components of left arm are shown below. Red color indicates custom-made or modified components. Unless specified, other part numbers are from Thorlabs catalogue.
+
+![Excitation arm assembled](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-assembled-view.svg)
+
+[![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
+
+
+## Technical note: fiber and collimation lens selection
 Single-mode (SM) fibers have small core diameter which allow only propagation of a Gaussian (TEM00) laser mode. This makes the output beam a high-quality Gaussian beam well suited for light-sheet excitation. The SM fibers are characterized by their (beam) NA and operating wavelength range (e.g. 400-680 nm). To create a collimated beam of required diameter, the collimator lens needs to be matched to the beam NA and required beam diameter D (Figure).
 
 ![Fiber and collimation lens](images/2D/fiber-collimator.svg)
