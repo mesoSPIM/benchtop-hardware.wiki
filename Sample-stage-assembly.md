@@ -1,0 +1,28 @@
+# Connecting ASI Tiger controller to the stages
+The ASI controller has its own stage notation, which maps to Benchtop via the following table
+| ASI stage | ASI joystick | Benchtop stage |
+|----| -- | -----|
+| V/W | Up/Down |  Y (vertical sample motion) |
+| X | Left/Right | X (horizontal sample motion) |
+| Y | Left wheel | F (focus) |
+| Z | Right wheel | Z (motion along detection axis, slicing) |
+|T (or R)| No control | Theta (rotation) |
+
+## Configuring the ASI joystick
+Open the ASI Tiger Console, connect to your Tiger controller via serial port, and send the following commands to the controller:
+
+```
+J V=103 W=0
+J X=102
+J Y=123
+J Z=122
+J T=100
+1 SS Z
+2 SS Z
+3 SS Z
+SAVESET
+RESET
+```
+
+![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/49a1f0f9-0fbd-4be2-b9fc-3e3fbb12b919)
+
