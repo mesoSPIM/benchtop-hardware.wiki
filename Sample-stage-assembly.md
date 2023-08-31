@@ -9,7 +9,10 @@ The ASI controller has its own stage notation, which maps to Benchtop via the fo
 |T (or R)| No control | Theta (rotation) |
 
 ## Configuring the ASI joystick
-Open the ASI Tiger Console, connect to your Tiger controller via serial port, and send the following commands to the controller:
+1. Open the ASI Tiger Console and connect to your Tiger controller via serial port:
+![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/91124660-0541-4920-894b-c7759d21cbe1)
+
+2. Send the following commands to the controller:
 
 ```
 J V=103 W=0
