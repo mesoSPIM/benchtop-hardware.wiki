@@ -34,4 +34,6 @@ Recommended [parts list.](https://github.com/mesoSPIM/benchtop-hardware/blob/mai
 ## Assembly (exploded view)
 [![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/55c3a7ad-75dd-47d4-8228-b263b8279ec5)](https://youtu.be/lTTq0r72bNU)
 
+![Detection arm exploded view](images/3D/detection-exploded-view.svg)
+
 
