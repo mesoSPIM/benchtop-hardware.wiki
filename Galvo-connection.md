@@ -10,22 +10,20 @@ The default Thorlabs power supply for QS15X is a bulky and heavy linear PSU.
 
 ![GPS011-EC/US PSU](https://user-images.githubusercontent.com/10835134/224445330-d5d3bfb9-1e47-413f-a430-fa599576ed6d.png)
 
-Its power cable needs a home-built adapter: 3 thick wires soldered to the power cables of QS15X servo, inserted into Molex connector and isolated with electric tape (Fig below). Note that wire color code does not match between PSU and servo cable (black -> white)! Double-check the polarity with multimeter before plugging the power into the servo board.
-
 :wrench: Other power supplies can be used, if they provide voltage between $\pm$ 15V to $\pm$ 24V DC and current 3-4 A. Linear power supplies are preferred over switching ones, because they provide more stable voltage (less noise).
 
-### AO command cable
-The QS15X command cable has 3 terminals (+CMD, GNA, -CMD).
+### AO command and power cables
+Since Aug 2023 Thorlabs sells command and power cable kit [CBLS3P](https://www.thorlabs.com/thorproduct.cfm?partnumber=CBLS3P)for QS15 galvos. The kit cables have BNC connector and GPS011 power connector respectively, so no need to solder the connectors anymore.
 
 :warning: Maximal input voltage for these galvos is 5V. Make sure galvo settings in mesoSPIM config file do not exceed this value, otherwise the servo board can be damaged.
 
-In our case, the AO command is single-ended (+/-CMD, GND), so -CMD (Pin3) must be grounded and R77 jumper must be shorted, according to the servo board manual.
+In our project, the AO command is single-ended (+/-CMD, GND), so the R77 jumper on servo board must be shorted with a soldering iron, according to the board manual.
 
 :warning: The R77 jumper is very small, be careful when applying soldering bridge so you don't damage nearby components.
 
-![Galvo wiring](images/2D/galvos-wiring.svg)
+![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/29303fdc-93ac-4154-bc4d-c600c3479c9b)
 
-:warning: Each galvo comes with its matched servo board (with identical serial number). Mixing galvos/servo boards with different SN will affect galvo accuracy and peformance. If in doubt, double-check SN written on the galvo vs the servo board.
+:warning: Each galvo comes with its matched servo board (with identical serial number). Mixing galvos/servo boards with different SN will affect galvo accuracy and performance. If in doubt, double-check SN written on the galvo vs the servo board.
 
 ### Servo board heat sinks
 Servo boards MUST be mounted on adequate heat sinks for proper heat dissipation. Their location should be away from optical path, ideally at the backplane of the system, so they do not heat up the optical components (which can lead to misalignment). 
