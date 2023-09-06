@@ -1,10 +1,6 @@
 ## Connecting 15-mm Thorlabs galvos (QS15X)
 ### Power supply
-The default Thorlabs power supply for QS15X is a bulky and heavy linear PSU.
-
-:warning: This PSU has bare terminals sticking out, including live wires (110/220V). Make sure to follow safety rules and preferably talk to electrical engineer if you use it. Improper wiring and terminals isolation can lead to short-circuit and fire.
-
-![image](https://user-images.githubusercontent.com/10835134/224296149-dac4224c-a5ed-465e-a0f0-18fcc5e4c36a.png)
+:warning: The default Thorlabs power supply for QS15X is a bulky and heavy linear PSU. This PSU has bare terminals sticking out, including live wires (110/220V). Make sure to follow safety rules and preferably talk to electrical engineer if you use it. Improper wiring and terminals isolation can lead to short-circuit and fire.
 
 :bulb: The PSU for older galvo models [GPS011-EC/US](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=7616&pn=GPS011-EC) gives enough voltage and power (+/-15V, 3A) and is nicely packed in a 2-output enclosure. 
 
