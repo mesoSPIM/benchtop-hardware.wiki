@@ -17,11 +17,14 @@ Since Aug 2023 Thorlabs sells command and power cable kit [CBLS3P](https://www.t
 
 :warning: Maximal input voltage for these galvos is 5V. Make sure galvo settings in mesoSPIM config file do not exceed this value, otherwise the servo board can be damaged.
 
+![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/29303fdc-93ac-4154-bc4d-c600c3479c9b)
+
+### R77 jumper
 In our project, the AO command is single-ended (+/-CMD, GND), so the R77 jumper on servo board must be shorted with a soldering iron, according to the board manual.
 
 :warning: The R77 jumper is very small, be careful when applying soldering bridge so you don't damage nearby components.
 
-![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/29303fdc-93ac-4154-bc4d-c600c3479c9b)
+![Galvo wiring](images/2D/R77-jumper.svg)
 
 :warning: Each galvo comes with its matched servo board (with identical serial number). Mixing galvos/servo boards with different SN will affect galvo accuracy and performance. If in doubt, double-check SN written on the galvo vs the servo board.
 
