@@ -1,4 +1,4 @@
-![Assembly animation](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor2021/mesoSPIM/renderings/overview/view4/Stack.gif)
+![Assembly animation](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/renderings/overview/view4/Stack.gif)
 
 The animation above shows you the major modules: detection arm, left excitation arm,  right excitation arm, sample stages, and stationary cuvette mount, in suggested assembling sequence. This is only an overview - see the detailed instructions for each module for the latest components and their arrangement.
 
