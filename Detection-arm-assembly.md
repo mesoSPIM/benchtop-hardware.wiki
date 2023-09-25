@@ -2,12 +2,17 @@
 
 The detection path can have two interchangeable configurations:
 
-
 ## Assembly (exploded view)
 [![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/55c3a7ad-75dd-47d4-8228-b263b8279ec5)](https://youtu.be/lTTq0r72bNU)
 
 ![Detection arm exploded view](images/3D/detection-exploded-view.svg)
 
+## Installing the F-stage 
+The F (focus) stage is the first step of Benchtop building. The center of the rail XT66 must be along the breadboard center line.
+
+:exclamation: The angles of mechanical components should be kept at right angles to make optical alignment easier later. Use the *try square* to keep edges of components at right angles, before bolting them together.
+
+![settingFstage](https://github.com/mesoSPIM/benchtop-hardware/assets/145768695/f80249b1-d1bc-43f4-9c12-4fdaf16f753c)
 
 # Configurations: microscope objective vs telecentric lens
 ## Microscope objectives 
