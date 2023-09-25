@@ -10,7 +10,7 @@ The detection path can have two interchangeable configurations:
 ## Installing the F-stage 
 The F (focus) stage is the first step of Benchtop building. The center of the rail XT66 must be along the breadboard center line.
 
-:exclamation: The angles of mechanical components should be kept at right angles to make optical alignment easier later. Use the *try square* to keep edges of components at right angles, before bolting them together.
+:exclamation: The angles of mechanical components should be kept at right angles to simplify optical alignment later. Use the *try square* to keep edges of components at right angles, before bolting them together.
 
 ![settingFstage](https://github.com/mesoSPIM/benchtop-hardware/assets/145768695/f80249b1-d1bc-43f4-9c12-4fdaf16f753c)
 
