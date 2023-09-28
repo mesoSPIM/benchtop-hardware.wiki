@@ -12,6 +12,13 @@ The F (focus) stage is the first step of Benchtop building. The center of the ra
 
 :exclamation: The angles of mechanical components should be kept at right angles to simplify optical alignment later. Use the *try square* to keep edges of components at right angles, before bolting them together.
 
+### Steps
+1. Locate the top left M6 mounting hole on the breadboard as shown.
+2. 3D model of the mounted F-stage
+3. Adjust the angle between F-stage and its mounting plate with the try square before tightening the M6 bolts.
+4. Align the F-stage mounting plate with the base breadboard edges, then tighten the bolts.
+5. Align the **XT66SD-250** rail with the stage edge, then tighten the bolts.
+
 ![settingFstage](images/assembly-detection/settingFstage.svg)
 
 ## Mounting the camera
