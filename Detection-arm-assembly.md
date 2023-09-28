@@ -25,7 +25,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 3. Screw the two SM2 tubes together, attach the F-mount, and place it into the 3D printed mount on the **XT66P2/M** rail carriage.
 4. The **Iris 15** camera has imperial mounting thread 1/4-20, which is rather shallow. Cut 5 mm off the 50-mm long 1/4-20 mm bolt (the longest in Thorlabs 1/4-20 kit), using wise and a hand saw (for metal). Use the shortened bolt to mount the Iris 15 camera on the **Iris15-XT66P2M** pedestal and the **XT66P2/M** rail carriage.
 5. Attach the camera to the F-mount. 
-6. Rotate the assembly to position the longer sensor size vertically (data port on the top). Sensor orientation must be correct for the rolling shutter mode readout running horizontally.
+6. The camera should be oriented with the longer sensor size vertically, and the data port on the top. Sensor orientation is important for the rolling shutter mode readout running horizontally.
 
 ![mounting camera](images/assembly-detection/cameraMounting.svg)
 
