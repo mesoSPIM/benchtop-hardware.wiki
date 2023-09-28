@@ -14,8 +14,27 @@ The F (focus) stage is the first step of Benchtop building. The center of the ra
 
 ![settingFstage](images/assembly-detection/settingFstage.svg)
 
+## Mounting the camera
+For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, ThorlabsSM2L30-XT66P2M-TOP, Iris15-XT66P2M**). See [/custom-parts/detection-objective-mounts](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-objective-mounts) for the STL models. 
+
+🔧 We use Prusa 3D printer with PETG filament, since dimensional accuracy is not very critical for these parts.
+
+### Steps
+1. Print the parts, remove any strings/hair with a coarse sand paper if needed (PETG tends to print with a lot of stringing)
+2. Bolt the **ThorlabsSM2L30-XT66P2M-BASE** and **ThorlabsSM2L30-XT66P2M-TOP** together with M6 screws/nuts, and attach the base to the **XT66P2/M** rail carriage.
+3. Screw the two SM2 tubes together, attach the F-mount, and place it into the 3D printed mount on the **XT66P2/M** rail carriage.
+4. The **Iris 15** camera has imperial mounting thread 1/4-20, which is rather shallow. Cut 5 mm off the 50-mm long 1/4-20 mm bolt (the longest in Thorlabs 1/4-20 kit), using wise and a hand saw (for metal). Use the shortened bolt to mount the Iris 15 camera on the **Iris15-XT66P2M** pedestal and the **XT66P2/M** rail carriage.
+5. Attach the camera to the F-mount. 
+6. Rotate the assembly to position the longer sensor size vertically (data port on the top). Sensor orientation must be correct for the rolling shutter mode readout running horizontally.
 
 ![mounting camera](images/assembly-detection/cameraMounting.svg)
+
+## Mounting and focusing of the tube lens
+
+## Inserting a filter into the filter wheel, and mounting the latter
+Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter from Chroma.
+
+⚠️ Filters are delicate optical elements which must be handled with care, and using powder-free gloves. Avoid pressing on the filter, or leaving finger prints. If necessary, it can be gently cleaned from dust using compressed air.
 
 # Configurations: microscope objective vs telecentric lens
 ## Microscope objectives 
