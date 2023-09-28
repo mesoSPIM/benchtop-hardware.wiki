@@ -8,9 +8,9 @@ The detection path can have two interchangeable configurations:
 ![Detection arm exploded view](images/3D/detection-exploded-view.svg)
 
 ## Installing the F-stage 
-The F (focus) stage is the first step of Benchtop building. The center of the rail XT66 must be along the breadboard center line.
+The F (focus) stage is the first step of Benchtop building. 
 
-:exclamation: The angles of mechanical components should be kept at right angles to simplify optical alignment later. Use the *try square* to keep edges of components at right angles, before bolting them together.
+:wrench: The angles of mechanical components should be kept at right angles to simplify optical alignment later. Use the *try square* to keep edges of components at right angles, before bolting them together.
 
 ### Steps
 1. Locate the top left M6 mounting hole on the breadboard as shown.
@@ -18,6 +18,8 @@ The F (focus) stage is the first step of Benchtop building. The center of the ra
 3. Adjust the angle between F-stage and its mounting plate with the try square, then tighten the bolts.
 4. Align the F-stage mounting plate with the base breadboard edge, then tighten the bolts.
 5. Align the **XT66SD-250** rail with the stage edge, then tighten the bolts.
+
+❗ The center of the rail XT66 must be along the breadboard center line.
 
 ![settingFstage](images/assembly-detection/settingFstage.svg)
 
