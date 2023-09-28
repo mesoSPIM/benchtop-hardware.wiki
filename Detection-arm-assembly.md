@@ -14,6 +14,9 @@ The F (focus) stage is the first step of Benchtop building. The center of the ra
 
 ![settingFstage](images/assembly-detection/settingFstage.svg)
 
+
+![mounting camera](images/assembly-detection/cameraMounting.svg)
+
 # Configurations: microscope objective vs telecentric lens
 ## Microscope objectives 
 Large-FOV plan apochromat infinity-corrected objectives with a suitable tube lens.
