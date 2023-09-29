@@ -1,6 +1,9 @@
-# Step-by-step assembly instructions
+# Recommended parts list
+[Benchtop-partslist-latest.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx)
 
-The detection path can have two interchangeable configurations:
+⚠️ The early version of Benchtop used Mitutoyo **BD (Bright and Darkfield) Plan Apo**  objectives for historical (ease of ordering) reasons. These objectives are now replaced by the **M Plan Apo** series. The BD and M series have identical optical specs, but BDs are thicker, use less common mounting thread, and need a 3D printed cover ring to block unwanted light coming through their illumination ring.
+
+# Step-by-step assembly instructions
 
 ## Assembly (exploded view)
 [![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/55c3a7ad-75dd-47d4-8228-b263b8279ec5)](https://youtu.be/lTTq0r72bNU)
@@ -60,6 +63,8 @@ Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter fr
 ![filter wheel](images/assembly-detection/filterWheel.svg)
 
 # Configurations: microscope objective vs telecentric lens
+The detection path can have two interchangeable configurations, described below.
+
 ## Microscope objectives 
 Large-FOV plan apochromat infinity-corrected objectives with a suitable tube lens.
 * magnification range: 2x - 20x
@@ -89,7 +94,3 @@ Red parts are 3D printed holders for the objective and the camera.
 ## Detection objectives comparison summary 
 [Detection-obj-overview.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Detection-obj-overview.xlsx).
 
-## Recommended parts list
-[Benchtop-partslist-latest.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx)
-
-⚠️ The early version of Benchtop used Mitutoyo **BD (Bright and Darkfield) Plan Apo**  objectives for historical (ease of ordering) reasons. These objectives are now replaced by the **M Plan Apo** series. The BD and M series have identical optical specs, but BDs are thicker, use less common mounting thread, and need a 3D printed cover ring to block unwanted light coming through their illumination ring.
