@@ -41,13 +41,21 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 
 ![mounting camera](images/assembly-detection/cameraMounting.svg)
 
-## Mounting and focusing of the tube lens
+## Mounting and focusing the tube lens
+1. 3D print the adapter ([Adapter-MitutoyoMT1-SM2-v2(flex).stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/Mitutoyo-MT1(tube-lens)-SM2-adapter)) for **Mitutoyo MT1** tube lens. Take SM2 retaining ring, and insert the adapter into the ring (this requires some manual force). 
+2. Insert **Mitutoyo MT1** tube lens into the adapter
+  * ⚠️ Be careful when handling the tube lens, avoid contamination with finger prints.
+3. Fix MT1 in the adapter with 3x M2 screws. 
+4. Insert the MT1 into SM2 tube.
+5. Start turning to catch the thread.
+6. Use Thorlabs Adjustable Spanner Wrench SPW801 to screw the tube lens in by about 10 mm.
 
-![settingFstage](images/assembly-detection/tubeLenseMounting.svg)
 
-![settingFstage](images/assembly-detection/tubeLenseAdjustment.svg)
+![Tube lens mounting](images/assembly-detection/tubeLenseMounting.svg)
 
-![settingFstage](images/assembly-detection/tubeLenseFinalSteps.svg)
+![Tube lens Adjustment](images/assembly-detection/tubeLenseAdjustment.svg)
+
+![Tube lens final steps](images/assembly-detection/tubeLenseFinalSteps.svg)
 
 ## Setting up the filter wheel
 Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter from Chroma.
