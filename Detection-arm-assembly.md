@@ -49,11 +49,16 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 4. Insert the MT1 into SM2 tube.
 5. Start turning to catch the thread.
 6. Use Thorlabs Adjustable Spanner Wrench SPW801 to screw the tube lens in by about 10 mm.
-
+7, 8, 9. Unpack the Iris 15 camera and insert the framegrabber into free PCIe slot of acquisition PC.
 
 ![Tube lens mounting](images/assembly-detection/tubeLenseMounting.svg)
 
+1. Point the camera to a distant landscape (500 m or more should suffice), use a mirror if necessary.
+2. Insert the Photometrix USB key and sinatlle the PVCam Setup software.
+ * Connect the power and data cables to the camera and turn the camera ON. Reboot the PC.
+3. Start the PVCamTest software. It should recognize the connected camera. If not, reboot PC again.
 ![Tube lens Adjustment](images/assembly-detection/tubeLenseAdjustment.svg)
+4. Start imaging in Live mode.
 
 ![Tube lens final steps](images/assembly-detection/tubeLenseFinalSteps.svg)
 
