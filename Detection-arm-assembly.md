@@ -62,6 +62,8 @@ Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter fr
 
 ![filter wheel](images/assembly-detection/filterWheel.svg)
 
+👏 Congratulations! The detection arm is set up.
+
 # Configurations: microscope objective vs telecentric lens
 The detection path can have two interchangeable configurations, described below.
 
