@@ -45,6 +45,8 @@ Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter fr
 
 ⚠️ Filters are delicate optical elements which must be handled with care, and using powder-free gloves. Avoid pressing on the filter, or leaving finger prints. If necessary, it can be gently cleaned from dust using compressed air.
 
+![settingFstage](images/assembly-detection/filterWheel.svg)
+
 # Configurations: microscope objective vs telecentric lens
 ## Microscope objectives 
 Large-FOV plan apochromat infinity-corrected objectives with a suitable tube lens.
