@@ -43,7 +43,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 
 ## Mounting and focusing of the tube lens
 
-## Inserting a filter into the filter wheel, and mounting the latter
+## Setting up the filter wheel
 Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter from Chroma.
 
 ⚠️ Filters are delicate optical elements which must be handled with care, and using powder-free gloves. Avoid pressing on the filter, or leaving finger prints. If necessary, it can be gently cleaned from dust using compressed air.
