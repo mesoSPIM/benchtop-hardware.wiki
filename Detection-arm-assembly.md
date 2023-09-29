@@ -45,7 +45,19 @@ Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter fr
 
 ⚠️ Filters are delicate optical elements which must be handled with care, and using powder-free gloves. Avoid pressing on the filter, or leaving finger prints. If necessary, it can be gently cleaned from dust using compressed air.
 
-![settingFstage](images/assembly-detection/filterWheel.svg)
+### Steps
+1. Unscrew the filter wheel's top plate
+2. Remove the top plate, and prepare your filter (QuadLine Rejectionband ZET405/488/561/640 in 25 mm diameter, from Chroma)
+3. Carefully take the filter out of the package and insert in the 3D printed adapter ring (model file [25mmFilterAdapter.stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/FilterWheel(EFW-Mini)-Filter-Inserts))
+ * ⚠️ I wear no gloves on the photo (my bad), but I put them shortly after, to avoid contaminating the filter.
+ * ⚠️ Depending on filter manufacturer and model, the caret (arrow) must point either away or toward the detector. Check the filter documentation, e.g. Chroma emission (m) filters should be placed with the arrow pointing toward the specimen, toward the inside of the cube, and [away from the detector/eye](https://www.chroma.com/knowledge-resources/about-fluorescence/fluorescence-filters/optical-properties-specifications). On the contrary, Semrock BrightLine, RazorEdge, EdgeBasic and H series as well as notch filters are mounted with arrow in the direction of light [towards the eye/detector](https://www.ahf.de/pdfs/Handling%20of%20optical%20filters.pdf).
+4. Gently tighten two mounting screws (from the filter wheel box) to hold the adapter in place. Don't over-tighten to avoid filter damage!
+5. Screw on two adapter rings **TMA4**
+6. Attach the **SM2T2 ** coupler.
+7. Attach the filter wheel to the SM2 tubes
+8. Attach the Mitutoyo objective with SM2A6 and SM1A27 thread adapters.
+
+![filter wheel](images/assembly-detection/filterWheel.svg)
 
 # Configurations: microscope objective vs telecentric lens
 ## Microscope objectives 
