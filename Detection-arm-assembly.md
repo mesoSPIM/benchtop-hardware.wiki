@@ -84,7 +84,7 @@ If you are new to optical filters, please read this one-page manual from AHF: [H
 7. Attach the filter wheel to the SM2 tubes
 8. Attach the Mitutoyo objective with **SM2A6** and **SM1A27** thread adapters (works also only with SM2A6 adapter, as on the photo, because SM1 1.035"x40TPI and M26x36TPI threads are similar).
 
-![filter wheel](images/assembly-detection/filterWheel.png | width=1200)
+![filter wheel](images/assembly-detection/filterWheel.png){: width="100%"}
 
 👏 Congratulations! The detection arm is now assembled.
 
