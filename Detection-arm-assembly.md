@@ -56,9 +56,9 @@ Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter fr
  * ⚠️ Depending on filter manufacturer and model, the caret (arrow) must point either away or toward the detector. Check the filter documentation, e.g. Chroma emission (m) filters should be placed with the arrow pointing toward the specimen, toward the inside of the cube, and [away from the detector/eye](https://www.chroma.com/knowledge-resources/about-fluorescence/fluorescence-filters/optical-properties-specifications). On the contrary, Semrock BrightLine, RazorEdge, EdgeBasic and H series as well as notch filters are mounted with arrow in the direction of light [towards the eye/detector](https://www.ahf.de/pdfs/Handling%20of%20optical%20filters.pdf).
 4. Gently tighten two mounting screws (from the filter wheel box) to hold the adapter in place. Don't over-tighten to avoid filter damage!
 5. Screw on two adapter rings **TMA4**
-6. Attach the **SM2T2 ** coupler.
+6. Attach the **SM2T2** coupler.
 7. Attach the filter wheel to the SM2 tubes
-8. Attach the Mitutoyo objective with SM2A6 and SM1A27 thread adapters.
+8. Attach the Mitutoyo objective with SM2A6 and SM1A27 thread adapters (works also only with SM2A6 adapter, as on the photo, because SM1 1.035"x40TPI and M26x36TPI threads are similar).
 
 ![filter wheel](images/assembly-detection/filterWheel.svg)
 
