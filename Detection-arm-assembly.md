@@ -43,6 +43,8 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 
 ## Mounting and focusing of the tube lens
 
+![settingFstage](images/assembly-detection/tubeLense.svg)
+
 ## Setting up the filter wheel
 Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter from Chroma.
 
