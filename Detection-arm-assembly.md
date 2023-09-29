@@ -48,6 +48,8 @@ Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter fr
 
 ⚠️ Filters are delicate optical elements which must be handled with care, and using powder-free gloves. Avoid pressing on the filter, or leaving finger prints. If necessary, it can be gently cleaned from dust using compressed air.
 
+If you are new to optical filters, please read this one-page manual from AHF: [Handling of Optical Filters](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/component-manuals/Filters).
+
 ### Steps
 1. Unscrew the filter wheel's top plate
 2. Remove the top plate, and prepare your filter (QuadLine Rejectionband ZET405/488/561/640 in 25 mm diameter, from Chroma)
