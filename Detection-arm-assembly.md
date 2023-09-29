@@ -24,7 +24,7 @@ The F (focus) stage is the first step of Benchtop building.
 
 ❗ The center of the rail XT66 must be along the breadboard center line.
 
-![settingFstage](images/assembly-detection/settingFstage.svg)
+![settingFstage](images/assembly-detection/settingFstage.png)
 
 ## Mounting the camera
 For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, ThorlabsSM2L30-XT66P2M-TOP, Iris15-XT66P2M**). See [/custom-parts/detection-objective-mounts](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-objective-mounts) for the STL models. 
@@ -39,7 +39,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 5. Attach the camera to the F-mount. 
 6. The camera should be oriented with the longer sensor size vertically, and the data port on the top. Sensor orientation is important for the rolling shutter mode readout running horizontally.
 
-![mounting camera](images/assembly-detection/cameraMounting.svg)
+![mounting camera](images/assembly-detection/cameraMounting.png)
 
 ## Mounting and focusing the tube lens
 1. 3D print the adapter ([Adapter-MitutoyoMT1-SM2-v2(flex).stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/Mitutoyo-MT1(tube-lens)-SM2-adapter)) for **Mitutoyo MT1** tube lens. Take SM2 retaining ring, and insert the adapter into the ring (this requires some manual force). 
@@ -51,16 +51,19 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 6. Use Thorlabs Adjustable Spanner Wrench SPW801 to screw the tube lens in by about 10 mm.
 7, 8, 9. Unpack the Iris 15 camera and insert the framegrabber into free PCIe slot of acquisition PC.
 
-![Tube lens mounting](images/assembly-detection/tubeLenseMounting.svg)
+![Tube lens mounting](images/assembly-detection/tubeLenseMounting.png)
 
+### Steps
 1. Point the camera to a distant landscape (500 m or more should suffice), use a mirror if necessary.
 2. Insert the Photometrix USB key and sinatlle the PVCam Setup software.
  * Connect the power and data cables to the camera and turn the camera ON. Reboot the PC.
 3. Start the PVCamTest software. It should recognize the connected camera. If not, reboot PC again.
-![Tube lens Adjustment](images/assembly-detection/tubeLenseAdjustment.svg)
 4. Start imaging in Live mode.
 
-![Tube lens final steps](images/assembly-detection/tubeLenseFinalSteps.svg)
+![Tube lens Adjustment](images/assembly-detection/tubeLenseAdjustment.png)
+
+### Steps
+![Tube lens final steps](images/assembly-detection/tubeLenseFinalSteps.png)
 
 ## Setting up the filter wheel
 Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter from Chroma.
@@ -81,7 +84,7 @@ If you are new to optical filters, please read this one-page manual from AHF: [H
 7. Attach the filter wheel to the SM2 tubes
 8. Attach the Mitutoyo objective with **SM2A6** and **SM1A27** thread adapters (works also only with SM2A6 adapter, as on the photo, because SM1 1.035"x40TPI and M26x36TPI threads are similar).
 
-![filter wheel](images/assembly-detection/filterWheel.svg)
+![filter wheel](images/assembly-detection/filterWheel.png)
 
 👏 Congratulations! The detection arm is now assembled.
 
