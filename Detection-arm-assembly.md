@@ -1,6 +1,9 @@
-# Step-by-step assembly instructions
+# Recommended parts list
+[Benchtop-partslist-latest.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx)
 
-The detection path can have two interchangeable configurations:
+⚠️ The early version of Benchtop used Mitutoyo **BD (Bright and Darkfield) Plan Apo**  objectives for historical (ease of ordering) reasons. These objectives are now replaced by the **M Plan Apo** series. The BD and M series have identical optical specs, but BDs are thicker, use less common mounting thread, and need a 3D printed cover ring to block unwanted light coming through their illumination ring.
+
+# Step-by-step assembly instructions
 
 ## Assembly (exploded view)
 [![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/55c3a7ad-75dd-47d4-8228-b263b8279ec5)](https://youtu.be/lTTq0r72bNU)
@@ -40,14 +43,34 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 
 ## Mounting and focusing of the tube lens
 
-## Inserting a filter into the filter wheel, and mounting the latter
+## Setting up the filter wheel
 Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter from Chroma.
 
 ⚠️ Filters are delicate optical elements which must be handled with care, and using powder-free gloves. Avoid pressing on the filter, or leaving finger prints. If necessary, it can be gently cleaned from dust using compressed air.
 
-![settingFstage](images/assembly-detection/filterWheel.svg)
+If you are new to optical filters, please read this one-page manual from AHF: [Handling of Optical Filters](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/component-manuals/Filters).
+
+### Steps
+1. Unscrew the filter wheel's top plate
+2. Remove the top plate, and prepare your filter (QuadLine Rejectionband ZET405/488/561/640 in 25 mm diameter, from Chroma)
+3. Carefully take the filter out of the package and insert in the 3D printed adapter ring (model file [25mmFilterAdapter.stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/FilterWheel(EFW-Mini)-Filter-Inserts))
+ * ⚠️ I wear no gloves on the photo (my bad), but I put them shortly after, to avoid contaminating the filter.
+ * ⚠️ Depending on filter manufacturer and model, the caret (arrow) must point either away or toward the detector. Check the filter documentation, e.g. Chroma emission (m) filters should be placed with the arrow pointing toward the specimen and [away from the detector/eye](https://www.chroma.com/knowledge-resources/about-fluorescence/fluorescence-filters/optical-properties-specifications). On the contrary, Semrock BrightLine, RazorEdge, EdgeBasic and H series as well as notch filters are mounted with arrow in the direction of light, [towards the detector](https://www.ahf.de/pdfs/Handling%20of%20optical%20filters.pdf).
+4. Gently tighten two mounting screws (from the filter wheel box) to hold the adapter in place. Don't over-tighten to avoid filter damage!
+5. Screw on two adapter rings **TMA4**
+6. Attach the **SM2T2** coupler.
+7. Attach the filter wheel to the SM2 tubes
+8. Attach the Mitutoyo objective with **SM2A6** and **SM1A27** thread adapters (works also only with SM2A6 adapter, as on the photo, because SM1 1.035"x40TPI and M26x36TPI threads are similar).
+
+![filter wheel](images/assembly-detection/filterWheel.svg)
+
+👏 Congratulations! The detection arm is now assembled.
+
+***
 
 # Configurations: microscope objective vs telecentric lens
+The detection path can have two interchangeable configurations, described below.
+
 ## Microscope objectives 
 Large-FOV plan apochromat infinity-corrected objectives with a suitable tube lens.
 * magnification range: 2x - 20x
@@ -77,7 +100,3 @@ Red parts are 3D printed holders for the objective and the camera.
 ## Detection objectives comparison summary 
 [Detection-obj-overview.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Detection-obj-overview.xlsx).
 
-## Recommended parts list
-[Benchtop-partslist-latest.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx)
-
-⚠️ The early version of Benchtop used Mitutoyo **BD (Bright and Darkfield) Plan Apo**  objectives for historical (ease of ordering) reasons. These objectives are now replaced by the **M Plan Apo** series. The BD and M series have identical optical specs, but BDs are thicker, use less common mounting thread, and need a 3D printed cover ring to block unwanted light coming through their illumination ring.
