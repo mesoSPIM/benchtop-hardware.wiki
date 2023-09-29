@@ -44,7 +44,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 ## Mounting and focusing the tube lens
 1. 3D print the adapter ([Adapter-MitutoyoMT1-SM2-v2(flex).stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/Mitutoyo-MT1(tube-lens)-SM2-adapter)) for **Mitutoyo MT1** tube lens. Take SM2 retaining ring, and insert the adapter into the ring (this requires some manual force). 
 2. Insert **Mitutoyo MT1** tube lens into the adapter
-  * ⚠️ Be careful when handling the tube lens, avoid contamination with finger prints.
+     * ⚠️ Be careful when handling the tube lens, avoid contamination with finger prints.
 3. Fix MT1 in the adapter with 3x M2 screws. 
 4. Insert the MT1 into SM2 tube.
 5. Start turning to catch the thread.
@@ -56,7 +56,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 ### Steps
 1. Point the camera to a distant landscape (500 m or more should suffice), use a mirror if necessary.
 2. Insert the Photometrix USB key and sinatlle the PVCam Setup software.
- * Connect the power and data cables to the camera and turn the camera ON. Reboot the PC.
+    * Connect the power and data cables to the camera and turn the camera ON. Reboot the PC.
 3. Start the PVCamTest software. It should recognize the connected camera. If not, reboot PC again.
 4. Start imaging in Live mode.
 
@@ -76,8 +76,8 @@ If you are new to optical filters, please read this one-page manual from AHF: [H
 1. Unscrew the filter wheel's top plate
 2. Remove the top plate, and prepare your filter (QuadLine Rejectionband ZET405/488/561/640 in 25 mm diameter, from Chroma)
 3. Carefully take the filter out of the package and insert in the 3D printed adapter ring (model file [25mmFilterAdapter.stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/FilterWheel(EFW-Mini)-Filter-Inserts))
- * ⚠️ I wear no gloves on the photo (my bad), but I put them shortly after, to avoid contaminating the filter.
- * ⚠️ Depending on filter manufacturer and model, the caret (arrow) must point either away or toward the detector. Check the filter documentation, e.g. Chroma emission (m) filters should be placed with the arrow pointing toward the specimen and [away from the detector/eye](https://www.chroma.com/knowledge-resources/about-fluorescence/fluorescence-filters/optical-properties-specifications). On the contrary, Semrock BrightLine, RazorEdge, EdgeBasic and H series as well as notch filters are mounted with arrow in the direction of light, [towards the detector](https://www.ahf.de/pdfs/Handling%20of%20optical%20filters.pdf).
+    * ⚠️ I wear no gloves on the photo (my bad), but I put them shortly after, to avoid contaminating the filter.
+    * ⚠️ Depending on filter manufacturer and model, the caret (arrow) must point either away or toward the detector. Check the filter documentation, e.g. Chroma emission (m) filters should be placed with the arrow pointing toward the specimen and [away from the detector/eye](https://www.chroma.com/knowledge-resources/about-fluorescence/fluorescence-filters/optical-properties-specifications). On the contrary, Semrock BrightLine, RazorEdge, EdgeBasic and H series as well as notch filters are mounted with arrow in the direction of light, [towards the detector](https://www.ahf.de/pdfs/Handling%20of%20optical%20filters.pdf).
 4. Gently tighten two mounting screws (from the filter wheel box) to hold the adapter in place. Don't over-tighten to avoid filter damage!
 5. Screw on two adapter rings **TMA4**
 6. Attach the **SM2T2** coupler.
