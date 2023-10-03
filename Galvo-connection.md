@@ -8,8 +8,14 @@
 
 :wrench: Other power supplies can be used, if they provide voltage between $\pm$ 15V to $\pm$ 24V DC and current 3-4 A. Linear power supplies are preferred over switching ones, because they provide more stable voltage (less noise).
 
-### AO command and power cables
+### AO command and power cables 
+### Cables purchased after August 2023
 Since Aug 2023 Thorlabs sells command and power cable kit [CBLS3P](https://www.thorlabs.com/thorproduct.cfm?partnumber=CBLS3P) for the QS15 galvos. The kit cables have BNC connector and GPS011 power connector respectively, so no need to solder the connectors anymore.
+
+### Cables purchased before August 2023
+The QS15X command cable has 3 terminals (+CMD, GNA, -CMD). In our case, the AO command is single-ended (+/-CMD, GND), so -CMD (Pin3) must be grounded. 
+
+![Galvo wiring](images/2D/galvos-wiring.svg)
 
 :warning: Maximal input voltage for these galvos is 5V. Make sure galvo settings in mesoSPIM config file do not exceed this value, otherwise the servo board can be damaged.
 
