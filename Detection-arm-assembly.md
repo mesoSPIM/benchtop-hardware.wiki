@@ -66,7 +66,7 @@ The tube MT-1 lens has a focal distance of 200 mm, which has to be set precisely
 3. Start the **PVCamTest** software. It should recognize the connected camera. If not, reboot PC again.
 4. Start imaging in **Live** mode and adjust the exposure time if the image is too dim or too bright.
 5. Focus on distant, high-contrast landscape features, and adjust the software zoom factor if needed.
-    🔧 Use Thorlabs Adjustable Spanner Wrench SPW801 to adjust the tube lens distance until you reach the best possible focus. This may take about 10 min of slowly moving the lens in and out of focus.
+    * 🔧 Use Thorlabs Adjustable Spanner Wrench SPW801 to adjust the tube lens distance until you reach the best possible focus. This may take about 10 min of slowly moving the lens in and out of focus.
 
 ![Tube lens Adjustment](images/assembly-detection/tubeLenseAdjustment.png)
 
