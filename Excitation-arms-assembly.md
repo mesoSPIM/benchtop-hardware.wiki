@@ -7,7 +7,8 @@ Left and right arms are symmetrically identical, so only the components of left 
 
 # Assembly steps
 
-## Technical note: fiber and collimation lens selection
+# Technical notes
+## Fiber and collimation lens selection
 Single-mode (SM) fibers have small core diameter which allow only propagation of a Gaussian (TEM00) laser mode. This makes the output beam a high-quality Gaussian beam well suited for light-sheet excitation. The SM fibers are characterized by their (beam) NA and operating wavelength range (e.g. 400-680 nm). To create a collimated beam of required diameter, the collimator lens needs to be matched to the beam NA and required beam diameter D (Figure).
 
 ![Fiber and collimation lens](images/2D/fiber-collimator.svg)
