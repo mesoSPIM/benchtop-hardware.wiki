@@ -52,7 +52,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 4. Insert the MT1 into SM2 tube.
 5. Start turning to catch the thread.
 6. Use Thorlabs Adjustable Spanner Wrench SPW801 to screw the tube lens in by about 10 mm.
-7. Unpack the Iris 15 camera and insert the frame grabber card into free PCIe slot of acquisition PC.
+7. (8,9) Unpack the Iris 15 camera and insert the frame grabber card into free PCIe slot of acquisition PC.
 
 ![Tube lens mounting](images/assembly-detection/tubeLenseMounting.png)
 
