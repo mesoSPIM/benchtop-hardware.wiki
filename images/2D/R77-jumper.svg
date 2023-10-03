@@ -25,9 +25,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="0.8409652"
-     inkscape:cx="-0.59455492"
-     inkscape:cy="164.09716"
+     inkscape:zoom="1.6819304"
+     inkscape:cx="104.34439"
+     inkscape:cy="271.11705"
      inkscape:window-width="2142"
      inkscape:window-height="1458"
      inkscape:window-x="320"
@@ -36,25 +36,6 @@
      inkscape:current-layer="layer1" />
   <defs
      id="defs269">
-    <marker
-       style="overflow:visible"
-       id="TriangleStart"
-       refX="0"
-       refY="0"
-       orient="auto-start-reverse"
-       inkscape:stockid="TriangleStart"
-       markerWidth="5.3244081"
-       markerHeight="6.155385"
-       viewBox="0 0 5.3244081 6.1553851"
-       inkscape:isstock="true"
-       inkscape:collect="always"
-       preserveAspectRatio="xMidYMid">
-      <path
-         transform="scale(0.5)"
-         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
-         d="M 5.77,0 -2.88,5 V -5 Z"
-         id="path135" />
-    </marker>
     <clipPath
        clipPathUnits="userSpaceOnUse"
        id="clipPath1080">
@@ -109,8 +90,8 @@
          x="166.2908"
          y="9.8754568">R77 jumper</tspan></text>
     <path
-       style="fill:#ffff00;stroke:#ffff00;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#TriangleStart)"
-       d="m 208.05984,4.4872055 c 26.7426,-17.9332615 26.7426,-17.9332615 26.7426,-17.9332615"
+       style="fill:#ffff00;stroke:#ffff00;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="M 208.99642,4.6327386 C 238.89976,-16.108539 238.89976,-16.108539 238.89976,-16.108539"
        id="path451" />
   </g>
 </svg>
