@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="100mm"
-   height="84.802429mm"
-   viewBox="0 0 100 84.802429"
+   width="200mm"
+   height="169.60486mm"
+   viewBox="0 0 200 169.60486"
    version="1.1"
    id="svg272"
    inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
@@ -25,9 +25,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="1.6819304"
-     inkscape:cx="86.210464"
-     inkscape:cy="4.1618845"
+     inkscape:zoom="0.8409652"
+     inkscape:cx="-0.59455492"
+     inkscape:cy="164.09716"
      inkscape:window-width="2142"
      inkscape:window-height="1458"
      inkscape:window-x="320"
@@ -93,24 +93,24 @@
        id="image844"
        x="98.533951"
        y="-96.930084"
-       style="stroke-width:2.92126"
-       transform="matrix(0,1.9321891,-1.9321891,0,71.301335,-349.78679)"
+       style="stroke-width:1.46063"
+       transform="matrix(0,3.8643782,-3.8643782,0,10.995156,-591.58462)"
        clip-path="url(#clipPath542)" />
     <text
        xml:space="preserve"
-       style="font-size:6.35px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';stroke:none;stroke-width:0.264582"
-       x="132.63931"
-       y="-44.377029"
+       style="font-size:7.05556px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';fill:#000000;stroke:none;stroke-width:0.264582"
+       x="166.2908"
+       y="9.8754568"
        id="text19973"
        transform="scale(0.99102803,1.0090532)"><tspan
          sodipodi:role="line"
          id="tspan19971"
-         style="font-size:6.35px;fill:#000000;stroke:none;stroke-width:0.264582"
-         x="132.63931"
-         y="-44.377029">R77 jumper</tspan></text>
+         style="font-size:7.05556px;fill:#000000;stroke:none;stroke-width:0.264582"
+         x="166.2908"
+         y="9.8754568">R77 jumper</tspan></text>
     <path
-       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#TriangleStart)"
-       d="m 168.41789,-50.177784 c 13.3713,-8.966631 13.3713,-8.966631 13.3713,-8.966631"
+       style="fill:#ffff00;stroke:#ffff00;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#TriangleStart)"
+       d="m 208.05984,4.4872055 c 26.7426,-17.9332615 26.7426,-17.9332615 26.7426,-17.9332615"
        id="path451" />
   </g>
 </svg>
