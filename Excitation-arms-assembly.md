@@ -6,6 +6,13 @@ Left and right arms are symmetrically identical, so only the components of left 
 [![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
 
 # Assembly steps
+![Assembly 1](images/assembly-excitation/ExcitationArmAssembly1.png)
+
+***
+![Assembly 2](images/assembly-excitation/ExcitationArmAssembly2.png)
+
+***
+![Assembly 3](images/assembly-excitation/ExcitationArmAssembly3.png)
 
 # Technical notes
 ## Fiber and collimation lens selection
