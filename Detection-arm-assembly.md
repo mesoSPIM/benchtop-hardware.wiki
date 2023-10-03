@@ -41,8 +41,10 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 
 ![mounting camera](images/assembly-detection/cameraMounting.png)
 
+***
+
 ## Mounting and focusing the tube lens
-# Preparation steps
+### Preparation steps
 1. 3D print the adapter ([Adapter-MitutoyoMT1-SM2-v2(flex).stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/Mitutoyo-MT1(tube-lens)-SM2-adapter)) for **Mitutoyo MT1** tube lens. Take SM2 retaining ring, and insert the adapter into the ring (this requires some manual force). 
 2. Insert **Mitutoyo MT1** tube lens into the adapter
      * ⚠️ Be careful when handling the tube lens, avoid contamination with finger prints.
@@ -53,6 +55,8 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 7. Unpack the Iris 15 camera and insert the frame grabber card into free PCIe slot of acquisition PC.
 
 ![Tube lens mounting](images/assembly-detection/tubeLenseMounting.png)
+
+***
 
 ### Tube lens distance adjustment steps
 The tube MT-1 lens has a focal distance of 200 mm, which has to be set precisely relative to the camera sensor.
@@ -65,6 +69,8 @@ The tube MT-1 lens has a focal distance of 200 mm, which has to be set precisely
     🔧 Use Thorlabs Adjustable Spanner Wrench SPW801 to adjust the tube lens distance until you reach the best possible focus. This may take about 10 min of slowly moving the lens in and out of focus.
 
 ![Tube lens Adjustment](images/assembly-detection/tubeLenseAdjustment.png)
+
+***
 
 ### Final steps
 1. We measured the distance from SM2 tube edge to the 3D printed tube lens adapter to be 10.5 mm. This can be different if you use another tube lens or adapter.
