@@ -17,6 +17,19 @@ Left and right arms are symmetrically identical, so only the components of left 
 # Modifying the Nikon 50 mm objectives
 Refer to the mesoSPIM V5 wiki about 2x Nikon 50 mm f/1.4 G DLSR lenses [modification](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/50mm_lens_modification)
 
+# Installing the modified Nikon 50 mm into cage assembly
+1. Remove the small screws from the Thorlabs **SM2NFM** F-mount female adapter, and keep the ring and the screws. 
+2. Remove the small lever from the F-mount ring.
+3. Mount the F-mount ring into the machined cage plate adapter. Use the screws you removed earlier.
+4. Insert and fix the modified Nikon objective into the F-mount.
+5. Mount the Nikon objective, the galvo assembly and the back LCP31/M plate on the cage rods.
+6. Attach the optical post.
+7. Place the assembly on the breadboard, with the galvo shifted about 5 mm to the left, compared to the center of the folding mirror.
+8. The height of the 60 mm cage plate must be 99-100 mm from the breadboard.
+9. The cage rods can be aligned to the breadboard using a smaller breadboard (or another square piece of metal) and a try square.
+
+![Nikon Objective Installation](images/assembly-excitation/NikonObjectiveInstallation.png)
+
 # Technical notes
 ## Fiber and collimation lens selection
 Single-mode (SM) fibers have small core diameter which allow only propagation of a Gaussian (TEM00) laser mode. This makes the output beam a high-quality Gaussian beam well suited for light-sheet excitation. The SM fibers are characterized by their (beam) NA and operating wavelength range (e.g. 400-680 nm). To create a collimated beam of required diameter, the collimator lens needs to be matched to the beam NA and required beam diameter D (Figure).
