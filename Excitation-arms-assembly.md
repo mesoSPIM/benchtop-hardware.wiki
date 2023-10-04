@@ -28,7 +28,7 @@ Refer to the mesoSPIM V5 wiki about 2x Nikon 50 mm f/1.4 G DLSR lenses [modifica
 8. The height of the 60 mm cage plate must be 99-100 mm from the breadboard.
 9. The cage rods can be aligned to the breadboard using a smaller breadboard (or another square piece of metal) and a try square.
 
-![Nikon Objective Installation](images/assembly-excitation/NikonObjectiveInstallation.png)
+![Nikon Objective Installation](images/assembly-excitation/nikonObjectiveInstallation.png)
 
 # Technical notes
 ## Fiber and collimation lens selection
