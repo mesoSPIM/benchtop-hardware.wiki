@@ -26,7 +26,7 @@ Refer to the mesoSPIM V5 wiki about 2x Nikon 50 mm f/1.4 G DLSR lenses [modifica
 6. Attach the optical post.
 7. Place the assembly on the breadboard, with the galvo shifted about 5 mm to the left, compared to the center of the folding mirror.
 8. The height of the 60 mm cage plate must be 99-100 mm from the breadboard.
-9. The cage rods can be aligned to the breadboard using a smaller breadboard (or another square piece of metal) and a try square.
+9. The cage rods can be aligned to the breadboard using a smaller breadboard (or another rectangular machined piece of metal) and a try square.
 
 ![Nikon Objective Installation](images/assembly-excitation/nikonObjectiveInstallation.png)
 
