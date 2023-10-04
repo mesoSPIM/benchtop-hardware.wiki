@@ -5,7 +5,7 @@ Left and right arms are symmetrically identical, so only the components of left 
 
 [![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
 
-# Assembly steps
+# Assembly steps: fiber adapter, ETL, and first relay lens
 1. Start with the fiber adapter plate **SM1FCA** inserted into the 2" long SM1 tube on one side, and achromatic lens **AC254-060-A-ML** on the other. The exact distance between them will be adjusted later with shearing plate interferometer.
 2. Attach the **SM1A10** thread adapter and the Optotune electro-tunable lens (ETL).
 3. Attach the thread adapters and **SM1L10** SM1 1" tube.
@@ -15,12 +15,22 @@ Left and right arms are symmetrically identical, so only the components of left 
 7. Put the holding lever back, to fix the mirror in place
 8. Attach rods
 9. Mount the achromat in the cage plate
-10. Place the achromat with the ♾️ ⬆️ facing the ETL (collimated beam side)
+10. Place the 100-mm achromat with the ♾️ ⬆️ facing the toward ETL (collimated beam side).
 11. Tighten the screws.
 
 ![Assembly 1](images/assembly-excitation/ExcitationArmAssembly1.png)
 
 ***
+# Assembly steps: second relay lens, shearing interferometer
+1. If available, use a laser collimator and a shearing interferometer. See mesoSPIM V5 [alignment tools wiki](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/general_alignment#simple-collimator-using-a-thorlabs-compact-diode-laser) for details. 
+2. Insert the second 100-mm achromat with the ♾️ ⬆️ facing away from ETL. Direct the beam into the shearing interferometer.
+3. Non-collimated beam, the distance between the two 100-mm achromats is incorrect. 
+4. Move the second achromat closer or further away until the stripes align with the center line of the shearing interferometer. The beam is now collimated.
+5. Mark the distance where the second achromat is located. If laser collimator and interferometer are not available, you need to place the achromat in the position shown, with rod end screws sticking out 3 mm.
+6. Ah, and don't forget to put the two empty cage plates in between the lenses, they will be used for mounting the arm on the breadboard. Now you can finally fix the second relay lens in its place.
+7. Attach 40-mm optical posts to the empty cage plates.
+
+
 ![Assembly 2](images/assembly-excitation/ExcitationArmAssembly2.png)
 
 ***
