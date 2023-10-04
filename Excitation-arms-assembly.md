@@ -6,6 +6,18 @@ Left and right arms are symmetrically identical, so only the components of left 
 [![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
 
 # Assembly steps
+1. Start with the fiber adapter plate **SM1FCA** inserted into the 2" long SM1 tube on one side, and achromatic lens **AC254-060-A-ML** on the other. The exact distance between them will be adjusted later with shearing plate interferometer.
+2. Attach the **SM1A10** thread adapter and the Optotune electro-tunable lens (ETL).
+3. Attach the thread adapters and **SM1L10** SM1 1" tube.
+4. Attach the kinematic mirror mount
+5. Release the holding lever
+6. Unscrew the plastic-tip screw to make space for the elliptic mirror, so the mirror sits flat in the mount.
+7. Put the holding lever back, to fix the mirror in place
+8. Attach rods
+9. Mount the achromat in the cage plate
+10. Place the achromat with the ♾️ ⬆️ facing the ETL (collimated beam side)
+11. Tighten the screws.
+
 ![Assembly 1](images/assembly-excitation/ExcitationArmAssembly1.png)
 
 ***
