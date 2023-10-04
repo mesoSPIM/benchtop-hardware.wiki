@@ -52,6 +52,11 @@ Refer to the mesoSPIM V5 wiki about 2x Nikon 50 mm f/1.4 G DLSR lenses [modifica
 
 ![Nikon Objective Installation](images/assembly-excitation/nikonObjectiveInstallation.png)
 
+# Right arm: linear stage conversion
+The linear stage XRN25C/M for the right arm must be "converted", so the micrometer with the locking plate sides are swapped (micrometer moves to the right side of the stage). Back out the micrometer to the 25 mm reading before removing all three button head screws from the locking plate. Failure to do this will cause the stage to quickly retract to its minimum position when the micrometer is removed, potentially damaging the mechanism.
+
+![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/763d1636-cd9c-46cb-9a1a-7337680bafbc)
+
 # Technical notes
 ## Fiber and collimation lens selection
 Single-mode (SM) fibers have small core diameter which allow only propagation of a Gaussian (TEM00) laser mode. This makes the output beam a high-quality Gaussian beam well suited for light-sheet excitation. The SM fibers are characterized by their (beam) NA and operating wavelength range (e.g. 400-680 nm). To create a collimated beam of required diameter, the collimator lens needs to be matched to the beam NA and required beam diameter D (Figure).
