@@ -30,10 +30,10 @@ Left and right arms are symmetrically identical, so only the components of left 
 6. Ah, and don't forget to put the two empty cage plates in between the lenses, they will be used for mounting the arm on the breadboard. Now you can finally fix the second relay lens in its place.
 7. Attach 40-mm optical posts to the empty cage plates.
 
-
 ![Assembly 2](images/assembly-excitation/ExcitationArmAssembly2.png)
 
 ***
+# Assembly steps: mounting on the breadboard, second folding mirror, linear stage, galvo mount
 ![Assembly 3](images/assembly-excitation/ExcitationArmAssembly3.png)
 
 # Modifying the Nikon 50 mm objectives
