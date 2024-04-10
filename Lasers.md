@@ -1,7 +1,9 @@
 # Selecting laser combiner
-The benchtop mesoSPIM is compatible with varios laser combiners. The recommended power is 100 mW for each line before the fiber (150 mW for red laser, because some red-shifted dyes are dim), single-mode fiber coupling (so 50% power loss after the fiber), two-fiber output. The lasers must be analog and digitally modulated. The most commonly used laser combination is 405, 488, 561, 638 (or 647) nm.
+:bulb: The mesoSPIM control software does not know anything about the laser hardware, there is no serial communication or other digital feedback collected from the device. The mesoSPIM software simply generates a) TTL digital signal and b) analog signal for each laser line listed in its config file, and it is up to the user how these signals are connected to the laser. Most lasers have both analog and digital inputs, so mesoSPIM is very versatile and can work with laser combiners from various manufacturers.
 
-We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fibers.
+The recommended power is 100 mW for each line before the fiber (150 mW for red laser, because some red-shifted dyes are dim), single-mode fiber coupling (so 50% power loss after the fiber). The lasers must be analog and digitally modulated. The most commonly used laser combination is 405, 488, 561, 638 (or 647) nm.
+
+We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fiber outputs. Other models cab be used as well.
 
 ## Preparing the Oxxius L4Cc combiner
 ### Software settings
@@ -14,6 +16,6 @@ In order to control the port-switching module MDL-FSTM with mesoSPIM software, s
 
 ### Setting the laser modulation
 Laser modulation should be set to both digital and analog mode. Digital modulation allows to turn the laser on/off for timely light-sheet generation, while analog modulation allows to adjust the laser power interactively from mesoSPIM control software.
-[Oxxius GUI control panel](images/snapshots/oxxius-GUI.png)
+![Oxxius GUI control panel](images/snapshots/oxxius-GUI.png)
 
-:bulb: The mesoSPIM control software does not know anything about the laser hardware, there is no serial communication or other digital feedback collected from the device. The mesoSPIM software simply generates a) TTL digital signal and b) analog signal for each laser line listed in its config file, and it is up to the user how these signals are connected to the laser. Most lasers have both analog and digital inputs, so mesoSPIM is very versatile and can work with laser combiners from various manufacturers.
+
