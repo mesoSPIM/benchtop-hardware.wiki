@@ -1,5 +1,5 @@
 # Selecting laser combiner
-:bulb: The mesoSPIM control software does not know anything about the laser hardware, there is no serial communication or other digital feedback collected from the device. The mesoSPIM software simply generates a) TTL digital signal and b) analog signal for each laser line listed in its config file, and it is up to the user how these signals are connected to the laser. Most lasers have both analog and digital inputs, so mesoSPIM is very versatile and can work with laser combiners from various manufacturers.
+:bulb: The mesoSPIM control software does not know anything about the laser hardware, there is no serial communication or other digital feedback collected from the device. The mesoSPIM software simply generates a) TTL digital signal and b) analog signal for each laser line listed in its config file. Digital modulation allows to turn the laser on/off for timely light-sheet generation, while analog modulation allows to adjust the laser power interactively from mesoSPIM control software. It is up to the user how these signals are connected to the laser. Most lasers have both analog and digital inputs, so mesoSPIM is very versatile and can work with laser combiners from various manufacturers. The laser combiner should be set to both digital and analog mode using its own control software, provided by the manufacturer. 
 
 The recommended power is 100 mW for each line before the fiber (150 mW for red laser, because some red-shifted dyes are dim), single-mode fiber coupling (so 50% power loss after the fiber). The lasers must be analog and digitally modulated. The most commonly used laser combination is 405, 488, 561, 638 (or 647) nm.
 
@@ -11,11 +11,11 @@ The combiner is controlled via software by default, which needs to be changed.
 
 ### Modification of IO port 
 The factory-shipped IO port (25-pin D-Sub) has shutter and interlock pins (1, 2, 11, 12) connected to +5V pin, so that combiner is ready for operation. 
-In order to control the port-switching module MDL-FSTM with mesoSPIM software, solder a suitable connector (e.g. SMA) to pins #24 (MDL-FSTM input) and #16 (digital ground), see photo below. Plug the IO connector into its port and connect the SMA terminal to the arm-switching digital output from mesoSPIM connector block.
+In order to control the port-switching module MDL-FSTM with mesoSPIM software, solder a suitable connector (e.g. SMA or BNC) to pins #24 (MDL-FSTM input) and #16 (digital ground), see photo below. Plug the IO connector into its port and connect the SMA terminal to the arm-switching digital output from mesoSPIM connector block.
 ![Oxxius IO port](images/photos/oxxius-IO-port.png)
 
-### Setting the laser modulation
-Laser modulation should be set to both digital and analog mode. Digital modulation allows to turn the laser on/off for timely light-sheet generation, while analog modulation allows to adjust the laser power interactively from mesoSPIM control software.
+### Setting the laser modulation: Oxxius
+
 ![Oxxius GUI control panel](images/snapshots/oxxius-GUI.png)
 
 
