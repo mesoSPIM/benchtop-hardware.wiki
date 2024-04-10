@@ -6,8 +6,6 @@ The recommended power is 100 mW for each line before the fiber (150 mW for red l
 We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fiber outputs. Other models cab be used as well.
 
 ## Preparing the Oxxius L4Cc combiner
-### Software settings
-The combiner is controlled via software by default, which needs to be changed.
 
 ### Modification of IO port 
 The factory-shipped IO port (25-pin D-Sub) has shutter and interlock pins (1, 2, 11, 12) connected to +5V pin, so that combiner is ready for operation. 
@@ -15,7 +13,6 @@ In order to control the port-switching module MDL-FSTM with mesoSPIM software, s
 ![Oxxius IO port](images/photos/oxxius-IO-port.png)
 
 ### Setting the laser modulation: Oxxius
-
 ![Oxxius GUI control panel](images/snapshots/oxxius-GUI.png)
 
 
