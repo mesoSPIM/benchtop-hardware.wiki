@@ -12,11 +12,11 @@ The ASI controller has its own stage notation, which maps to Benchtop via the fo
 ![ASI Tiger front panel](images/photos/stages/ASI-Tiger-conf2(default).svg)
 
 ## Setting the mesoSPIM system config file
-The axis dictionaries `stage_assignment`, `encoder_conversion`, `speed` in the configureation file must have the same order as cards:
+The axis dictionaries `stage_assignment`, `encoder_conversion`, `speed` in the configuration file must have the same order as cards:
 ```
 asi_parameters = {'COMport' : 'COM23',
                   'baudrate' : 115200,
-                  'stage_assignment': {'x':'X', 'f':'Y', 'z':'Z', 'theta':'T', 'y':'V'}, # The dictionary order is important here! Must match the ASI cards 1,2,3, let to right. This is a standard ASI cards order: XYZTV
+                  'stage_assignment': {'x':'X', 'f':'Y', 'z':'Z', 'theta':'T', 'y':'V'}, # The dictionary order is important here! Must match the ASI cards 1,2,3, left to right. This is a standard ASI cards order: XYZTV
                   'encoder_conversion': {'X': 10., 'Y': 10., 'Z': 10., 'T': 1000., 'V': 10.}, # Num of encoder counts per um or degree, depending on stage type. The order match the 'stage_assignment' dictionary order.
                   'speed': {'X': 3., 'Y': 3., 'Z': 3., 'T': 30., 'V': 3.}, # mm/s or deg/s.
                   'stage_trigger_source': '/PXI1Slot4/PFI0',
@@ -26,6 +26,15 @@ asi_parameters = {'COMport' : 'COM23',
                   'ttl_motion_enabled': True,
                   'ttl_cards':(2,3),
                   }
+```
+
+If the stages order is unclear, connect to ASI Tiger controller via ASITigerConsole software and run `BU X` command. The response for axis order shown above must be:
+```
+TIGER_COMM
+Motor Axes: X Y Z T V W
+Axis Types: x x z t z v
+Axis Addr: 1 1 2 2 3 3
+...
 ```
 
 ## Configuring the ASI joystick
