@@ -17,9 +17,10 @@
 		* [[Galvo assembly|Galvo-assembly]]
         * [[Alignment(TODO)|Excitation_alignment]]
 	* **Sample stages**
-		* [[Assembly steps|Sample-stage-assembly]]
+		* [[Assembly steps (TODO)|Sample-stage-assembly]]
     * **Electronics**
         * [[Block diagram|Electronics#block-diagram]]
+		* [[Connecting ASI controller|Connecting-ASI]]
         * [[Connecting NI PXI|Electronics#connecting-the-national-instruments-devices]]
         * [[Connecting galvos|Galvo-connection]]
 	* **Lasers**
