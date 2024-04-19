@@ -21,7 +21,7 @@
     * **Electronics**
         * [[Block diagram|Electronics#block-diagram]]
 		* [[Connecting ASI controller|Connecting-ASI]]
-        * [[Connecting NI PXI|Electronics#connecting-the-national-instruments-devices]]
+        * [[Connecting National Instruments devices|Electronics#connecting-the-national-instruments-devices]]
         * [[Connecting galvos|Galvo-connection]]
 	* **Lasers**
 		* [[Selecting lasers|Lasers#selecting-laser-combiner]]
