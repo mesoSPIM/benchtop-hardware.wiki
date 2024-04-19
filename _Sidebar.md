@@ -13,7 +13,7 @@
         * [[Assembly steps|Detection-arm-assembly]]
         * [[Alignment(TODO)|Detection_alignment]]
     * **Excitation arms**
-        * [[Assembly steps|Detection-arm-assembly]]
+        * [[Assembly steps|Excitation-arms-assembly]]
 		* [[Galvo assembly|Galvo-assembly]]
         * [[Alignment(TODO)|Excitation_alignment]]
 	* **Sample stages**
