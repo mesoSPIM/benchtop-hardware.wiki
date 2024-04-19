@@ -6,8 +6,7 @@
 	* [[All supported hardware|Supported-hardware]]
 * **Assembly**
     * [[Overview|Assembly-overview]]
-		* [[Left excitation arm|Assembly-overview#left-excitation-arm]]
-		* [[Switching between excitation arms|Assembly-overview#switching-illumination-between-arms]]
+		* [[Excitation arms|Assembly-overview#left-excitation-arm]]
 		* [[Detection arm|Assembly-overview#detection-arm]]
 		* [[Sample stages|Assembly-overview#sample-stages]]
     * **Detection arm**

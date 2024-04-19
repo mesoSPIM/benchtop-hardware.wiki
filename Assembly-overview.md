@@ -18,16 +18,16 @@ Note: Excitation and detection objectives' optical axes are about **135 mm** abo
 ## Right excitation arm
 The right excitation arm is **identical** to the left arm.
 
-# Switching illumination between arms
+## Switching illumination between arms
 The laser is directed into one of the arm using internal switching mechanism  - a flip mirror inside the laser combiner, which allows the latter to rapidly switch between its two fiber ports.
 
 # Detection arm
 ## Optical design
-Detection arm consists of a camera with tube lens, objective, and motorized filter wheel (blue) with emission filters.
+Detection arm consists of a camera with tube lens, objective, and motorized filter wheel with emission filters.
 
 ## Mechanical design
 ![Detection overview](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/renderings/detection/detection-latest.png)
-The camera (Photometrix Iris 15) is attached to the lens tube with F-mount adapter. The tube lens mount (red) consists of 3D printed holder on a rail carriage. The motorized filter wheel (blue, Zwo EFW-Mini) has 5 filter slots and accepts standard 25-mm fluorescence filters.
+The camera is attached to the lens tube with F-mount adapter. The tube lens mount (red) consists of 3D printed holder on a rail carriage. The motorized filter wheel (blue, Zwo EFW-Mini) has 5 filter slots and accepts standard 25-mm fluorescence filters.
 
 
 # Sample stages
