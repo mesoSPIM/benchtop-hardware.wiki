@@ -41,7 +41,7 @@ Axis Addr: 1 1 2 2 3 3
 1. Open the ASI Tiger Console and connect to your Tiger controller via serial port:
 ![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/91124660-0541-4920-894b-c7759d21cbe1)
 
-2. Send the following commands to the controller:
+2. The following commands configure the joystick to operate with mesoSPIM stage assignment:
 
 ```
 J V=103 W=0
@@ -58,3 +58,22 @@ RESET
 
 ![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/49a1f0f9-0fbd-4be2-b9fc-3e3fbb12b919)
 
+## Troubleshooting
+### The `mesoSPIM_Y` (vertical) stage moves up when the joystick is pushed down
+Solution: you can invert the joystick polarity for this VW axis on Card #3 (ASI [CCA Z command](https://asiimaging.com/docs/commands/customa#z_parameter)):
+```
+3 CCA Z=22
+3 SS Z
+SAVESET
+RESET
+```
+
+### The `mesoSPIM_Y` (vertical) stage moves up when mesoSPIM_control button is pushed "Down" 
+Solution: invert the VW stage polarity on Card #3 (ASI [CCA Z command](https://asiimaging.com/docs/commands/customa#z_parameter)):
+```
+3 CCA Z=6
+3 CCA Z=8
+3 SS Z
+SAVESET
+RESET
+```
