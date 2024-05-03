@@ -77,13 +77,11 @@ The PXI-6733 card, used for controlling all signals in 4-laser configuration, be
 - PXI-6733 card name: `PXI1Slot5`
 
 | **Channel** | **Purpose** | **Notes** |
-| - | - | PXI-6259 card |
 | ao0:3 ('PXI1Slot4/ao0:3') | galvo-L, galvo-R, ETL-L, ETL-R connection. | The BNC cables from AO0, AO1, AO2, AO3 terminals must be connected to galvo-L, galvo-R, ETL-L, ETL-R controllers |
 | do0 ('PXI1Slot4/port0/line0') | master pulse | Digital line that generates the master pulse 'PXI1Slot4/port0/line0' must be connected to *PFI0* BNC terminal of the BNC block by a wire. |
 | do1 ('/PXI1Slot4/ctr0') | camera trigger | BNC cable from PFI12 / P2.4 ('/PXI1Slot4/ctr0') connects to camera's *Trig_IN* terminal. |
 | do2 ('/PXI1Slot4/ctr1') | stage trigger | BNC cable from PFI13 / P2.5 ('/PXI1Slot4/ctr1') connects to ASI Tiger *Trig_IN* terminal. |
 | do3 ('/PXI1Slot4/port0/line1') | left/right arm illumination | Switching between two fibers is performed by the laser combiner (dual-output model). The digital output '/PXI1Slot4/port0/line1' is connected to the laser combiner input terminal. |
-| - | - | PXI-6733 card |
 | ao0:7 ('PXI1Slot5/ao0:7') | laser1:8 intensity control | Different laser combiners use different maximum voltage (1, 5, or 10 V). Check the laser datasheet and modify the config file accordingly. |
 | do0:7 ('PXI1Slot5/port0/line0:7) | laser ENABLE | Digital ON/OFF switching of the lasers. Shutter is not required because lasers can be completely turned off with the ENABLE digital signals. |
 
