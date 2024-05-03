@@ -9,12 +9,6 @@ This configuration supports direct software control of up to 4 laser lines and u
 | **Channel** | **Purpose** | **Notes** |
 |----------|----------|-----------------|
 | ao0:3 ('PXI1Slot4/ao0:3') | galvo-L, galvo-R, ETL-L, ETL-R connection. | The BNC cables from AO0, AO1, AO2, AO3 terminals must be connected to galvo-L, galvo-R, ETL-L, ETL-R controllers |
-| ao4:7 ('PXI1Slot4/ao4:7') | laser1:4 intensity control | Different laser combiners use different maximum voltage (1, 5, or 10 V). Check the laser datasheet and modify the config file accordingly. |
-| do0 ('PXI1Slot4/port0/line0') | master pulse | Digital line that generates the master pulse 'PXI1Slot4/port0/line0' must be connected to *PFI0* BNC terminal of the BNC block by a wire. |
-| do1 ('/PXI1Slot4/ctr0') | camera trigger | BNC cable from PFI12 / P2.4 ('/PXI1Slot4/ctr0') connects to camera's *Trig_IN* terminal. |
-| do2 ('/PXI1Slot4/ctr1') | stage trigger | BNC cable from PFI13 / P2.5 ('/PXI1Slot4/ctr1') connects to ASI Tiger *Trig_IN* terminal. |
-| do3 ('/PXI1Slot4/port0/line1') | left/right arm illumination | Switching between two fibers is performed by the laser combiner (dual-output model). The digital output '/PXI1Slot4/port0/line1' is connected to the laser combiner input terminal. |
-| do4:7 ('PXI1Slot4/port0/line2:5) | laser ENABLE | Digital ON/OFF switching of the lasers. Shutter is not required because lasers can be completely turned off with the ENABLE digital signals. |
 
 ![Wiring diagram](images/2D/BNC-2110-connections.svg)
 
