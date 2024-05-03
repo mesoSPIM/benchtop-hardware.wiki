@@ -77,6 +77,7 @@ The PXI-6733 card, used for controlling all signals in 4-laser configuration, be
 - PXI-6733 card name: `PXI1Slot5`
 
 | **Channel** | **Purpose** | **Notes** |
+| ----- | ------ | ---------- |
 | ao0:3 ('PXI1Slot4/ao0:3') | galvo-L, galvo-R, ETL-L, ETL-R connection. | The BNC cables from AO0, AO1, AO2, AO3 terminals must be connected to galvo-L, galvo-R, ETL-L, ETL-R controllers |
 
 The `mesoSPIM_control.py` file must be adapted accordingly, see mesoSPIM-v5 [instructions](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_configuration_file).
