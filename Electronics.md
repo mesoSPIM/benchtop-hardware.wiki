@@ -86,4 +86,4 @@ The PXI-6733 card, used for controlling all signals in 4-laser configuration, be
 | ao0:7 ('PXI1Slot5/ao0:7') | laser1:8 intensity control | Different laser combiners use different maximum voltage (1, 5, or 10 V). Check the laser datasheet and modify the config file accordingly. |
 | do0:7 ('PXI1Slot5/port0/line0:7) | laser ENABLE | Digital ON/OFF switching of the lasers. Shutter is not required because lasers can be completely turned off with the ENABLE digital signals. |
 
-The `mesoSPIM_control.py` file must be adapted accordingly, see mesoSPIM-v5 [instructions](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_configuration_file).
+The `config.py` file must be adapted accordingly, see mesoSPIM-v5 [instructions](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_configuration_file).
