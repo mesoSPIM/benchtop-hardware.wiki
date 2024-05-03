@@ -1,6 +1,6 @@
 * **[[Overview|Home]]**
-* **Room requirements(TODO)**
-* **Safety(TODO)**
+* **[[Room requirements|Room]]**
+* **[[Safety|Safety]]**
 * **Parts list**
 	* [[Recommended list|Parts-list]]
 	* [[All supported hardware|Supported-hardware]]
