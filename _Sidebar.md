@@ -20,6 +20,8 @@
 		* [[Assembly steps (TODO)|Sample-stage-assembly]]
     * **Electronics**
         * [[Block diagram|Electronics#block-diagram]]
+			* [[Configuration with 1-4 lasers|Electronics#configuration-with-1-4-lasers]]
+			* [[Configuration with 5-8 lasers|Electronics#configuration-with-5-8-lasers]]
 		* [[Connecting ASI controller|Connecting-ASI]]
         * [[Connecting National Instruments devices|Electronics#connecting-the-national-instruments-devices]]
         * [[Connecting galvos|Galvo-connection]]
