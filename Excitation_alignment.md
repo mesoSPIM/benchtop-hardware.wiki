@@ -10,4 +10,5 @@ This can be done, for example, by screwing two steel posts (2x Thorlabs TR200/M)
 Checkpoints:
 - no gap between the TR200/M posts and the excitation cage rods,
 - the detection objective in the center between the excitation objectives,
-- distance _d_ between excitation objective mounts is approximately 75 mm.
+- distance _d_ between excitation objective mounts is approximately 75 mm,
+- the excitation cage is securely clamped to the breadboard.
