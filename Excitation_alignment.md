@@ -3,6 +3,6 @@ Excitation arm alignment is critical for mesoSPIM performance. It is done in sev
 
 ## Initial mechanical alignment 
 During the building process, the excitation arm assembly must be aligned to the hole pattern of the base breadboard, which serves as a global reference.
-This can be done, for example, by screwing two steel posts (2x Thorlabs TR150/M, or longer) into the breadboard and pushing the excitation cage rods against them (idea credit: Robert Zinzen, MDC Berlin), see photo:
+This can be done, for example, by screwing two steel posts (2x Thorlabs TR200/M) into the breadboard and pushing the excitation cage rods against them (idea credit: Robert Zinzen, MDC Berlin), see photo:
 
 ![Excitation alignment with posts](images/alignment/alignment-excitation-with-posts.png)
