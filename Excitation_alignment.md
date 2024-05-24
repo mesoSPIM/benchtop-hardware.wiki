@@ -18,8 +18,8 @@ It is important to position the galvo center at the focal plane of the excitatio
 
 However, since the Benchtop construction is stereotyped, you can skip the usage of the beam collimator tool and adjust the galvo/lens mutual positions as follows (Fig. panels c,d):
 - set the lens internal focusing position so that dial on the barrel points to "1 m" reading (Fig. b,c). Move the focusing lever with a screwdriver if needed.
-- set the galvo mount so that galvo barrel touches the Nikon objective housing (Fig. d)
-- rotate the galvo and fix it at a 45-deg angle to the optical axis of the Nikon objective.
+- loosen the galvo mount cage screws (marked *) and move it until galvo barrel touches the Nikon objective plastic housing (Fig. d). 
+- loosen the galvo clamp screw (marked **) and rotate the galvo to a 45-deg angle to the optical axis of the Nikon objective. Tighten the clamp screw.
 - tighten all relevant screws to avoid drift and slipping of galvo or Nikon objective.
 
 ![Excitation alignment galvo position](images/alignment/alignment-excitation-galvo-distance.png)
