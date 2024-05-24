@@ -39,3 +39,5 @@
 * **Maintenance(TODO)**
 	* [[Excitation arms re-alignment|Excitation_realignment]]
 	* [[Cleaning|Cleaning]]
+* **Technical notes**
+        * [[Fiber and collimator lens selection|Technical-notes#fiber-and-collimation-lens-selection]]
