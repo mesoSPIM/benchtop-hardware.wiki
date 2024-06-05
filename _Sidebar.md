@@ -32,6 +32,7 @@
 		* [[Overview|ImmersionCuvettes#Overview]]
 		* [[Mounting|ImmersionCuvettes#Mounting]]
 		* [[Alignment|ImmersionCuvettes#Alignment]]
+    * **Enclosure (TODO)**
 * **Usage**
 	* **[[Sample holders|Sample-mounting]]**
 	* **[[Sample size limitations (TODO)|Sample-mounting]]**
