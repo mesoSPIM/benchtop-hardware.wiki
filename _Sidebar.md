@@ -15,7 +15,9 @@
     * **Excitation arms**
         * [[Assembly steps|Excitation-arms-assembly]]
 		* [[Galvo assembly|Galvo-assembly]]
-        * [[Alignment(TODO)|Excitation_alignment]]
+        * [[Alignment|Excitation_alignment]]
+                * [[Initial mechanical alignment|Excitation_alignment#initial-mechanical-alignment]]
+                * [[Adjustment of galvo to Nikon lens distance|Excitation_alignment#adjustment-of-galvo-to-nikon-lens-distance]]
 	* **Sample stages**
 		* [[Assembly steps (TODO)|Sample-stage-assembly]]
     * **Electronics**
