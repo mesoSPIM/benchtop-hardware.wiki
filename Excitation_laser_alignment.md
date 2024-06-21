@@ -4,4 +4,4 @@
 - 1x Thorlabs [LCPA1](https://www.thorlabs.com/thorproduct.cfm?partnumber=LCPA1) 60-mm cage alignment plate.
 - 1x Thorlabs [LCPA2](https://www.thorlabs.com/thorproduct.cfm?partnumber=LCPA2) 60 mm cage fluorescent alignment plate.
 
-[photo]
+![targets](images/alignment/tshirts.jpg)
