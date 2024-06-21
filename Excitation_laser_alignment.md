@@ -5,3 +5,7 @@
 - 1x Thorlabs [LCPA2](https://www.thorlabs.com/thorproduct.cfm?partnumber=LCPA2) 60 mm cage fluorescent alignment plate.
 
 ![targets](images/alignment/tshirts.jpg)
+
+
+![Alignment 30 mm cage](images/alignment/alignment-excitation-laser.png)
+
