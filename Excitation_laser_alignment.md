@@ -22,6 +22,10 @@ From this point, **knob 3** and linear **stage 4** of folding **mirror M2** will
 
 
 ## Alignment of the light-sheet in the 60-mm cage
+These steps guide you through horizontal alignment of the light-sheet in the sample space, between the two excitation objectives.
+- Place the two custom 3D-printed 60-mm cage slit alignment targets [LCPA1-slit](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/alignment_tools) into 60 mm cage, as close to excitation objectives as possible.
+- start the `mesoSPIM_software` in **Live** mode to generate a light-sheet in the left arm.
+- using **knob 3** and linear **stage 4** described above, adjust the light-sheet horizontal angle and position until it clearly goes through both slits. There should be no laser visible outside of the slits (this indicates misalignment). See figure below.
 
 ![Alignment 60 mm cage](images/alignment/alignment-excitation-laser-60mm-cage.png)
 
