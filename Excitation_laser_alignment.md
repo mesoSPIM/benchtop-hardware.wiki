@@ -20,3 +20,8 @@ From this point, **knob 3** and linear **stage 4** of folding **mirror M2** will
 
 ![Alignment 30 mm cage](images/alignment/alignment-excitation-laser.png)
 
+
+## Alignment of the light-sheet in the 60-mm cage
+
+![Alignment 60 mm cage](images/alignment/alignment-excitation-laser-60mm-cage.png)
+
