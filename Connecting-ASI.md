@@ -69,11 +69,18 @@ RESET
 ```
 
 ### The `mesoSPIM_Y` (vertical) stage moves up when mesoSPIM_control button is pushed "Down" 
-Solution: invert the VW stage polarity on Card #3 (ASI [CCA Z command](https://asiimaging.com/docs/commands/customa#z_parameter)):
+Solution 1 (ASI hardware): invert the VW stage polarity on Card #3 (ASI [CCA Z command](https://asiimaging.com/docs/commands/customa#z_parameter)):
 ```
 3 CCA Z=6
 3 CCA Z=8
 3 SS Z
 SAVESET
 RESET
+```
+
+Solution 2 (`mesoSPIM_control`>=1.9.0): change the config.py file of your system:
+```
+ui_options = {...
+              'flip_XYZFT_button_polarity': (True, True, False, False, False), # flip the polarity of the stage buttons (X, Y, Z, F, Theta)
+              }
 ```
