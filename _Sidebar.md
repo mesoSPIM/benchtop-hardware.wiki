@@ -31,10 +31,12 @@
 	* **Lasers**
 		* [[Selecting lasers|Lasers#selecting-laser-combiner]]
 		* [[Setting up Oxxius L4Cc|Lasers#preparing-the-oxxius-l4cc-combiner]]
-	* **Immersion cuvettes(TODO)**
-		* [[Overview|ImmersionCuvettes#Overview]]
-		* [[Mounting|ImmersionCuvettes#Mounting]]
-		* [[Alignment|ImmersionCuvettes#Alignment]]
+	* **Immersion chambers (TODO)**
+		* [[Overview|ImmersionChambers#Overview]]
+		* [[Mounting|ImmersionChambers#Mounting]]
+		* [[Alignment|ImmersionChambers#Alignment]]
+	* **Front cover (with webcam)**
+		* [[Overview|FrontCover#Overview]]
     * **Enclosure (TODO)**
 * **Usage**
 	* **[[Sample holders|Sample-mounting]]**
