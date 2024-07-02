@@ -36,7 +36,7 @@
 		* [[Mounting|ImmersionChambers#Mounting]]
 		* [[Alignment|ImmersionChambers#Alignment]]
 	* **Front cover (with webcam)**
-		* [[Overview|FrontCover#Overview]]
+		* [[Overview|Front-cover#Overview]]
     * **Enclosure (TODO)**
 * **Usage**
 	* **[[Sample holders|Sample-mounting]]**
