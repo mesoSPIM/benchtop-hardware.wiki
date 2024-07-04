@@ -88,8 +88,8 @@ ui_options = {...
 ## The stages move less than you command them
 For example, you command the stage to move 1000 µm in the `mesoSPIM_control`, but the stage moves only 125 µm in reality (but reports in the software as if it moved 1000). This can happen because of incorrect ASI controller factory settings (e.g. incorrect lead screw pitch), and can be corrected with [cca command](https://www.asiimaging.com/docs/products/serial_commands#commandcustoma_cca). When in doubt, reach out to ASI team for support at [info@asiimaging.com](mailto:info@asiimaging.com).
 
-💡 A quick reality check of the actual stage movement vs commanded is to attach a sticky label or known size to the stage, and cut it in half, so one half moves with the stage slide, while the other half remains attached to the base. On the image below, the label diameter is 8 mm. When you command 8x steps of 1000 µm each in `mesoSPIM_control`, the half should be offset exactly by their diameter.
+💡 A quick reality check of the actual stage movement vs commanded is to attach a sticker of known size to the stage, and cut it in half, so one half moves with the stage slide, while the other half remains attached to the base. On the image below, the sticker diameter is 8 mm. When you command 8x steps of 1000 µm each in `mesoSPIM_control`, the half should be offset by exactly one diameter.
 
-![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/ca5d9b25-1f45-4a2d-9da3-8db653bff47f)
+![stage trick sticker](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/ca5d9b25-1f45-4a2d-9da3-8db653bff47f)
 
 
