@@ -1,4 +1,4 @@
-By convention, the BNC cables from Thorlabs are all male (pin inside). Connecting a BNC cable to a digital terminal on National Instruments BNC-2110 connector block cab be done in several ways:
+By convention, the BNC cables from Thorlabs are all male (pin inside). Connecting a BNC cable to a digital terminal on National Instruments BNC-2110 connector block can be done in several ways:
 
 **Method 1.** Cutting a BNC cable, stripping the wires, and tinning them with soldering alloy. Not recommended, since swapping the BNC cables becomes a hassle, and BNC cable becomes permanently modified.
 
