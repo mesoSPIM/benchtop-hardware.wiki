@@ -27,6 +27,7 @@
 			* [[Configuration with 5-8 lasers|Electronics#configuration-with-5-8-lasers]]
 		* [[Connecting ASI controller|Connecting-ASI]]
         * [[Connecting National Instruments devices|Electronics#connecting-the-national-instruments-devices]]
+        * [[Note on BNC-to-digital connectors|BNC-connectors]]
         * [[Connecting galvos|Galvo-connection]]
 	* **Lasers**
 		* [[Selecting lasers|Lasers#selecting-laser-combiner]]
