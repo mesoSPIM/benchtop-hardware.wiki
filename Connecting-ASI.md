@@ -58,8 +58,8 @@ RESET
 
 ![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/49a1f0f9-0fbd-4be2-b9fc-3e3fbb12b919)
 
-## Troubleshooting
-### The `mesoSPIM_Y` (vertical) stage moves up when the joystick is pushed down
+# Troubleshooting
+## The `mesoSPIM_Y` (vertical) stage moves up when the joystick is pushed down
 Solution: you can invert the joystick polarity for this VW axis on Card #3 (ASI [CCA Z command](https://asiimaging.com/docs/commands/customa#z_parameter)):
 ```
 3 CCA Z=22
@@ -68,7 +68,7 @@ SAVESET
 RESET
 ```
 
-### The `mesoSPIM_Y` (vertical) stage moves up when mesoSPIM_control button is pushed "Down" 
+## The `mesoSPIM_Y` (vertical) stage moves up when mesoSPIM_control button is pushed "Down" 
 Solution 1 (ASI hardware): invert the VW stage polarity on Card #3 (ASI [CCA Z command](https://asiimaging.com/docs/commands/customa#z_parameter)):
 ```
 3 CCA Z=6
@@ -84,3 +84,12 @@ ui_options = {...
               'flip_XYZFT_button_polarity': (True, True, False, False, False), # flip the polarity of the stage buttons (X, Y, Z, F, Theta)
               }
 ```
+
+## The stages move less than you command them
+For example, you command the stage to move 1000 µm in the `mesoSPIM_control`, but the stage moves only 125 µm in reality (but reports in the software as if it moved 1000). This can happen because of incorrect ASI controller factory settings (e.g. incorrect lead screw pitch), and can be corrected with [cca command](https://www.asiimaging.com/docs/products/serial_commands#commandcustoma_cca). When in doubt, reach out to ASI team for support at [info@asiimaging.com](mailto:info@asiimaging.com).
+
+💡 A quick reality check of the actual stage movement vs commanded is to attach a sticker of known size to the stage, and cut it in half, so one half moves with the stage slide, while the other half remains attached to the base. On the image below, the sticker diameter is 8 mm. When you command 8x steps of 1000 µm each in `mesoSPIM_control`, the sticker halves should be offset by exactly one diameter.
+
+![stage trick sticker](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/ca5d9b25-1f45-4a2d-9da3-8db653bff47f)
+
+
