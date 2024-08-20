@@ -6,6 +6,8 @@ except the optical table requirement.
 
 - Windows should be covered with black curtains or absent.
 
+- Enough space for a desk with a large (40inch) screen for the imaging computer and 2-3 chairs.
+
 - Power outlets: Foresee enough power outlets for the instrument. Total power uptake is a few kW at maximum
 
 - Optical table is **not** required. The Benchtop mesoSPIM, as its name suggests, can be placed on a sturdy bench, desk, or even a cart. 
