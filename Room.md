@@ -1,13 +1,22 @@
-Room requiremens are similar to the [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_room_preparations), 
+## Room requirements 
+These are similar to the [mesoSPIM-V5](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_room_preparations), 
 except the optical table requirement. 
 
 - The floor should be solid concrete to avoid vibrations from walking. 
 
 - Windows should be covered with black curtains or absent.
 
+- Power outlets: Foresee enough power outlets for the instrument. Total power uptake is a few kW at maximum
+
 - Optical table is **not** required. The Benchtop mesoSPIM, as its name suggests, can be placed on a sturdy bench, desk, or even a cart. 
 
 - Active ventilation is required when working with BABB, DBE, or any other toxic chemicals. 
+
+- Air conditioning, especially for long-running acquisitions.
+
+- For sample preparation, a wet lab bench, a hood and a sink in the vicinity of the microscope.
+
+## Safety ⚠️ 
 
 - Chemicals must be handled in a fume hood, and stored in a safe cabinet (many of them are toxic and/or highly flammable).
 
