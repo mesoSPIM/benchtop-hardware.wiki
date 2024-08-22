@@ -28,6 +28,7 @@
 		* [[Connecting ASI controller|Connecting-ASI]]
         * [[Connecting National Instruments devices|Electronics#connecting-the-national-instruments-devices]]
             * [[Tip: Configuring NI PXI chassis to power-up with PC|Configuring-NI-PXI-chassis-to-power-up-with-host-PC]]
+		* [[Preparing the ETL drivers|Preparing_ETL_drivers]]
         * [[Note on BNC-to-digital connectors|BNC-connectors]]
         * [[Connecting galvos|Galvo-connection]]
 	* **Lasers**
