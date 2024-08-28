@@ -13,6 +13,8 @@ In order to control the port-switching module MDL-FSTM with mesoSPIM software, s
 ![Oxxius IO port](images/photos/oxxius-IO-port.png)
 
 ### Setting the laser modulation: Oxxius
+:bulb: If your GUI looks different from the image below (no shutter widgets), please contact [Oxxius team](https://www.oxxius.com/contact-us/service-and-support/) to apply a software patch that will enable these features.
+
 ![Oxxius GUI control panel](images/snapshots/oxxius-GUI.png)
 
 
