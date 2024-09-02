@@ -20,8 +20,9 @@ In order to control the port-switching module MDL-FSTM with mesoSPIM software, s
 # Troubleshooting
 ## No laser switching between arms
 Checks to perform:
-- [] is 5V TTL signal actually applied to pin #24? Use oscilloscope or voltmeter to test.
-- [] are both shutters open?
+- is 5V TTL signal actually applied to pin #24? Use oscilloscope or voltmeter to test.
+- are both shutters open?
+
 If there is still no switching between the fiber outputs, please contact [Oxxius team](https://www.oxxius.com/contact-us/service-and-support/), they may need to apply a software patch that will enable the switching.
 
 
