@@ -1,0 +1,1 @@
+![stages-assembled-CAD](images/stages/stages-assembled-CAD.png)
