@@ -1,5 +1,6 @@
 The assembly of sample stages is straightforward:
-- connect the two Y-stages with the custom-made bridge part
+- connect the two Y-stages with the custom-made bridge part. 
+- mount the two Y-stages on the base breadboard with brackets (Thorlabs **AB90H**). Be careful about the vertical stage alignment to each other when tightening the bolts. If the stages are non-collinear they can get jammed, which will cause a controller error (but nothing fatal).  
 - mount the X and Z stages on the bridge
 - connect the Theta stage to the Z-stage. ⚠️ Use only the (short) M6 bolts supplied by ASI, otherwise you risk a permanent damage of the optical encoder that is right under the mounting holes.
 - insert an M6 bolt (head forward) into the chuck, and tighten the chuck with ASI-provided key
