@@ -5,6 +5,7 @@ The assembly of sample stages is straightforward:
 - insert an M6 bolt (head forward) into the chuck, and tighten the chuck with ASI-provided key
 - mount the post holder **PH50/M** on the M6 bolt
 - insert and tighten post **TR50/M** in the post holder, with the M4 setscrew side sticking out. Remove the M4 setscrew before this.
-- attach the upper part of magnetic base KB25/M (the one with 3 half-spheres) to the M4 hole in the post, using a short M4 screw.
+- attach the upper part of magnetic base **KB25/M** (the one with 3 half-spheres) to the M4 hole in the post, using a short M4 screw.
+- sample holders (clamps etc) are connected to the lower part of magnetic base (**KBB25/M**, with 3 nests) with an M4 screw (longer screws ae preferred).
 
 ![stages-assembled-CAD](images/stages/stages-assembled-CAD.png)
