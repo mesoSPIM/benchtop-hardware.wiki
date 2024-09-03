@@ -20,7 +20,7 @@
             * [[Adjustment of galvo to Nikon lens distance|Excitation_alignment#adjustment-of-galvo-to-nikon-lens-distance]]
         * [[Optical (laser) alignment|Excitation_laser_alignment]]
     * **Sample stages**
-        * [[Assembly steps (TODO)|Sample-stage-assembly]]
+        * [[Assembly steps|Sample-stage-assembly]]
     * **Electronics**
         * [[Block diagram|Electronics#block-diagram]]
 			* [[Configuration with 1-4 lasers|Electronics#configuration-with-1-4-lasers]]
