@@ -42,7 +42,7 @@ by setting the lens to the corresponding current and applying the corresponding 
 | 1023 (5V) | 292 mA      |
 |   |   |
 12. Switch operation to "Analog" mode and test e.g. with a sinusoidal signal whether the lens can be controlled from the function generator
-13. Set the lens drivers to analog mode **permanently **using one of the methods below:
+13. Set the lens drivers to analog mode **permanently** using one of the methods below:
 - method 1: Unplug the driver from the USB port **without closing the connection in the Optotune software**. 
 - method 2 (new): run the Optotune-provided utility [exe-file](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/component-custom-firmware/Optotune). (credits to Optotune and Kai Schleicher)
 14. Connect the driver to a powered USB hub (no connection to a PC) and test
