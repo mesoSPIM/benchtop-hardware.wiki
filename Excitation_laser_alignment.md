@@ -29,3 +29,17 @@ These steps guide you through horizontal alignment of the light-sheet in the sam
 
 ![Alignment 60 mm cage](images/alignment/alignment-excitation-laser-60mm-cage.png)
 
+## Alignment laser collimator
+Sometimes your main laser combiner is not available, but you need a collimated laser beam. You can build a low-cost laser collimator from the following parts:
+- Thorlabs achromat 80 mm [AC254-080-A-ML](https://www.thorlabs.com/thorproduct.cfm?partnumber=AC254-080-A-ML), or 100 mm [AC254-100-A-ML](https://www.thorlabs.com/thorproduct.cfm?partnumber=AC254-100-A-ML). The 80 mm gives more compact device, while the 100 mm gives better beam quality with less spherical aberration.
+- lens tubes: [SM1L20](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1L20) + [SM1L10](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1L10) for 80 mm achromat, or [SM1L40](https://www.thorlabs.com/thorproduct.cfm?partnumber=SM1L40) for 100-mm achromat
+- [P3-460Y-FC-1](https://www.thorlabs.com/thorproduct.cfm?partnumber=P3-460Y-FC-1) SM Patch Cable, 488 - 633 nm, FC/APC, Ø900 µm Jacket, 1 m
+- [SM1FCA](https://www.thorlabs.de/thorproduct.cfm?partnumber=SM1FCA) FC/APC Fiber Adapter Plate with External SM1 (1.035"-40) Threads, Wide Key (2.2 mm) 
+- laser fault detector (power 10 or 20 mW), e.g. from [AliExpress](https://www.aliexpress.com/w/wholesale-laser-fault-detector.html) for about 10$.
+
+![laser collimator](images/alignment/alignment-laser-tool.png)
+
+[Further reading about alignment tools in mesoSPIM V5 wiki](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/general_alignment)
+
+
+
