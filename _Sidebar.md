@@ -38,7 +38,7 @@
 		* [[Overview|ImmersionChambers#Overview]]
 		* [[Mounting|ImmersionChambers#Mounting]]
 		* [[Alignment|ImmersionChambers#Alignment]]
-	* **Front cover (with webcam)(TODO)**
+	* **Front cover (with webcam)**
 		* [[Overview|Front-cover#Overview]]
     * **Enclosure (TODO)**
 * **Usage**
