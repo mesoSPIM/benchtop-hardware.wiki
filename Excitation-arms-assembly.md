@@ -6,7 +6,10 @@ Left and right arms are symmetrically identical, so only the components of left 
 [![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
 
 # Assembly steps: fiber adapter, ETL, and first relay lens
-1. Start with the fiber adapter plate **SM1FCA** inserted into the 2" long SM1 tube on one side, and achromatic lens **AC254-060-A-ML** on the other. The exact distance between them will be adjusted later with shearing plate interferometer.
+1. Insert the fiber adapter plate **SM1FCA** into the stacked SM1 lens tubes (**SM1L03**+ **SM1M20**) on one side, and achromatic lens **AC254-060-A-ML** on the other. The fiber adapter plate **SM1FCA** should sit approx. 5 mm deep, measured from the edge of lens tube **SM1L03**. The exact position can be adjusted  with shearing plate interferometer, see the image below. The fiber tip should be at the focal distance of the lens achromatic lens **AC254-060-A-ML**, so the output laser beam from this assembly should be collimated.
+
+![collimator-f80.png](images/assembly-excitation/collimator-f80.png)
+
 2. Attach the **SM1A10** thread adapter and the Optotune electro-tunable lens (ETL).
 3. Attach the thread adapters and **SM1L10** SM1 1" tube.
 4. Attach the kinematic mirror mount
