@@ -16,3 +16,5 @@ Examples of low-cost connectors, without any implicit validation of these partic
 
 - [Solder-type BNC female connector on Ali Express](https://www.aliexpress.com/item/32968492553.html)
 - [Spring-loaded BNC female connector on Ali Express](https://www.aliexpress.com/item/1005004707171648.html)
+- [Crimping tool on Ali Express](https://www.aliexpress.com/w/wholesale-crimping-tool.html)
+- [Wago 5 pin connector](https://www.wago.com/global/installation-terminal-blocks-and-connectors/splicing-connector-with-levers/p/221-415)
