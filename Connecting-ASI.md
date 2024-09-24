@@ -59,6 +59,18 @@ RESET
 ![image](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/49a1f0f9-0fbd-4be2-b9fc-3e3fbb12b919)
 
 # Troubleshooting
+## Unexpected stage movements
+Some setups have outdated ASI firmware version. It must be at least `3.45` or higher. To check your version, connect to ASI Tiger and send `who` command. The response should look so:
+```
+Sent
+who
+
+Received
+At 30: Comm v3.45 TIGER_COMM Apr 04 2024:17:51:59
+At 31: X:XYMotor,Y:XYMotor v3.45 STD_XY Mar 21 2024:13:50:57 [S]
+At 32: Z:ZMotor,T:Theta v3.45 STD_Z_ROT_SRS Mar 21 2024:14:20:17 [S]
+At 33: V:ZMotor,W:Slave v3.45 FTP_ZF Mar 21 2024:14:02:36 [S]```
+
 ## The `mesoSPIM_Y` (vertical) stage moves up when the joystick is pushed down
 Solution: you can invert the joystick polarity for this VW axis on Card #3 (ASI [CCA Z command](https://asiimaging.com/docs/commands/customa#z_parameter)):
 ```
