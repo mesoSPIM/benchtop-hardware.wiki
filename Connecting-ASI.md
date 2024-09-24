@@ -72,6 +72,8 @@ At 32: Z:ZMotor,T:Theta v3.45 STD_Z_ROT_SRS Mar 21 2024:14:20:17 [S]
 At 33: V:ZMotor,W:Slave v3.45 FTP_ZF Mar 21 2024:14:02:36 [S]
 ```
 
+if your firmware version is <=3.45, contact ASI team for support.
+
 ## The `mesoSPIM_Y` (vertical) stage moves up when the joystick is pushed down
 Solution: you can invert the joystick polarity for this VW axis on Card #3 (ASI [CCA Z command](https://asiimaging.com/docs/commands/customa#z_parameter)):
 ```
