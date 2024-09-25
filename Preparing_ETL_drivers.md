@@ -27,7 +27,14 @@ The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog 
 ### Lens driver with input
 ![Soldered driver](images/etl_driver/etl-driver-soldered.jpg)
 
-## Software control
+## Software control: new way (from Sept. 2024)
+Run the Optotune-provided utility [exe-file](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/component-custom-firmware/Optotune). 
+Two ETL drivers and two lenses must be connected and powered up for this utility to work. To figure out correct COM ports of your ETL drivers, use Windows Device Manager.
+Their ETL driver input voltage (0-5 V) is mapped to correct current values (-292 mA to 292 mA) by factory default, no signal generator is needed.
+
+(credits for this update to Optotune and Kai Schleicher)
+
+## Software control: old way (2015-2024)
 6. Connect the lens driver to a PC via a USB port
 7. Run the "Lens Driver Controller Software"
 8. Connect to the lens
@@ -42,9 +49,7 @@ by setting the lens to the corresponding current and applying the corresponding 
 | 1023 (5V) | 292 mA      |
 |   |   |
 12. Switch operation to "Analog" mode and test e.g. with a sinusoidal signal whether the lens can be controlled from the function generator
-13. Set the lens drivers to analog mode **permanently** using one of the methods below:
-- method 1: Unplug the driver from the USB port **without closing the connection in the Optotune software**. 
-- method 2 (new): run the Optotune-provided utility [exe-file](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/component-custom-firmware/Optotune). (credits to Optotune and Kai Schleicher)
+13. Set the lens drivers to analog mode **permanently**: unplug the driver from the USB port **without closing the connection in the Optotune software**. 
 14. Connect the driver to a powered USB hub (no connection to a PC) and test
 whether the lens can be controlled with an analog input
 15. Repeat all steps with the second driver
