@@ -9,6 +9,11 @@ We find that currently the most cost-efficient laser combiner is provided by Oxx
 ## TOPTICA
 From our experience, the TOPTICA lasers are extremely robust and long-living, but also more expensive. The first-generation mesoSPIM had dedicated TOPTICA laser combiner (iChrome MLE ultra-stable laser combiner) for each excitation arm, which is very costly (50k each), but also very resilient. 
 
+## Omicron
+Again, from our own experience, on some systems the 561nm lasers are not very long-lived, and can require a costly replacement after one or two years of use. 
+
+:bulb: If you have other first-hand experience as a mesoSPIM owner, either positive or negative, feel free to share with us via [email](mailto:info@mesopim.org).
+
 ## Preparing the Oxxius L4Cc combiner
 
 ### Modification of IO port 
