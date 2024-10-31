@@ -4,7 +4,7 @@
 The recommended power is 100 mW for each line before the fiber (150 mW for red laser, because some red-shifted dyes are dim), single-mode fiber coupling (so 50% power loss after the fiber). The lasers must be analog and digitally modulated. The most commonly used laser combination is 405, 488, 561, 638 (or 647) nm.
 
 ## Oxxius 
-We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fiber outputs. Although it is relatively (!) affordable, we and other mesoSPIM owners report quality issues with 561 and 638 laser lines, whereby the laser spontaneously overheats and turns off. This typically requires sending the laser combiner for repair.
+We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fiber outputs. Although it is relatively (!) affordable, we and some other mesoSPIM owners observe quality issues with 561 and 638 laser lines, whereby the laser spontaneously overheats and turns off. This typically requires sending the laser combiner for repair.
 
 ## TOPTICA
 From our experience, the TOPTICA lasers are extremely robust and long-living, but also more expensive. The first-generation mesoSPIM had dedicated TOPTICA laser combiner (iChrome MLE ultra-stable laser combiner) for each excitation arm, which is very costly (50k each), but also very resilient. 
