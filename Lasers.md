@@ -7,7 +7,7 @@ The recommended power is 100 mW for each line before the fiber (150 mW for red l
 We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fiber outputs. Although it is relatively (!) affordable, we and other mesoSPIM owners report quality issues with 561 and 638 laser lines, whereby the laser spontaneously overheats and turns off. This typically requires sending the laser combiner for repair.
 
 ## TOPTICA
-From our experience, the TOPTICA lasers are extremely robust and long-living, but also more expensive. The first-generation mesoSPIM had dedicated TOPTICA laser combiner (iChrome MLE) for each excitation arm, which is very costly (50k each), but also very resilient. 
+From our experience, the TOPTICA lasers are extremely robust and long-living, but also more expensive. The first-generation mesoSPIM had dedicated TOPTICA laser combiner (iChrome MLE ultra-stable laser combiner) for each excitation arm, which is very costly (50k each), but also very resilient. 
 
 ## Preparing the Oxxius L4Cc combiner
 
