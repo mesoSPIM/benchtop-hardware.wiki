@@ -7,10 +7,10 @@ The recommended power is 100 mW for each line before the fiber (150 mW for red l
 We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fiber outputs. Although it is relatively (!) affordable, we and some other mesoSPIM owners observe quality issues with 561 and 638 laser lines, whereby the laser spontaneously overheats and turns off. This typically requires sending the laser combiner for repair.
 
 ## TOPTICA
-From our experience, the TOPTICA lasers are extremely robust and long-living, but also more expensive. The first-generation mesoSPIM had dedicated TOPTICA laser combiner (iChrome MLE ultra-stable laser combiner) for each excitation arm, which is very costly (50k each), but also very resilient. 
+From our experience, the TOPTICA lasers are extremely robust and long-living, but also more expensive. The first-generation mesoSPIM had dedicated TOPTICA laser combiner (iChrome MLE ultra-stable laser combiner) for each excitation arm, which is very costly (50k each), but also very resilient. Some setups have iChrome FLE with up to 7 laser lines, dual-fiber output and motorized fiber re-alignment to maximize fiber coupling efficiency (COOL method).
 
 ## Omicron
-Again, from our own experience, on some systems the 561nm lasers are not very long-lived, and can require a costly replacement after one or two years of use. 
+Again, from our own experience, on some systems the 561nm lasers are not very long-lived, and can require a costly replacement after one or two years of use. However, we also know very stable Omicron SOLE combiners which work trouble-free for many years.
 
 :bulb: If you have other first-hand experience as a mesoSPIM owner, either positive or negative, feel free to share with us via [email](mailto:info@mesopim.org).
 
