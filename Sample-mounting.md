@@ -30,4 +30,4 @@ Review [Sample Handling Guides for mesoSPIM](https://github.com/mesoSPIM/mesoSPI
 
 This is a stackable sample holder that contains multiple "levels" with up to 4 samples each. Samples are mounted in stereotyped agarose blocks using the Mold. Moving from one sample to another is achieved by translation and rotation of the Tower. All parts can be 3D printed from polyamide.
 
-[SPIM-tower CAD files](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/sample_handling/SPIM-Tower)
+[SPIM-tower CAD files](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/custom-parts/sample_handling/SPIM-Tower)

@@ -36,7 +36,7 @@ Definitely not. You need to be good with your hands (hex keys, screwdrivers, pli
 Many open-source projects become abandoned when the founding author moves to a new academic position. We secured long-term development of mesoSPIM project thanks to the multi-year grant URPP Adaptive Brain Circuits in Development and Learning [URPP AdaBD](https://www.adabd.uzh.ch/en.html), which started in 2021. Learn more about our [team](http://mesospim.org/about/). So, don't worry, we will stay around.
 
 ## Where do I start?
-Check our assembly [overview](Assembly-overview) and [parts list](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx). Once you made your mind and have the budget, start ordering parts - depending on vendor, lead times up to 3-6 months can be expected.
+Check our assembly [overview](Assembly-overview) and [parts list](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/parts-list/Benchtop-partslist-latest.xlsx). Once you made your mind and have the budget, start ordering parts - depending on vendor, lead times up to 3-6 months can be expected.
 
 The detailed assembly instructions are available through menu on the right.
 

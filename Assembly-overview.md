@@ -1,4 +1,4 @@
-![Assembly animation](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/renderings/overview/view4/Stack.gif)
+![Assembly animation](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/CAD-model-Inventor/mesoSPIM/renderings/overview/view4/Stack.gif)
 
 The animation above shows you the major modules: detection arm, left excitation arm,  right excitation arm, sample stages, and stationary cuvette mount, in suggested assembling sequence. This is only an overview - see the detailed instructions for each module for the latest components and their arrangement.
 
@@ -10,7 +10,7 @@ Laser light from the fiber output is collimated by L1 and then redirected into t
 
 ## Mechanical design
 ![Left excitation arm 3D](images/3D/left-arm-CAD.svg)
-![Excitation arms](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/renderings/excitation/excitation-latest.png)
+![Excitation arms](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/CAD-model-Inventor/mesoSPIM/renderings/excitation/excitation-latest.png)
 3D rendering of the excitation arms. Parts that need customization/making in a machine shop are marked red.
 
 Note: Excitation and detection objectives' optical axes are about **135 mm** above the optical table.
@@ -26,7 +26,7 @@ The laser is directed into one of the arm using internal switching mechanism  - 
 Detection arm consists of a camera with tube lens, objective, and motorized filter wheel with emission filters.
 
 ## Mechanical design
-![Detection overview](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/renderings/detection/detection-latest.png)
+![Detection overview](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/CAD-model-Inventor/mesoSPIM/renderings/detection/detection-latest.png)
 The camera is attached to the lens tube with F-mount adapter. The tube lens mount (red) consists of 3D printed holder on a rail carriage. The motorized filter wheel (blue, Zwo EFW-Mini) has 5 filter slots and accepts standard 25-mm fluorescence filters.
 
 

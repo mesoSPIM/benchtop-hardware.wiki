@@ -1,9 +1,9 @@
 # Excitation arm components
 Left and right arms are symmetrically identical, so only the components of left arm are shown below. Red color indicates custom-made or modified components. Unless specified, other part numbers are from Thorlabs catalogue.
 
-![Excitation arm assembled](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-assembled-view.svg)
+![Excitation arm assembled](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-assembled-view.svg)
 
-[![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
+[![Excitation arm exploded (VIDEO)](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/CAD-model-Inventor/mesoSPIM/presentations/excitation-views/excitation-arm-exploded-view.svg)](https://www.youtube.com/watch?v=lzgfGrGyAVk)
 
 # Assembly steps: fiber adapter, ETL, and first relay lens
 1. Insert the fiber adapter plate **SM1FCA** into the stacked SM1 lens tubes (**SM1L03**+ **SM1M20**) on one side, and achromatic lens **AC254-060-A-ML** on the other. The fiber adapter plate **SM1FCA** should sit approx. 5 mm deep, measured from the edge of lens tube **SM1L03**. The exact position can be adjusted  with shearing plate interferometer, see the image below. The fiber tip should be at the focal distance of the lens achromatic lens **AC254-060-A-ML**, so the output laser beam from this assembly should be collimated.

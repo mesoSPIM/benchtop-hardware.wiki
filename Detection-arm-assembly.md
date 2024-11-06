@@ -1,5 +1,5 @@
 # Recommended parts list
-[Benchtop-partslist-latest.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Benchtop-partslist-latest.xlsx)
+[Benchtop-partslist-latest.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/parts-list/Benchtop-partslist-latest.xlsx)
 
 ⚠️ The early version of Benchtop used Mitutoyo **BD (Bright and Darkfield) Plan Apo**  objectives for historical (ease of ordering) reasons. These objectives are now replaced by the **M Plan Apo** series. The BD and M series have identical optical specs, but BDs are thicker, use less common mounting thread, and need a 3D printed cover ring to block unwanted light coming through their illumination ring.
 
@@ -27,7 +27,7 @@ The F (focus) stage is the first step of Benchtop building.
 ![settingFstage](images/assembly-detection/settingFstage.png)
 
 ## Mounting the camera
-For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, ThorlabsSM2L30-XT66P2M-TOP, Iris15-XT66P2M**). See [/custom-parts/detection-objective-mounts](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-objective-mounts) for the STL models. 
+For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, ThorlabsSM2L30-XT66P2M-TOP, Iris15-XT66P2M**). See [/custom-parts/detection-objective-mounts](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/custom-parts/detection-objective-mounts) for the STL models. 
 
 🔧 We use Prusa 3D printer with PETG filament, since dimensional accuracy is not very critical for these parts.
 
@@ -45,7 +45,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 
 ## Mounting and focusing the tube lens
 ### Preparation steps
-1. 3D print the adapter ([Adapter-MitutoyoMT1-SM2-v2(flex).stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/Mitutoyo-MT1(tube-lens)-SM2-adapter)) for **Mitutoyo MT1** tube lens. Take SM2 retaining ring, and insert the adapter into the ring (this requires some manual force). 
+1. 3D print the adapter ([Adapter-MitutoyoMT1-SM2-v2(flex).stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/custom-parts/detection-accessories/Mitutoyo-MT1(tube-lens)-SM2-adapter)) for **Mitutoyo MT1** tube lens. Take SM2 retaining ring, and insert the adapter into the ring (this requires some manual force). 
 2. Insert **Mitutoyo MT1** tube lens into the adapter
      * ⚠️ Be careful when handling the tube lens, avoid contamination with finger prints.
 3. Fix MT1 in the adapter with 3x M2 screws. 
@@ -85,12 +85,12 @@ Here we use **ZWO EFW Mini** filter wheel and a 25-mm mounted quadband filter fr
 
 ⚠️ Filters are delicate optical elements which must be handled with care, and using powder-free gloves. Avoid pressing on the filter, or leaving finger prints. If necessary, it can be gently cleaned from dust using compressed air.
 
-If you are new to optical filters, please read this one-page manual from AHF: [Handling of Optical Filters](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/component-manuals/Filters).
+If you are new to optical filters, please read this one-page manual from AHF: [Handling of Optical Filters](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/component-manuals/Filters).
 
 ### Steps
 1. Unscrew the filter wheel's top plate
 2. Remove the top plate, and prepare your filter (QuadLine Rejectionband ZET405/488/561/640 in 25 mm diameter, from Chroma)
-3. Carefully take the filter out of the package and insert in the 3D printed adapter ring (model file [25mmFilterAdapter.stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/detection-accessories/FilterWheel(EFW-Mini)-Filter-Inserts))
+3. Carefully take the filter out of the package and insert in the 3D printed adapter ring (model file [25mmFilterAdapter.stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/custom-parts/detection-accessories/FilterWheel(EFW-Mini)-Filter-Inserts))
     * ⚠️ I wear no gloves on the photo (my bad), but I put them shortly after, to avoid contaminating the filter.
     * ⚠️ Depending on filter manufacturer and model, the caret (arrow) must point either away or toward the detector. Check the filter documentation, e.g. Chroma emission (m) filters should be placed with the arrow pointing toward the specimen and [away from the detector/eye](https://www.chroma.com/knowledge-resources/about-fluorescence/fluorescence-filters/optical-properties-specifications). On the contrary, Semrock BrightLine, RazorEdge, EdgeBasic and H series as well as notch filters are mounted with arrow in the direction of light, [towards the detector](https://www.ahf.de/pdfs/Handling%20of%20optical%20filters.pdf).
 4. Gently tighten two mounting screws (from the filter wheel box) to hold the adapter in place. Don't over-tighten to avoid filter damage!
@@ -135,5 +135,5 @@ Red parts are 3D printed holders for the objective and the camera.
 :warning: The objective holder rail carrier should be clamped tight, while the camera holder carrier should be left loose on the rail to avoid over-constraining. 
 
 ## Detection objectives comparison summary 
-[Detection-obj-overview.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop/parts-list/Detection-obj-overview.xlsx).
+[Detection-obj-overview.xlsx](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/parts-list/Detection-obj-overview.xlsx).
 

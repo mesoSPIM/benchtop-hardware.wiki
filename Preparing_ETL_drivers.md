@@ -28,7 +28,7 @@ The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog 
 ![Soldered driver](images/etl_driver/etl-driver-soldered.jpg)
 
 ## Software control: new way (from Sept. 2024)
-Run the Optotune-provided utility [exe-file](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/component-custom-firmware/Optotune). 
+Run the Optotune-provided utility [exe-file](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/component-custom-firmware/Optotune). 
 Two ETL drivers and two lenses must be connected and powered up for this utility to work. To figure out correct COM ports of your ETL drivers, use Windows Device Manager.
 The ETL driver input voltage (0-5 V) is mapped to correct current values (-292 mA to 292 mA) by factory default, no signal generator is needed.
 

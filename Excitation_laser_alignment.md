@@ -1,6 +1,6 @@
 ## Tools of trade
 - 2x Thorlabs t-shirt alignment targets [CPA1](https://www.thorlabs.com/thorproduct.cfm?partnumber=CPA1)
-- 2x custom 3D-printed 60-mm cage slit alignment targets [LCPA1-slit](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/alignment_tools), based on Thorlabs [LCPA1](https://www.thorlabs.com/thorproduct.cfm?partnumber=LCPA1) design.
+- 2x custom 3D-printed 60-mm cage slit alignment targets [LCPA1-slit](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/custom-parts/alignment_tools), based on Thorlabs [LCPA1](https://www.thorlabs.com/thorproduct.cfm?partnumber=LCPA1) design.
 - 1x Thorlabs [LCPA1](https://www.thorlabs.com/thorproduct.cfm?partnumber=LCPA1) 60-mm cage alignment plate.
 - 1x Thorlabs [LCPA2](https://www.thorlabs.com/thorproduct.cfm?partnumber=LCPA2) 60 mm cage fluorescent alignment plate.
 
@@ -23,7 +23,7 @@ From this point, **knob 3** and linear **stage 4** of folding **mirror M2** will
 
 ## Alignment of the light-sheet in the 60-mm cage
 These steps guide you through horizontal alignment of the light-sheet in the sample space, between the two excitation objectives.
-- Place the two custom 3D-printed 60-mm cage slit alignment targets [LCPA1-slit](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop/custom-parts/alignment_tools) into 60 mm cage, as close to excitation objectives as possible.
+- Place the two custom 3D-printed 60-mm cage slit alignment targets [LCPA1-slit](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/custom-parts/alignment_tools) into 60 mm cage, as close to excitation objectives as possible.
 - start the `mesoSPIM_software` in **Live** mode to generate a light-sheet in the left arm.
 - using **knob 3** and linear **stage 4** described above, adjust the light-sheet horizontal angle and position until it clearly goes through both slits. There should be no laser visible outside of the slits (this indicates misalignment). See figure below.
 
