@@ -18,6 +18,8 @@ This configuration supports direct software control of up to 4 laser lines and u
 
 ![Wiring diagram](images/2D/BNC-2110-connections.svg)
 
+**Update:** As Tchern Lenn pointed out, physical connection from `P0.0` to `PFI0` is optional and can be done in the config file instead. This releases one digital channel (relevant on some NI cards), and saves wiring time.
+
 ***
 
 # Connecting the National Instruments devices
