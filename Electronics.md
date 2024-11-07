@@ -60,7 +60,7 @@ This name will be used in the *mesoSPIM/config/my_config.py* file of mesoSPIM co
 
 TODO: Screenshot of NI MAX
 
-## Configuration with 5-8 lasers
+## Upgrading to 5-8 lasers
 The NI PXI chassis allow modular extensions of the system. If you need to control 5-8 lasers in your system, you should add the following NI components to your system: 
 
 | **NI part number** | **Name** | Qty | **Purpose** |
@@ -89,3 +89,6 @@ The PXI-6733 card, used for controlling all signals in 4-laser configuration, be
 | do0:7 ('PXI1Slot5/port0/line0:7) | laser ENABLE | Digital ON/OFF switching of the lasers. Shutter is not required because lasers can be completely turned off with the ENABLE digital signals. |
 
 The `config.py` file must be adapted accordingly, see mesoSPIM-v5 [instructions](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_configuration_file).
+
+## Configuration with 5-6 lasers
+This is a lower-cost option suggested by Tchern Lenn from UCL. It uses single [NI PXIe-6738](https://www.ni.com/en-us/shop/model/pxie-6738.html) card that features 32 analog output channels but only 10 digital I/O channels, so a bit different configuration and connector block are required. Check the details at the dedicated folder [benchtop/Benchtop-UCL-London](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-UCL-London).
