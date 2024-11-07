@@ -24,7 +24,8 @@
     * **Electronics**
         * [[Block diagram|Electronics#block-diagram]]
 			* [[Configuration with 1-4 lasers|Electronics#configuration-with-1-4-lasers]]
-			* [[Configuration with 5-8 lasers|Electronics#configuration-with-5-8-lasers]]
+			* [[Upgrading to 5-8 lasers|Electronics#upgrading-to-5-8-lasers]]
+			* [[Configuration with 5-6 lasers|Electronics#configuration-with-5-6-lasers]]
 		* [[Connecting ASI controller|Connecting-ASI]]
         * [[Connecting National Instruments devices|Electronics#connecting-the-national-instruments-devices]]
             * [[Tip: Configuring NI PXI chassis to power-up with PC|Configuring-NI-PXI-chassis-to-power-up-with-host-PC]]
