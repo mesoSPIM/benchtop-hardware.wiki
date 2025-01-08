@@ -3,7 +3,8 @@
 * **[[Safety|Safety]]**
 * **Parts list**
 	* [[Recommended list|Parts-list]]
-	* [[All supported hardware|Supported-hardware]]
+	* [[Selecting laser combiner|Laser-selection]]
+	* [[All supported hardware|Supported-hardware]] 
 * **Assembly**
     * [[Overview|Assembly-overview]]
 		* [[Excitation arms|Assembly-overview#left-excitation-arm]]
@@ -33,7 +34,6 @@
         * [[Note on BNC-to-digital connectors|BNC-connectors]]
         * [[Connecting galvos|Galvo-connection]]
 	* **Lasers**
-		* [[Selecting lasers|Lasers#selecting-laser-combiner]]
 		* [[Setting up Oxxius L4Cc|Lasers#preparing-the-oxxius-l4cc-combiner]]
 	* **Immersion chambers (TODO)**
 		* [[Overview|ImmersionChambers#Overview]]
