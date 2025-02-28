@@ -48,7 +48,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 1. 3D print the adapter ([Adapter-MitutoyoMT1-SM2-v2(flex).stl](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/custom-parts/detection-accessories/Mitutoyo-MT1(tube-lens)-SM2-adapter)) for **Mitutoyo MT1** tube lens. Take SM2 retaining ring, and insert the adapter into the ring (this requires some manual force). 
 2. Insert **Mitutoyo MT1** tube lens into the adapter
      * ⚠️ Be careful when handling the tube lens, avoid contamination with finger prints.
-3. Fix MT1 in the adapter with 3x M2 screws. 
+3. Fix MT1 in the adapter with 3x M2 screws. The diameter of screw **heads** must be not more than 3.5 mm! So, really small heads.
 4. Insert the MT1 into SM2 tube.
 5. Start turning to catch the thread.
 6. Use Thorlabs Adjustable Spanner Wrench SPW801 to screw the tube lens in by about 10 mm.
