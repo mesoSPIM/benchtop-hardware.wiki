@@ -73,7 +73,7 @@ The tube MT-1 lens has a focal distance of 200 mm, which has to be set precisely
 ***
 
 ### Final steps
-1. We measured the distance from SM2 tube edge to the 3D printed tube lens adapter to be 10.5 mm. This can be different if you use another tube lens or adapter.
+1. We measured the distance from SM2 tube edge to the 3D printed tube lens adapter to be 12 mm. This can be different if you use another tube lens or adapter.
 2. Insert the SM2 retaining ring.
 3. Fix the tube lens position with the retaining ring.
 4. Final position of the MT-1 tube lens.
