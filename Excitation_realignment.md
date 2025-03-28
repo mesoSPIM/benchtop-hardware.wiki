@@ -7,3 +7,5 @@ While looking at the L\R-arm illuminated images of your sample, turn **knob 3** 
 If the L/R illuminated images look nearly identical at FOV center, but differ at the FOV periphery, it indicates that light sheets intersect with a non-zero angle between them. Turn left-arm **linear stage 4** to change the angle of left light sheet. The linear stage affects (mostly) the _angle_ of the light-sheet.
 
 ![Alignment 30 mm cage fine](images/alignment/alignment-excitation-laser-fine.png)
+
+[Read more about light-sheet co-alignment](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_coalignment)
