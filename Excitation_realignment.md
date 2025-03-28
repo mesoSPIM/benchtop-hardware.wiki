@@ -4,3 +4,4 @@ While alignment T-shirt targets allow approximate co-alignment of the light-shee
 
 While looking at the L\R-arm illuminated images of your sample, turn **knob 3** of folding mirror **M2** of the left arm and make the images between L and R as similar as possible in the FOV center. This affects (mostly) the offset of left light-sheet along Z-direction (detection optical axis, forward-backward from the user side).
 
+![Alignment 30 mm cage fine](images/alignment/alignment-excitation-laser-fine.png)
