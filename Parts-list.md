@@ -9,6 +9,7 @@ Some older workstations cannot handle the Benchtop mesoSPIM data acquisition fas
 | CPU  | Camera | Host Facility |
 |------|--------|----------------|
 | Intel Core i9-9900K   |  Iris 15 (15 MP), at 3.3 FPS     |    HIFO/UZH            |
+| Intel Xeon W3-2435 | Iris 15 | ZMB/UZH |
 |  Intel Xeon W-2145    |  Hamamatsu Orca Lightning (15 MP), at 5 FPS |   ZMB/UZH             |
 |   Intel Core i9-7960X   |  Teledyne Photometrics Kinetix (10 MP), at 4.3 FPS     |  CBI/Uni Pittsburgh       |
 | Intel Core i9-12900K | Teledyne Photometrics Prime BSI (4.2 MP) |  CBI/Uni Pittsburgh       |
