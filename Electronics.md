@@ -31,7 +31,7 @@ The National Instruments (NI) devices are used for generation of analog and digi
 - NI PCIe-8361 interface card
 - NI PXI-6733 analog output module
 - NI BNC-2110 connector block
-- SH68-68**-EPM** Shielded Cable, 68 D-Type to 68 D-Type.
+- SH68-68-EPM Shielded Cable, 68 D-Type to 68 D-Type.
  
 :warning: use only **-EPM** type of cable. The identically looking **-RDIO** are completely unsuitable for the multifunctional NI devices we use that generate analog waveforms. When improper cable is used, one can spend days trying to debug the odd behavior of triggers and lack of analog waveforms at the BNC connector block.
 
