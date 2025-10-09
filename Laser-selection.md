@@ -9,10 +9,12 @@ The recommended power is 100 mW for each line before the fiber (150 mW for red l
 We find that currently the most cost-efficient laser combiner is provided by Oxxius **L4Cc** (405, 488, 561, 638 nm) with add-on module **MDL-FSTM** for fast switching between two laser fiber outputs. Although it is relatively (!) affordable, we and some other mesoSPIM owners observe quality issues with 561 and 638 laser lines, whereby the laser spontaneously overheats and turns off. This typically requires sending the laser combiner for repair.
 
 ## TOPTICA
-From our experience, the TOPTICA lasers are extremely robust and long-living, but also more expensive. The first-generation mesoSPIM had dedicated TOPTICA laser combiner (iChrome MLE ultra-stable laser combiner) for each excitation arm, which is very costly, but also very resilient. In addition, their 561 nm FDDL (frequency-doubled diode laser) has several advantages over conventional DPSS lasers. Depending on the budget and number of channels required, a mesoSPIM can be equipped with either of the following options from iChrome family (prices only estimated, assuming 4 colors, power output measured after fiber):
-- 2x CLE-20 combiners (up to 4 colors, 561 FDDL lasers, 20 mW per channel - which is a bit lower than typically needed), total ~50k EUR.
+From our experience, the TOPTICA lasers are extremely robust and long-living, but also more expensive. The first-generation mesoSPIM had dedicated TOPTICA laser combiner (iChrome MLE ultra-stable laser combiner) for each excitation arm, which is very costly, but also very resilient. In addition, their 561 nm FDDL (frequency-doubled diode laser) has several advantages over conventional DPSS lasers. Depending on the budget and number of channels required, a mesoSPIM can be equipped with either of the following options from iChrome family (these are list prices, estimated, assuming 4 colors, power output measured after fiber):
+- 2x CLE-20 combiners (561 FDDL lasers, 20 mW per channel - which is a bit lower than typically needed), total ~44k EUR.
+- 2x CLE-30 combiners (405: 40 mW, 488: 40mW, 561: 20mW, 640: 50 mW, should work for most applications), total ~49k EUR.
 - 1x FLE (up to 7 colors, dual fiber output, 50/50 power splitting, 561 FDDL), total ~53k EUR
-- 2x CLE-50 combiners (same as CLE-20, but power up to 50 mW), total ~62k EUR
+- 2x CLE-50 combiners (same as CLE-30, but power up to 50 mW), total ~58k EUR
+- 2x CLE-80 combiners (405 nm: 50 mW, 488 nm: 80 mW, 561 nm: 50 mW, 640 nm: 80 mW), total 65k EUR
 - 2x MLE-HP (up to 4 colors, 100mW per channel, 561 DPSS plus AOM), total ~96k EUR
 
 As always, ask the company representatives for in-depth information and actual quotes.
