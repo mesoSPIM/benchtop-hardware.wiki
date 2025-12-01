@@ -18,8 +18,6 @@ This configuration supports direct software control of up to 4 laser lines and u
 
 ![Wiring diagram](images/2D/BNC-2110-connections.svg)
 
-**Update:** As Tchern Lenn pointed out, physical connection from `P0.0` to `PFI0` is optional and can be done in the config file instead. This releases one digital channel (relevant on some NI cards), and saves wiring time.
-
 ***
 
 # Connecting the National Instruments devices
@@ -73,7 +71,7 @@ The NI PXI chassis allow modular extensions of the system. If you need to contro
 
  (total cost about 5600 EUR in 2024)
 
-The PXI-6733 card, used for controlling all signals in 4-laser configuration, becomes dedicated to control lasers only, similar to configuration of original [mesoSPIM-v5](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_electronics_block_diagram)
+The PXI-6733 card, used for controlling all signals in 4-laser configuration, becomes dedicated to control lasers only, similar to configuration of original [mesoSPIM-v5](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_electronics_block_diagram). 
 
 
 ## Analog and digital signals, 5-8 lasers configuration
@@ -93,4 +91,4 @@ The PXI-6733 card, used for controlling all signals in 4-laser configuration, be
 The `config.py` file must be adapted accordingly, see mesoSPIM-v5 [instructions](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/mesoSPIM_configuration_file).
 
 ## Configuration with 5-6 lasers
-This is a lower-cost option suggested by Tchern Lenn from UCL. It uses single [NI PXIe-6738](https://www.ni.com/en-us/shop/model/pxie-6738.html) card that features 32 analog output channels but only 10 digital I/O channels, so a bit different configuration and connector block are required. Check the details at the dedicated folder [benchtop/Benchtop-UCL-London](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-UCL-London).
+This is a lower-cost option suggested by Tchern Lenn from UCL. It uses single [NI PXIe-6738](https://www.ni.com/en-us/shop/model/pxie-6738.html) card that features 32 analog output channels but only 10 digital I/O channels, so a bit different configuration and connector block are required. Check the details at the dedicated folder [benchtop/Benchtop-UCL-London](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-UCL-London). Physical connection from `P0.0` to `PFI0` is optional on this NI board and can be done in the config file instead. This releases one digital channel and saves wiring time.
