@@ -55,7 +55,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 7. (8,9) Unpack the Iris 15 camera and insert the frame grabber card into free PCIe slot of acquisition PC.
 
 ### Note on Adhesives
-Suitable adhesives that can be used in optomechanical systems: a two-part epoxy (various brands) that cures at room temperature; Picodent Twinsil silicon dental glue; RTV silicon (various brands). ⚠️ Don't use cyanoacrylate (crazy, instant) glue around optics, they outgas enough to leave a frost on nearby optics.
+Suitable adhesives that can be used in optomechanical systems: a two-part epoxy (various brands) that cures at room temperature; Picodent Twinsil silicon dental glue; RTV silicon (various brands). ⚠️ Don't use cyanoacrylate (crazy, instant) glue around optics, it outgasses enough to leave a permanent frost on nearby optics.
 
 ![Tube lens mounting](images/assembly-detection/tubeLenseMounting.png)
 
