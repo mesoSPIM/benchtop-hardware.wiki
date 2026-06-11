@@ -42,7 +42,7 @@ Left and right arms are symmetrically identical, so only the components of left 
 # Modifying the Nikon 50 mm objectives
 Refer to the mesoSPIM V5 wiki about 2x Nikon 50 mm f/1.4 G DLSR lenses [modification](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/50mm_lens_modification). Before modification, note that:
 - objective focus must be set to `1 m` distance reading using the focus ring.
-- [Step 4. Lock the aperture in the open position](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/50mm_lens_modification#4-lock-the-aperture-in-the-open-position) can be nicely achieved by inserting a 3D printed custom part [NikonApertureTabV3.stl](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/custom-parts/excitation-objective/NikonApertureTabV3.stl).
+- [Step 4. Lock the aperture in the open position](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/50mm_lens_modification#4-lock-the-aperture-in-the-open-position) can be nicely achieved by inserting a 3D printed custom part [NikonApertureTabV3.stl](https://github.com/mesoSPIM/benchtop-hardware/blob/main/Benchtop-2024(default-version)/custom-parts/excitation-objective/NikonApertureTabV3.stl), thanks to Jason Kirk for design.
 - [Step 5. Remove and shorten the front lens retaining ring](https://github.com/mesoSPIM/mesoSPIM-hardware-documentation/wiki/50mm_lens_modification#5-remove-and-shorten-the-front-lens-retaining-ring) can be skipped altogether.
 
 # Installing the modified Nikon 50 mm into cage assembly
