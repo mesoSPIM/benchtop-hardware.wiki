@@ -10,3 +10,6 @@ The assembly of sample stages is straightforward:
 - sample holders (clamps etc) are connected to the lower part of magnetic base (**KBB25/M**, with 3 nests) with an M4 screw (longer screws are preferred).
 
 ![stages-assembled-CAD](images/stages/stages-assembled-CAD.png)
+
+## Mounting position of the vertical stages
+The vertical Y stages must be bolted to breadboard on holes in rows 8, 10 from the breadboard front (counting from 1). This gives enough travel range for Z stage and enough space for manual exchange of the detection objective.
