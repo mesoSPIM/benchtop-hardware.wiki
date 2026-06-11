@@ -117,4 +117,6 @@ When in doubt, reach out to ASI team for support at [info@asiimaging.com](mailto
 
 ![stage trick sticker](https://github.com/mesoSPIM/benchtop-hardware/assets/10835134/ca5d9b25-1f45-4a2d-9da3-8db653bff47f)
 
+## The Z-stage does not move during stack acquisition
+The Z-stage movement during stack acquisition is controlled by TTL pulses from `'stage_trigger_out_line': '/PXI1Slot4/ctr1'` line. Make sure that the BNC connector block has wire connecting `CTR1OUT` terminal to `USER 2` terminal (see [BNC Connector Block Wiring](https://github.com/mesoSPIM/benchtop-hardware/wiki/Electronics#analog-and-digital-signals)) and the BNC cable from `USER 2` terminal is connected to ASI Tiger `TRIG IN` terminals.
 
