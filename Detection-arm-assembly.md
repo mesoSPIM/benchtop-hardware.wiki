@@ -51,7 +51,7 @@ For camera mounting, 3 parts must be printed (**ThorlabsSM2L30-XT66P2M-BASE, Tho
 3. Fix MT1 in the adapter with 3x M2.5 screws. The diameter of screw **heads** must be not more than 3.5 mm! So, really small heads. If you don't have such screws, you can use an [adhesive](https://github.com/mesoSPIM/benchtop-hardware/wiki/Detection-arm-assembly#note-on-adhesives) to fix the MT1 in the adapter. Also, the adapter may be loose inside the SM2 retaining ring (3D printed parts vary in dimensions considerably) - put a drop of adhesive between the adapter and the SM2 ring, too. Wait until the adhesive is fully cured, up to 24h.
 4. Insert the MT1 into SM2 tube.
 5. Start turning to catch the thread.
-6. Use Thorlabs Adjustable Spanner Wrench SPW801 to screw the tube lens in by about 10 mm.
+6. Use Thorlabs Adjustable Spanner Wrench SPW801 to screw the tube lens in by about 12 mm.
 7. (8,9) Unpack the Iris 15 camera and insert the frame grabber card into free PCIe slot of acquisition PC.
 
 ### Note on Adhesives
