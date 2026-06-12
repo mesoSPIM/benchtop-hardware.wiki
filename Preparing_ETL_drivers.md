@@ -10,8 +10,7 @@ The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog 
 * 2x BNC Female connectors with wire leads soldered to the GND and signal pins
 * Screwdriver
 * Soldering equipment
-* An adjustable 0-5 V source, this can be NI-DAQmx controlled or a function generation
-* 1x BNC cable
+* 2x BNC cable
 
 ## Modification of the Lens Driver 4i
 
