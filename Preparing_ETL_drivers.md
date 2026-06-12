@@ -33,7 +33,7 @@ The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog 
 ![Soldered driver](images/etl_driver/etl-driver-soldered.jpg)
 
 ### Implementation 1, with soft-jacket wires:
-<img width="800" height="635" alt="image" src="https://github.com/user-attachments/assets/2061d75b-6792-4561-b098-64a291d6c5cc" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2061d75b-6792-4561-b098-64a291d6c5cc" />
 
 ## Software control: new way (from Sept. 2024)
 Run the Optotune-provided utility [exe-file](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/component-custom-firmware/Optotune). 
