@@ -24,8 +24,15 @@ The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog 
 4. Solder the GND wire to the **GND** pin (unlabeled pin next to the "Analog In A" and "Analog In B" pins )
 5. Close the housing
 
+⚠️ This is a tricky soldering job which can be challenging for beginners. If in doubt, ask a friend with engineering background who has soldering skills:
+- wires should be soft (multi-stranded copper and soft insulation) so they can be bent at 90 degrees without too much strain.
+- soldering must be well done, no cold junctions, otherwise you risk wire detachment and short-circuit of 5V analog signal on the driver's metal housing.
+
 ### Lens driver with input
 ![Soldered driver](images/etl_driver/etl-driver-soldered.jpg)
+
+### Implementation 1, with soft-jacket wires:
+<img width="1570" height="1248" alt="image" src="https://github.com/user-attachments/assets/d312d2e8-2443-4005-941e-dc959a3e2d28" />
 
 ## Software control: new way (from Sept. 2024)
 Run the Optotune-provided utility [exe-file](https://github.com/mesoSPIM/benchtop-hardware/tree/main/Benchtop-2024(default-version)/component-custom-firmware/Optotune). 
