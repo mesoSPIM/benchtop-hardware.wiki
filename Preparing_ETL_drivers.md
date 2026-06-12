@@ -27,6 +27,7 @@ The drivers (Optotune Lens Driver 4i) need to be modified with an BNC to analog 
 ⚠️ This is a tricky soldering job which can be challenging for beginners. If in doubt, ask a friend with engineering background who has soldering skills:
 - wires should be soft (multi-stranded copper and soft insulation) so they can be bent at 90 degrees without too much strain.
 - soldering must be well done, no cold junctions, otherwise you risk wire detachment and short-circuit of 5V analog signal on the driver's metal housing.
+- for additional protection, put a patch of insulation tape on top of soldered contacts.
 
 ### Lens driver with input
 ![Soldered driver](images/etl_driver/etl-driver-soldered.jpg)
